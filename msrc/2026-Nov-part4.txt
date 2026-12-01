@@ -1,5 +1,17 @@
-# Microsoft MSRC 2026-Nov | fetched 2026-11-30T16:15:18Z | part 4 of 8 | 350 of 2527 CVEs | CVE-2026-121167 to CVE-2026-126189
+# Microsoft MSRC 2026-Nov | fetched 2026-12-01T11:15:36Z | part 4 of 8 | 350 of 2664 CVEs | CVE-2026-121148 to CVE-2026-126069
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-121148|Important|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-121148: Use after free
+CVE-2026-121156|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-121156: Buffer overflow
+CVE-2026-121157|Low|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-121157: Incorrect authorization
+CVE-2026-121158|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-121158: Information leak
+CVE-2026-121159|Low|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-121159: Incorrect authorization
+CVE-2026-121160|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-121160: Out of bounds read
+CVE-2026-121161|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-121161: Information leak
+CVE-2026-121162|Low|5.4|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:L|not stated|Unknown|Unknown|Chromium CVE-2026-121162: UI misrepresentation
+CVE-2026-121163|Moderate|8.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-121163: Improper input validation
+CVE-2026-121164|Moderate|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-121164: Incorrect authorization
+CVE-2026-121165|Low|5.4|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:L|not stated|Unknown|Unknown|Chromium CVE-2026-121165: UI misrepresentation
+CVE-2026-121166|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-121166: Type confusion
 CVE-2026-121167|Moderate|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-121167: Incorrect authorization
 CVE-2026-121168|Low|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-121168: Improper resource exposure
 CVE-2026-121169|Low|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-121169: Missing authorization
@@ -109,6 +121,7 @@ CVE-2026-121438|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not st
 CVE-2026-121520|Moderate|not stated|none published|not stated|Unknown|Unknown|Malicious client could set xattr value outside of BuildKit state directory
 CVE-2026-121541|Moderate|not stated|none published|not stated|Unknown|Unknown|Bake filesystem path entitlements approval can be skipped in some multi-target builds
 CVE-2026-121542|Low|not stated|none published|not stated|Unknown|Unknown|Bake filesystem path entitlements approval can be skipped for path using basename prefix
+CVE-2026-121649|not stated|not stated|none published|not stated|Unknown|Unknown|Apache Tomcat: ExpiresFilter removes existing Cache-Control: private header
 CVE-2026-121660|Important|7.5|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Security Feature Bypass|No|No|Visual Studio Code Security Feature Bypass Vulnerability
 CVE-2026-121661|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Security Feature Bypass|No|No|Visual Studio Code Security Feature Bypass Vulnerability
 CVE-2026-121662|Important|8.6|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Visual Studio Code Remote Code Execution Vulnerability
@@ -126,6 +139,7 @@ CVE-2026-121677|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N/E:U/R
 CVE-2026-121678|Important|5.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Windows Remote Desktop Client Information Disclosure Vulnerability
 CVE-2026-121680|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Spoofing|No|No|Windows NTLM Spoofing Vulnerability
 CVE-2026-121681|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Microsoft Trace Data Helper Elevation of Privilege Vulnerability
+CVE-2026-121714|Moderate|not stated|none published|not stated|Unknown|Unknown|RabbitMQ: AMQP 1.0 post-body properties bypass user-ID validation and reach consumers
 CVE-2026-121757|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|CP949 decoder may read past input
 CVE-2026-121758|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|ISO-2022-CN-EXT decoder may read past input
 CVE-2026-121810|Important|8.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|NGINX ngx_http_v3_module vulnerability
@@ -230,7 +244,7 @@ CVE-2026-123607|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not s
 CVE-2026-123608|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Hickory DNS hickory-proto 0.3.1 before 0.26.1 CPU Exhaustion via BinEncoder Name Compression
 CVE-2026-123609|Moderate|4.0|CVSS:3.1/AV:L/AC:H/PR:H/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Rustls before 0.23.46 and 0.24.0-dev.1 before 0.24.0-dev.2 Secret Exposure via Debug
 CVE-2026-123610|Moderate|3.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|rustls before 0.23.46 Denial of Service via Brotli Certificate Decompression
-CVE-2026-123611|Low|3.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|rustls before 0.23.46 Key Exchange Downgrade via Unauthenticated ServerHello
+CVE-2026-123611|Moderate|3.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|rustls before 0.23.46 Key Exchange Downgrade via Unauthenticated ServerHello
 CVE-2026-123612|Low|2.3|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|rustls 0.23.44 and 0.23.45 ECH Rejection Application Data Disclosure
 CVE-2026-123613|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Rustls 0.23.13 before 0.23.45 TLS 1.3 Handshake Encryption Level Bypass
 CVE-2026-123633|Critical|8.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|NGINX ngx_http_v2_module vulnerability
@@ -336,17 +350,3 @@ CVE-2026-126064|Low|not stated|none published|not stated|Unknown|Unknown|Nokogir
 CVE-2026-126067|Low|3.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|Action Pack: Missing SameSite attribute on session cookies from Action Pack session stores
 CVE-2026-126068|Low|3.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|Action Mailbox: Possible signature replay in Action Mailbox Mailgun ingress
 CVE-2026-126069|Moderate|4.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:L/I:L/A:N|not stated|Unknown|Unknown|Action View: Possible XSS vulnerability in Action View tag helpers
-CVE-2026-126070|Moderate|6.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N|not stated|Unknown|Unknown|Action View: Possible XSS vulnerability in Action View strip_tags
-CVE-2026-126071|Moderate|5.3|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Active Storage: Possible DoS vulnerability in Active Storage proxy mode via storage errors during streaming
-CVE-2026-126072|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Action Pack: Possible DoS vulnerability in Action Controller Live streaming
-CVE-2026-126073|Moderate|4.8|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:L|not stated|Unknown|Unknown|Action Pack: Possible cache poisoning in Action Pack content negotiation
-CVE-2026-126074|Moderate|4.3|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|Active Storage: Possible DoS vulnerability in Active Storage filename handling
-CVE-2026-126076|Moderate|4.2|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:L/A:N|not stated|Unknown|Unknown|Action Pack: Possible restoration of destroyed sessions in Action Dispatch CacheStore
-CVE-2026-126077|Moderate|6.8|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Action Pack: Possible sensitive session information leak in Active Storage proxy mode
-CVE-2026-126078|Moderate|6.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N|not stated|Unknown|Unknown|Action View: Possible XSS vulnerability in Action View highlight helper
-CVE-2026-126079|Moderate|6.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N|not stated|Unknown|Unknown|Action View: Possible XSS vulnerability in Action View text helpers
-CVE-2026-126082|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Rejected reason: This CVE is a duplicate of another CVE.
-CVE-2026-126084|Moderate|4.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:L/I:L/A:N|not stated|Unknown|Unknown|Active Storage: Unsigned Content-Type in Active Storage GCS direct uploads with cache_control
-CVE-2026-126085|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|Active Storage: Possible circumvention of file size limits in Active Storage direct uploads to Google Cloud Storage
-CVE-2026-126188|Low|3.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Active Storage: Possible local file disclosure in Active Storage video previews and analysis
-CVE-2026-126189|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|Soup Sieve: Quadratic-time denial of service when matching `:has()`

@@ -1,5 +1,19 @@
-# Microsoft MSRC 2026-Nov | fetched 2026-11-30T16:15:18Z | part 5 of 8 | 350 of 2527 CVEs | CVE-2026-126192 to CVE-2026-70193
+# Microsoft MSRC 2026-Nov | fetched 2026-12-01T11:15:36Z | part 5 of 8 | 350 of 2664 CVEs | CVE-2026-126070 to CVE-2026-134703
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-126070|Moderate|6.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N|not stated|Unknown|Unknown|Action View: Possible XSS vulnerability in Action View strip_tags
+CVE-2026-126071|Moderate|5.3|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Active Storage: Possible DoS vulnerability in Active Storage proxy mode via storage errors during streaming
+CVE-2026-126072|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Action Pack: Possible DoS vulnerability in Action Controller Live streaming
+CVE-2026-126073|Moderate|4.8|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:L|not stated|Unknown|Unknown|Action Pack: Possible cache poisoning in Action Pack content negotiation
+CVE-2026-126074|Moderate|4.3|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|Active Storage: Possible DoS vulnerability in Active Storage filename handling
+CVE-2026-126076|Moderate|4.2|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:L/A:N|not stated|Unknown|Unknown|Action Pack: Possible restoration of destroyed sessions in Action Dispatch CacheStore
+CVE-2026-126077|Moderate|6.8|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Action Pack: Possible sensitive session information leak in Active Storage proxy mode
+CVE-2026-126078|Moderate|6.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N|not stated|Unknown|Unknown|Action View: Possible XSS vulnerability in Action View highlight helper
+CVE-2026-126079|Moderate|6.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N|not stated|Unknown|Unknown|Action View: Possible XSS vulnerability in Action View text helpers
+CVE-2026-126082|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Rejected reason: This CVE is a duplicate of another CVE.
+CVE-2026-126084|Moderate|4.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:L/I:L/A:N|not stated|Unknown|Unknown|Active Storage: Unsigned Content-Type in Active Storage GCS direct uploads with cache_control
+CVE-2026-126085|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|Active Storage: Possible circumvention of file size limits in Active Storage direct uploads to Google Cloud Storage
+CVE-2026-126188|Low|3.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Active Storage: Possible local file disclosure in Active Storage video previews and analysis
+CVE-2026-126189|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|Soup Sieve: Quadratic-time denial of service when matching `:has()`
 CVE-2026-126192|Moderate|not stated|none published|not stated|Unknown|Unknown|Soup Sieve: General sibling combinator inside :has() matches untrusted HTML in quadratic time
 CVE-2026-126193|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|Soup Sieve: Uncontrolled recursion in Soup Sieve CSS parser lets nested pseudo-class selectors exhaust the Python call stack
 CVE-2026-126203|Moderate|6.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N|not stated|Unknown|Unknown|Loofah: Mutation XSS in the HTML5 scrubbers through unescaped attribute values
@@ -121,10 +135,21 @@ CVE-2026-128127|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not s
 CVE-2026-128129|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|AIOHTTP: Unbounded buffering of data received during an upgrade request
 CVE-2026-128132|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|AIOHTTP: WebSocket receive queue limits bypassed by small or compressed messages
 CVE-2026-128134|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|NLTK dot2img runs Graphviz 'dot' without the trusted-exec chokepoint, enabling local code execution via a writable PATH element
+CVE-2026-128137|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|NLTK corpus-reader view methods bypass the scoped root sandbox via intermediate-directory symlinks
+CVE-2026-128140|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|NLTK: Downloader cyclic collection indices cause an infinite closure walk
 CVE-2026-128241|Moderate|4.4|CVSS:3.1/AV:L/AC:H/PR:L/UI:R/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|libexpat xmlwf through 2.10.0 Symlink Following via -d Output Directory
 CVE-2026-128885|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Dbus: stack out-of-bounds write in dbus _dbus_poll() select() fallback when file descriptor exceeds fd_setsize
 CVE-2026-128886|Moderate|6.2|CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Dbus: server accept watch can be stalled by blocking nonce-tcp accept_with_noncefile path
 CVE-2026-128987|Moderate|6.2|CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|Dbus: infinite cpu-spin loop in libdbus socket transport when epipe is received during write operations
+CVE-2026-129221|Moderate|5.4|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:L|not stated|Unknown|Unknown|NLTK: ARFF_Formatter Injects Weka ARFF Schema Directives via Attacker-Controlled Class Labels
+CVE-2026-129224|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|NLTK: Uncontrolled recursion in CCG lexicon parser causes denial of service via deeply nested category input
+CVE-2026-129225|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|NLTK: Uncontrolled recursion in DependencyGraph traversal causes denial of service via deep dependency chains
+CVE-2026-129226|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|NLTK: Uncontrolled recursion in semantic-logic type parser causes denial of service via nested type strings
+CVE-2026-129227|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|NLTK: Uncontrolled recursion in Tree.fromlist causes denial of service via deeply nested list input
+CVE-2026-129228|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|NLTK: Uncontrolled recursion in Toolbox settings helpers causes denial of service via deeply nested input
+CVE-2026-129230|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|NLTK: Uncontrolled recursion in WordNet Synset hypernym walkers (max_depth/min_depth/hypernym_paths/hypernym_distances) causes DoS
+CVE-2026-129231|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|NLTK: Quadratic-time DoS in SeekableUnicodeStreamReader.readline on an unterminated corpus line via per-iteration full-buffer rescan
+CVE-2026-129232|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|NLTK: Quadratic CPU exhaustion in NLTK XMLCorpusView.read_block via deeply nested XML corpus tags
 CVE-2026-129289|Critical|not stated|none published|not stated|Unknown|Unknown|PHP-FPM request smuggling through an unread HTTP request body
 CVE-2026-129291|Important|not stated|none published|not stated|Unknown|Unknown|PHP-FPM epoll use-after-free can lead to local privilege escalation
 CVE-2026-129292|Moderate|not stated|none published|not stated|Unknown|Unknown|PHP-FPM status endpoint XSS via unescaped user and script fields
@@ -136,24 +161,66 @@ CVE-2026-129480|Moderate|5.3|CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:L/I:N/A:H|not st
 CVE-2026-129481|Critical|not stated|none published|not stated|Unknown|Unknown|Use-after-free after interrupted session shutdown
 CVE-2026-129483|Critical|9.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Cyrus SASL through 2.1.28 SRP Authentication Bypass via plugins/srp.c
 CVE-2026-129496|Critical|not stated|none published|not stated|Unknown|Unknown|Timezone cache use-after-free can lead to remote code execution
+CVE-2026-129501|Moderate|not stated|none published|not stated|Unknown|Unknown|Double free during DOM XML serialization
 CVE-2026-129506|Moderate|not stated|none published|not stated|Unknown|Unknown|SOAP use-after-free when processing DTD entity references
 CVE-2026-129538|Moderate|not stated|none published|not stated|Unknown|Unknown|PHP-CGI out-of-bounds read and write during PATH_INFO correction
 CVE-2026-129829|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Rsyslog: rsyslog's imuxsock special parser can write beyond a received message's raw buffer when replacing the message timestamp
 CVE-2026-129830|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Rsyslog: out-of-bounds read in tag parsing on imuxsock
+CVE-2026-129832|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Rsyslog: rsyslog: imuxsock buffer underwrite in pid rewriting
+CVE-2026-129833|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Rsyslog: rsyslog: mmanon stack buffer overflow in embedded ipv4-in-ipv6 anonymization
 CVE-2026-129837|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Rsyslog: rsyslog: out-of-bounds read in weekday formatting
+CVE-2026-129839|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|Rsyslog: rsyslog: improper json escaping in option.json="on" template path for quote-only and backslash-only values
 CVE-2026-129857|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Microsoft jxrlib through 1.1 Heap Buffer Overflow via ReadBinaryData Integer Overflow
 CVE-2026-129858|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Microsoft jxrlib through 1.1 Stack Buffer Over-read in ReadWMIHeader
 CVE-2026-129859|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Microsoft jxrlib through 1.1 NULL Pointer Dereference in ImageStrDecDecode
 CVE-2026-129860|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Microsoft jxrlib through 1.1 Reachable Assertion via ParsePFDEntry Orientation Tag
 CVE-2026-129891|Moderate|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N/E:U|not stated|Unknown|Unknown|IO::Socket::SSL::PublicSuffix versions through 2.099 for Perl let an on-path attacker choose the installed public suffix list because update_self_from_url fetches it over cleartext HTTP with no integrity check
 CVE-2026-129892|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|IO::Socket::SSL::PublicSuffix versions through 2.099 for Perl allow code injection via a fetched list line that closes the built-in data heredoc when update_self_from_url rewrites the module's source
+CVE-2026-129926|Moderate|3.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|Authentication identity confusion via NUL-byte injection in SASL PLAIN credentials
+CVE-2026-129927|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Credential exposure via unmasked option value in Python driver object text output
 CVE-2026-129934|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Credential exposure via unmasked option values in Go driver connection string parse errors
 CVE-2026-129935|Moderate|3.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|Authentication identity confusion via NUL-byte injection in SASL PLAIN credentials
 CVE-2026-129975|Important|8.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Gpgme: gpgme: double free in read_status() via crafted signature
 CVE-2026-130065|Moderate|5.3|CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:N/I:H/A:L|not stated|Unknown|Unknown|msgpack-c through 7.0.2 Heap Buffer Overflow via msgpack_vrefbuffer_migrate
 CVE-2026-130335|Low|2.9|CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|Info-ZIP Zip 3.0 (and 3.1 beta through 3.1c) allows OS command injection by an attacker who controls the command line. The victim must use the -T option followed by a filename containing shell metacharacters, on a platform (such as Linux) where a suitable shell is run. This occurs because the system C library function is used. NOTE: there is no known common scenario in which an untrusted filename reaches a zip -T call.
+CVE-2026-130434|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Memory Allocation with Excessive Size Value in Wireshark
+CVE-2026-130435|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Use After Free in Wireshark
+CVE-2026-130436|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Memory Allocation with Excessive Size Value in Wireshark
+CVE-2026-130437|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Divide By Zero in Wireshark
+CVE-2026-130438|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Access of Resource Using Incompatible Type ('Type Confusion') in Wireshark
+CVE-2026-130439|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Uncontrolled Recursion in Wireshark
+CVE-2026-130440|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Out-of-bounds Read in Wireshark
+CVE-2026-130441|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Stack-based Buffer Overflow in Wireshark
+CVE-2026-130442|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Heap-based Buffer Overflow in Wireshark
+CVE-2026-130443|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Use After Free in Wireshark
+CVE-2026-130444|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Access of Resource Using Incompatible Type ('Type Confusion') in Wireshark
+CVE-2026-130445|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Integer Overflow or Wraparound in Wireshark
+CVE-2026-130446|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Buffer Copy without Checking Size of Input ('Classic Buffer Overflow') in Wireshark
+CVE-2026-130447|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|NULL Pointer Dereference in Wireshark
+CVE-2026-130449|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Integer Overflow or Wraparound in Wireshark
+CVE-2026-130450|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Improperly Controlled Sequential Memory Allocation in Wireshark
+CVE-2026-130451|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Loop with Unreachable Exit Condition ('Infinite Loop') in Wireshark
+CVE-2026-130452|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Access of Resource Using Incompatible Type ('Type Confusion') in Wireshark
+CVE-2026-130453|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Uncontrolled Recursion in Wireshark
+CVE-2026-130454|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Heap-based Buffer Overflow in Wireshark
+CVE-2026-130455|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Integer Overflow or Wraparound in Wireshark
+CVE-2026-130456|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Out-of-bounds Read in Wireshark
+CVE-2026-130457|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Uncontrolled Recursion in Wireshark
+CVE-2026-130458|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|NULL Pointer Dereference in Wireshark
+CVE-2026-130459|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Inefficient Algorithmic Complexity in Wireshark
+CVE-2026-130460|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|NULL Pointer Dereference in Wireshark
+CVE-2026-130461|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|NULL Pointer Dereference in Wireshark
+CVE-2026-130462|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Inefficient Algorithmic Complexity in Wireshark
+CVE-2026-130463|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Missing Initialization of a Variable in Wireshark
+CVE-2026-130464|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Buffer Over-read in Wireshark
+CVE-2026-130465|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Inefficient Algorithmic Complexity in Wireshark
+CVE-2026-130466|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Out-of-bounds Read in Wireshark
+CVE-2026-130467|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Out-of-bounds Read in Wireshark
+CVE-2026-130468|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Heap-based Buffer Overflow in Wireshark
+CVE-2026-130469|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Use After Free in Wireshark
 CVE-2026-130644|Important|8.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|Ansible-core: ansible-core: ansible-galaxy collection install path traversal via unvalidated artifact-derived collection name allows file writes and directory deletion outside the collections path
 CVE-2026-130822|Important|7.5|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Valkey: Use-after-free when client eviction frees the client whose command is still executing
+CVE-2026-130888|Moderate|6.1|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:H|not stated|Unknown|Unknown|nbdkit: qcow2dec ZSTD heap over-read via incorrect input buffer size
 CVE-2026-130904|Low|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-130904: Incorrect authorization
 CVE-2026-130905|Moderate|5.4|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:L|not stated|Unknown|Unknown|Chromium CVE-2026-130905: UI misrepresentation
 CVE-2026-130909|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-130909: Use after free
@@ -260,9 +327,22 @@ CVE-2026-131103|Important|3.4|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:L/I:N/A:N|not s
 CVE-2026-131106|Moderate|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-131106: Buffer overflow
 CVE-2026-131842|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|Poppler pdfdetach 24.03.0 through 26.11.0 Path Traversal via Embedded File Names
 CVE-2026-132049|Moderate|4.3|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Lldpd: lldpd: out-of-bounds read in liblldpctl on a short lldp-med location
+CVE-2026-132145|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Rsyslog: rsyslog: omdtls name and fingerprint modes do not verify the dtls server identity
 CVE-2026-132779|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|NGINX ngx_http_write_filter_module module vulnerability
 CVE-2026-132825|Important|7.4|CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Ruby before 3.3.14, 3.4.13, and 4.0.10 has a heap-based buffer overflow during case conversion. One byte can be written outside a buffer for, for example, ISO-8859-1 or Windows-1252.
+CVE-2026-132888|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|Librelp: certificate validation bypass in certvalid tls authentication mode
+CVE-2026-133167|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|OFFIS DCMTK 3.5.4 through 3.7.1 Heap Out-of-Bounds Read via encodeTrueLossless
+CVE-2026-133217|Moderate|3.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L/E:X/RL:O/RC:C|not stated|Unknown|Unknown|OSGeo shapelib dbfopen.c DBFCloneEmpty null pointer dereference
+CVE-2026-133421|Moderate|not stated|none published|not stated|Unknown|Unknown|Quadratic time timedelta validation in Pydantic V1
+CVE-2026-133422|Moderate|not stated|none published|not stated|Unknown|Unknown|Quadratic time unique_items list validation in Pydantic V1
+CVE-2026-133424|Moderate|not stated|none published|not stated|Unknown|Unknown|Validation bypass of aliased fields in TypedDict and dataclasses allowing extra data
+CVE-2026-133426|Moderate|not stated|none published|not stated|Unknown|Unknown|Unbounded exponent in Fraction validation
+CVE-2026-133428|Moderate|not stated|none published|not stated|Unknown|Unknown|Quadratic time and memory multi-host URL validation
 CVE-2026-133487|Low|6.3|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:L/E:P/RL:O/RC:C|not stated|Unknown|Unknown|nodejs undici BalancedPool balanced-pool.js Object.assign prototype pollution
+CVE-2026-133491|Moderate|6.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:L/E:X/RL:O/RC:C|not stated|Unknown|Unknown|Konstanty libmodplug ABC File load_abc.cpp abc_add_drum out-of-bounds
+CVE-2026-133624|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Missing Initialization of a Variable in Wireshark
+CVE-2026-133625|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Out-of-bounds Read in Wireshark
+CVE-2026-133709|Moderate|6.1|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:H|not stated|Unknown|Unknown|C-Blosc2 before 3.4.1 Heap Out-of-Bounds Read via frame_decompress_chunk
 CVE-2026-133730|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Dnsmasq: dhcpv6 relay remote crash via stale pointer in relay_upstream6()
 CVE-2026-133879|Important|7.7|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N/E:U|not stated|Unknown|Unknown|Kubevirt: containerized-data-importer: kubevirt/cdi: cross-namespace pvc clone authorization bypass via user-controlled checkstaticvolume datavolume annotation
 CVE-2026-133919|Moderate|4.9|CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Memory Exhaustion in Elasticsearch Mapping Updates
@@ -270,83 +350,3 @@ CVE-2026-133949|Critical|not stated|none published|not stated|Unknown|Unknown|pi
 CVE-2026-133981|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Elasticsearch Unreachable Exit Condition ('Infinite Loop') Vulnerability
 CVE-2026-134056|Important|6.5|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:H|not stated|Unknown|Unknown|Out-of-bounds write in padded block cipher decryption in AWS-LC
 CVE-2026-134703|Moderate|3.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|libexpat through 2.10.0 Isolated High Surrogate via UTF-16 Conversion
-CVE-2026-134761|Moderate|5.8|CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:L/I:L/A:H|not stated|Unknown|Unknown|libical before 4.0.7 Double Free via icalparser_clean
-CVE-2026-134763|Low|4.0|CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:L|not stated|Unknown|Unknown|FreeRDP before 3.33.1 Use-After-Free via WinPR LinkedList Enumerator
-CVE-2026-134813|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Faye websocket-driver 0.5.0 before 0.8.0 Decompression Bomb via permessage-deflate
-CVE-2026-134832|Moderate|3.3|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Vim 9.2.0405 before 9.2.1352 tagsecure Bypass via Escaped URL in Tags File
-CVE-2026-135168|Moderate|4.8|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:L|not stated|Unknown|Unknown|msgpack-c cpp-3.0.0 through cpp-9.0.0 Out-of-Bounds Read via Boost.X3 Parser
-CVE-2026-135169|Important|6.5|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:H|not stated|Unknown|Unknown|msgpack-c cpp-3.0.0 through cpp-9.0.0 Use-After-Free via Boost.X3 Parser
-CVE-2026-135295|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|FontForge through 20251009 Heap Out-of-Bounds Write via PCF Encodings Table
-CVE-2026-135433|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|FLTK through 1.4.5 Heap Buffer Overflow via Fl_BMP_Image Row Pointer
-CVE-2026-135690|Moderate|3.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|CivetWeb through 1.16 Heap Out-of-Bounds Read via HPACK Huffman Decoder
-CVE-2026-136199|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|libical before 4.0.7 Denial of Service via icalparser_clean() Nesting Level
-CVE-2026-136411|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|BusyBox through 1.38.0 tftpd Absolute Path Traversal via networking/tftp.c
-CVE-2026-136905|Moderate|3.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|libyang through 6.4.13 Incomplete Cleanup in ly_out_reset()
-CVE-2026-136906|Moderate|3.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|libyang through 6.4.13 File Descriptor Leak via ly_in_new_filepath()
-CVE-2026-136907|Moderate|4.8|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N|not stated|Unknown|Unknown|libyang through 6.4.13 Wrong Status Code in ly_in_filepath()
-CVE-2026-136908|Important|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|libyang through 6.4.13 Invalid Pointer Release via ly_in_memory()
-CVE-2026-137067|Moderate|5.3|CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:L/I:N/A:H|not stated|Unknown|Unknown|GNOME libxml2 2.9.10 through 2.15.4 Use-After-Free via xmlValidatePopElement
-CVE-2026-137068|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|libxml2 through 2.15.4 Use-After-Free in xmlFreeNode via reader->faketext
-CVE-2026-137072|Moderate|5.3|CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:L/I:N/A:H|not stated|Unknown|Unknown|GNOME libxml2 2.9.10 through 2.15.4 Use-After-Free in xmlValidatePopElement
-CVE-2026-137073|Moderate|5.8|CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:L/I:L/A:H|not stated|Unknown|Unknown|GNOME libxml2 through 2.15.4 Double Free in xmlReaderNewWalker()
-CVE-2026-137082|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|GNOME libxml2 through 2.15.4 NULL Pointer Dereference in xmlParseStartTag2()
-CVE-2026-137307|Moderate|5.0|CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:L|not stated|Unknown|Unknown|wpa_supplicant 2.7 through 2.12 EAP-FAST Authentication Bypass via wolfSSL Zero Master Secret
-CVE-2026-137327|Moderate|3.3|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|GNU mtools through 4.0.50 Divide-by-Zero via Sectors-per-Cluster in calc_num_clus()
-CVE-2026-137415|Important|7.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L/E:X/RL:O/RC:C|not stated|Unknown|Unknown|Tencent RapidJSON writer.h WriteString integer overflow
-CVE-2026-137570|Moderate|6.3|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|Open Policy Agent before 1.20.0 Symlink File Overwrite via Predictable OCI Store Path
-CVE-2026-14661|Important|8.1|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|PostgreSQL dblink and subscriptions can append to arbitrary files
-CVE-2026-15353|Moderate|not stated|none published|not stated|Unknown|Unknown|SOAP information disclosure through malformed array dimensions
-CVE-2026-16052|Low|not stated|none published|not stated|Unknown|Unknown|Cookie Attribute Injection via Unescaped Semicolons in http.cookies.Morsel
-CVE-2026-16237|Moderate|5.4|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N|not stated|Unknown|Unknown|PostgreSQL INSERT ... ON CONFLICT can read or modify rows despite auto-updatable view WHERE condition
-CVE-2026-16240|Low|3.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|PostgreSQL pg_basebackup can use backup manifest content as a format string
-CVE-2026-18447|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|PostgreSQL output parameter type confusion executes arbitrary code
-CVE-2026-18448|Moderate|not stated|none published|not stated|Unknown|Unknown|Leak SMM RAM from the kernel (Simply TSA after an SMI)
-CVE-2026-19552|Low|not stated|none published|not stated|Unknown|Unknown|ssl.get_server_certificate(addr, ca_certs=...) verifies the chain but never the identity
-CVE-2026-28730|Moderate|not stated|none published|not stated|Unknown|Unknown|Null pointer dereference for some Hyperscan before version v5.4.2.1 within Ring 3: User Applications may allow a denial of service. Unprivileged software adversary with an unauthenticated user combined with a low complexity attack may enable denial of service. This result may potentially occur via local access when attack requirements are not present without special internal knowledge and requires no user interaction. The potential vulnerability may impact the confidentiality (none), integrity (none) and availability (high) of the vulnerable system, resulting in subsequent system confidentiality (none), integrity (none) and availability (none) impacts.
-CVE-2026-33094|Moderate|not stated|none published|not stated|Unknown|Unknown|Out-of-bounds write for some Hyperscan before version v5.4.2.1 within Ring 3: User Applications may allow a denial of service. Unprivileged software adversary with an unauthenticated user combined with a low complexity attack may enable denial of service. This result may potentially occur via local access when attack requirements are present without special internal knowledge and requires no user interaction. The potential vulnerability may impact the confidentiality (none), integrity (low) and availability (high) of the vulnerable system, resulting in subsequent system confidentiality (none), integrity (none) and availability (none) impacts.
-CVE-2026-34017|Moderate|not stated|none published|not stated|Unknown|Unknown|Heap-based buffer overflow for some Hyperscan before version v5.4.2.1 within Ring 3: User Applications may allow a denial of service. Unprivileged software adversary with an unauthenticated user combined with a low complexity attack may enable denial of service. This result may potentially occur via local access when attack requirements are present without special internal knowledge and requires passive user interaction. The potential vulnerability may impact the confidentiality (none), integrity (low) and availability (high) of the vulnerable system, resulting in subsequent system confidentiality (none), integrity (none) and availability (none) impacts.
-CVE-2026-34489|Moderate|not stated|none published|not stated|Unknown|Unknown|Untrusted pointer dereference for some Hyperscan before version v5.4.2.1 within Ring 3: User Applications may allow a denial of service. Unprivileged software adversary with an unauthenticated user combined with a low complexity attack may enable denial of service. This result may potentially occur via local access when attack requirements are present without special internal knowledge and requires no user interaction. The potential vulnerability may impact the confidentiality (none), integrity (low) and availability (high) of the vulnerable system, resulting in subsequent system confidentiality (none), integrity (none) and availability (none) impacts.
-CVE-2026-35190|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Out-of-Bounds Read in TLS 1.3 Key-Share Processing with Suite B Certificate Flag
-CVE-2026-35683|Moderate|not stated|none published|not stated|Unknown|Unknown|Out-of-bounds write for some Intel(R) Multi-Buffer Crypto for IPSec within Ring 3: User Applications may allow a denial of service. Unprivileged software adversary with an unauthenticated user combined with a low complexity attack may enable denial of service. This result may potentially occur via local access when attack requirements are present without special internal knowledge and requires no user interaction. The potential vulnerability may impact the confidentiality (none), integrity (low) and availability (high) of the vulnerable system, resulting in subsequent system confidentiality (none), integrity (none) and availability (none) impacts.
-CVE-2026-40216|Moderate|not stated|none published|not stated|Unknown|Unknown|Out-of-bounds read for some Hyperscan before version v5.4.2.1 within Ring 3: User Applications may allow a denial of service. Unprivileged software adversary with an authenticated user combined with a low complexity attack may enable denial of service. This result may potentially occur via local access when attack requirements are not present without special internal knowledge and requires no user interaction. The potential vulnerability may impact the confidentiality (low), integrity (none) and availability (low) of the vulnerable system, resulting in subsequent system confidentiality (none), integrity (none) and availability (none) impacts.
-CVE-2026-40424|Moderate|not stated|none published|not stated|Unknown|Unknown|Out-of-bounds read for some Hyperscan before version v5.4.2.1 within Ring 3: User Applications may allow a denial of service. Unprivileged software adversary with an unauthenticated user combined with a low complexity attack may enable denial of service. This result may potentially occur via local access when attack requirements are present without special internal knowledge and requires no user interaction. The potential vulnerability may impact the confidentiality (low), integrity (none) and availability (high) of the vulnerable system, resulting in subsequent system confidentiality (none), integrity (none) and availability (none) impacts.
-CVE-2026-40694|Moderate|not stated|none published|not stated|Unknown|Unknown|Out-of-bounds write for some Hyperscan before version v5.4.2.1 within Ring 3: User Applications may allow a denial of service. Unprivileged software adversary with an authenticated user combined with a low complexity attack may enable denial of service. This result may potentially occur via local access when attack requirements are present without special internal knowledge and requires no user interaction. The potential vulnerability may impact the confidentiality (low), integrity (low) and availability (high) of the vulnerable system, resulting in subsequent system confidentiality (none), integrity (none) and availability (none) impacts.
-CVE-2026-46675|not stated|not stated|none published|not stated|Unknown|Unknown|
-CVE-2026-50691|Critical|9.9|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Microsoft 365 Copilot Elevation of Privilege Vulnerability
-CVE-2026-54913|Moderate|not stated|none published|not stated|Unknown|Unknown|WebAssembly Micro Runtime: Missing `ref.null` heap-type validation in `load_init_expr` leaks host stack memory to the WebAssembly guest
-CVE-2026-54914|Important|not stated|none published|not stated|Unknown|Unknown|WebAssembly Micro Runtime: Heap Buffer Overflow in WAMR WASI poll_oneoff Output Buffer
-CVE-2026-56438|Moderate|not stated|none published|not stated|Unknown|Unknown|Uncontrolled search path for the libva software for all versions within Ring 3: User Applications may allow an escalation of privilege. Unprivileged software adversary with an authenticated user combined with a high complexity attack may enable escalation of privilege. This result may potentially occur via local access when attack requirements are present without special internal knowledge and requires active user interaction. The potential vulnerability may impact the confidentiality (high), integrity (high) and availability (high) of the vulnerable system, resulting in subsequent system confidentiality (none), integrity (none) and availability (none) impacts.
-CVE-2026-58406|Moderate|6.5|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|avahi-daemon crashes on receiving resource records where names contain bytes >= 128 (on NetBSD)
-CVE-2026-59987|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|Avahi: Reachable assertion in dbus_prepare_record_browser_object
-CVE-2026-62841|Critical|10.0|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Azure Event Grid Elevation of Privilege Vulnerability
-CVE-2026-62903|Important|not stated|none published|Information Disclosure|No|No|Microsoft.Data.SqlClient Information Disclosure Vulnerability
-CVE-2026-63540|Moderate|not stated|none published|not stated|Unknown|Unknown|Heap-based buffer overflow for some Hyperscan before version v5.4.2.1 within Ring 3: User Applications may allow a denial of service. Unprivileged software adversary with an unauthenticated user combined with a low complexity attack may enable denial of service. This result may potentially occur via local access when attack requirements are not present without special internal knowledge and requires passive user interaction. The potential vulnerability may impact the confidentiality (none), integrity (low) and availability (high) of the vulnerable system, resulting in subsequent system confidentiality (none), integrity (none) and availability (none) impacts.
-CVE-2026-6460|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|PostgreSQL type confusion after ALTER ... SET DATA TYPE executes arbitrary code
-CVE-2026-6467|Important|7.2|CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|PostgreSQL extension script schema mishandling executes arbitrary SQL
-CVE-2026-65817|Critical|8.3|CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Azure Managed Instance for Apache Cassandra Remote Code Execution Vulnerability
-CVE-2026-66801|Important|not stated|none published|Remote Code Execution|No|No|Microsoft Xbox Remote Code Execution Vulnerability
-CVE-2026-66813|Important|8.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Microsoft SQL Server Elevation of Privilege Vulnerability
-CVE-2026-67372|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Microsoft SQL Server Remote Code Execution Vulnerability
-CVE-2026-67374|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Microsoft SQL Server Remote Code Execution Vulnerability
-CVE-2026-67375|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Microsoft SQL Server Elevation of Privilege Vulnerability
-CVE-2026-67382|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Microsoft SQL Server Information Disclosure Vulnerability
-CVE-2026-67387|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Microsoft SQL Server Elevation of Privilege Vulnerability
-CVE-2026-67391|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Microsoft SQL Server Remote Code Execution Vulnerability
-CVE-2026-67632|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Microsoft SQL Server Remote Code Execution Vulnerability
-CVE-2026-67637|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Microsoft SQL Server Remote Code Execution Vulnerability
-CVE-2026-67646|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Microsoft SQL Server Remote Code Execution Vulnerability
-CVE-2026-68510|Moderate|not stated|none published|not stated|Unknown|Unknown|bit-vec: unsoundness arising with `deserialize` then `get_unchecked`
-CVE-2026-68783|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Microsoft SQL Server Information Disclosure Vulnerability
-CVE-2026-69260|Important|not stated|none published|not stated|Unknown|Unknown|Git LFS may attempt arbitrary remote commands via crafted SSH URLs
-CVE-2026-69261|Important|not stated|none published|not stated|Unknown|Unknown|Git LFS may leak HTTP headers after redirections
-CVE-2026-69327|Important|7.4|CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Windows Remote Desktop Services Remote Code Execution Vulnerability
-CVE-2026-69437|Critical|8.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Azure AI Foundry Information Disclosure Vulnerability
-CVE-2026-6949|not stated|not stated|none published|not stated|Unknown|Unknown|
-CVE-2026-69565|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Windows Remote Desktop Services Remote Code Execution Vulnerability
-CVE-2026-69899|Critical|9.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N/E:U/RL:O/RC:C|Spoofing|No|No|Azure DevTest Labs Spoofing Vulnerability
-CVE-2026-69901|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Spoofing|No|No|Microsoft Teams for Android Spoofing Vulnerability
-CVE-2026-70003|Important|8.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:N/E:U/RL:O/RC:C|Security Feature Bypass|No|No|JDBC Driver for SQL Server Security Feature Bypass Vulnerability
-CVE-2026-70094|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Visual Studio Code Remote Code Execution Vulnerability
-CVE-2026-70120|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Microsoft Bluetooth Driver Elevation of Privilege Vulnerability
-CVE-2026-70182|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Bind Filter Driver Elevation of Privilege Vulnerability
-CVE-2026-70193|Critical|9.9|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Microsoft Office SharePoint Remote Code Execution Vulnerability

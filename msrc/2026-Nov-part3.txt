@@ -1,5 +1,17 @@
-# Microsoft MSRC 2026-Nov | fetched 2026-11-30T16:15:18Z | part 3 of 8 | 350 of 2527 CVEs | CVE-2026-119816 to CVE-2026-121166
+# Microsoft MSRC 2026-Nov | fetched 2026-12-01T11:15:36Z | part 3 of 8 | 350 of 2664 CVEs | CVE-2026-119397 to CVE-2026-121143
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-119397|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Kernel Transaction Manager Elevation of Privilege Vulnerability
+CVE-2026-119398|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Installer Elevation of Privilege Vulnerability
+CVE-2026-119399|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Installer Elevation of Privilege Vulnerability
+CVE-2026-119401|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Broadcast DVR User Service Elevation of Privilege Vulnerability
+CVE-2026-119402|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Broadcast DVR User Service Elevation of Privilege Vulnerability
+CVE-2026-119403|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Broadcast DVR User Service Elevation of Privilege Vulnerability
+CVE-2026-119404|Important|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:N/E:U/RL:O/RC:C|Security Feature Bypass|No|No|Windows Client for NFS Security Feature Bypass Vulnerability
+CVE-2026-119405|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Backup Engine Elevation of Privilege Vulnerability
+CVE-2026-119443|Moderate|not stated|none published|not stated|Unknown|Unknown|XML Scan Untrusted DTD Which May Result in out of Memory Crash
+CVE-2026-119618|not stated|8.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Apache HTTP Server: mod_http2: heap corruption and RCE in assign_headers
+CVE-2026-119741|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|rsync < 3.5.2 Denial of Service via hash_search() Checksum Collisions
+CVE-2026-119776|Moderate|not stated|none published|not stated|Unknown|Unknown|frr: ospf6d fails to enforce all OSPFv3 packets use IPv6 link-local addresses
 CVE-2026-119816|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Microsoft Account Sign-in Assistant Elevation of Privilege Vulnerability
 CVE-2026-119817|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Shell Elevation of Privilege Vulnerability
 CVE-2026-119818|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Text Services Framework Elevation of Privilege Vulnerability
@@ -338,15 +350,3 @@ CVE-2026-121140|Important|8.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H|not s
 CVE-2026-121141|Low|5.4|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-121141: Improper input validation
 CVE-2026-121142|Low|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-121142: Incorrect authorization
 CVE-2026-121143|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-121143: Uninitialized resource
-CVE-2026-121148|Important|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-121148: Use after free
-CVE-2026-121156|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-121156: Buffer overflow
-CVE-2026-121157|Low|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-121157: Incorrect authorization
-CVE-2026-121158|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-121158: Information leak
-CVE-2026-121159|Low|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-121159: Incorrect authorization
-CVE-2026-121160|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-121160: Out of bounds read
-CVE-2026-121161|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-121161: Information leak
-CVE-2026-121162|Low|5.4|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:L|not stated|Unknown|Unknown|Chromium CVE-2026-121162: UI misrepresentation
-CVE-2026-121163|Moderate|8.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-121163: Improper input validation
-CVE-2026-121164|Moderate|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-121164: Incorrect authorization
-CVE-2026-121165|Low|5.4|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:L|not stated|Unknown|Unknown|Chromium CVE-2026-121165: UI misrepresentation
-CVE-2026-121166|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-121166: Type confusion
