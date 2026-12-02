@@ -1,5 +1,23 @@
-# Microsoft MSRC 2026-Nov | fetched 2026-12-01T23:14:25Z | part 4 of 8 | 350 of 2664 CVEs | CVE-2026-121148 to CVE-2026-126069
+# Microsoft MSRC 2026-Nov | fetched 2026-12-02T17:53:19Z | part 4 of 9 | 350 of 2922 CVEs | CVE-2026-121125 to CVE-2026-125332
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-121125|Low|5.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-121125: Information leak
+CVE-2026-121126|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-121126: Use after free
+CVE-2026-121127|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-121127: Use after free
+CVE-2026-121128|Moderate|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-121128: Use after free
+CVE-2026-121129|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-121129: Use after free
+CVE-2026-121130|Low|5.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-121130: Observable discrepancy
+CVE-2026-121131|Important|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-121131: Use after free
+CVE-2026-121132|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-121132: Information leak
+CVE-2026-121133|Important|8.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-121133: Incorrect reference resolution
+CVE-2026-121134|Low|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-121134: Information loss
+CVE-2026-121135|Moderate|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-121135: Security issue
+CVE-2026-121136|Moderate|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-121136: Missing authorization
+CVE-2026-121137|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-121137: Type confusion
+CVE-2026-121138|Low|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-121138: Observable discrepancy
+CVE-2026-121140|Important|8.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-121140: Out of bounds read
+CVE-2026-121141|Low|5.4|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-121141: Improper input validation
+CVE-2026-121142|Low|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-121142: Incorrect authorization
+CVE-2026-121143|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-121143: Uninitialized resource
 CVE-2026-121148|Important|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-121148: Use after free
 CVE-2026-121156|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-121156: Buffer overflow
 CVE-2026-121157|Low|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-121157: Incorrect authorization
@@ -332,21 +350,3 @@ CVE-2026-125252|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:N/I:N/A:H|not st
 CVE-2026-125253|Moderate|5.3|CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:L/I:N/A:H|not stated|Unknown|Unknown|FFmpeg through 9.0.2 VP9 CBS Superframe Integer Overflow Out-of-Bounds Read
 CVE-2026-125283|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|NGINX try_files vulnerability
 CVE-2026-125332|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Forge: TLS client crash on an unsupported ServerHello compression method
-CVE-2026-125333|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Forge: ReDoS in forge.http response header and cookie trimming
-CVE-2026-125334|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Forge: TLS client crash on a handshake record received without a session
-CVE-2026-125335|Low|3.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|Forge: Ed25519 signature verification accepts small-order public keys
-CVE-2026-125336|Important|7.4|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Forge: X.509 nameConstraints not enforced by verifyCertificateChain()
-CVE-2026-125342|Moderate|4.7|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-125342: Uninitialized resource
-CVE-2026-125344|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-125344: Type confusion
-CVE-2026-125347|not stated|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-125347: Incorrect authorization
-CVE-2026-125348|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-125348: Out of bounds write
-CVE-2026-125350|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:H|not stated|Unknown|Unknown|Use after free in XML in Google Chrome prior to 157.0.8103.50 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)
-CVE-2026-125658|Moderate|not stated|none published|not stated|Unknown|Unknown|Use after free in erts file name normalization on macOS
-CVE-2026-125683|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Qemu-kvm: client-triggered assertion failure in nbd_negotiate_options via nbd_opt_set_meta_context with over-long option length
-CVE-2026-125709|Moderate|4.2|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:L/A:L|not stated|Unknown|Unknown|Libstdc++: overflow leaves streambuf in inconsistent state on i/o error.
-CVE-2026-126062|Low|3.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Nokogiri : Possible SSRF on JRuby when resolving external DTDs or entities with `NONET` set
-CVE-2026-126063|Low|not stated|none published|not stated|Unknown|Unknown|Nokogiri: Mutation XSS through `noscript` content in Nokogiri's HTML5 serializer
-CVE-2026-126064|Low|not stated|none published|not stated|Unknown|Unknown|Nokogiri: Possible Use-After-Free when setting an attribute value via `Nokogiri::XML::Node#[]=` or `#lang=`
-CVE-2026-126067|Low|3.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|Action Pack: Missing SameSite attribute on session cookies from Action Pack session stores
-CVE-2026-126068|Low|3.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|Action Mailbox: Possible signature replay in Action Mailbox Mailgun ingress
-CVE-2026-126069|Moderate|4.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:L/I:L/A:N|not stated|Unknown|Unknown|Action View: Possible XSS vulnerability in Action View tag helpers

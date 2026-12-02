@@ -1,5 +1,24 @@
-# Microsoft MSRC 2026-Nov | fetched 2026-12-01T23:14:25Z | part 5 of 8 | 350 of 2664 CVEs | CVE-2026-126070 to CVE-2026-134703
+# Microsoft MSRC 2026-Nov | fetched 2026-12-02T17:53:19Z | part 5 of 9 | 350 of 2922 CVEs | CVE-2026-125333 to CVE-2026-132888
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-125333|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Forge: ReDoS in forge.http response header and cookie trimming
+CVE-2026-125334|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Forge: TLS client crash on a handshake record received without a session
+CVE-2026-125335|Low|3.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|Forge: Ed25519 signature verification accepts small-order public keys
+CVE-2026-125336|Important|7.4|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Forge: X.509 nameConstraints not enforced by verifyCertificateChain()
+CVE-2026-125342|Moderate|4.7|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-125342: Uninitialized resource
+CVE-2026-125344|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-125344: Type confusion
+CVE-2026-125347|not stated|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-125347: Incorrect authorization
+CVE-2026-125348|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-125348: Out of bounds write
+CVE-2026-125350|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:H|not stated|Unknown|Unknown|Use after free in XML in Google Chrome prior to 157.0.8103.50 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)
+CVE-2026-125396|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Ghostscript before 10.08.0 -dSAFER Bypass via .putgstringcopy .forceput Recovery
+CVE-2026-125658|Moderate|not stated|none published|not stated|Unknown|Unknown|Use after free in erts file name normalization on macOS
+CVE-2026-125683|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Qemu-kvm: client-triggered assertion failure in nbd_negotiate_options via nbd_opt_set_meta_context with over-long option length
+CVE-2026-125709|Moderate|4.2|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:L/A:L|not stated|Unknown|Unknown|Libstdc++: overflow leaves streambuf in inconsistent state on i/o error.
+CVE-2026-126062|Low|3.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Nokogiri : Possible SSRF on JRuby when resolving external DTDs or entities with `NONET` set
+CVE-2026-126063|Low|not stated|none published|not stated|Unknown|Unknown|Nokogiri: Mutation XSS through `noscript` content in Nokogiri's HTML5 serializer
+CVE-2026-126064|Low|not stated|none published|not stated|Unknown|Unknown|Nokogiri: Possible Use-After-Free when setting an attribute value via `Nokogiri::XML::Node#[]=` or `#lang=`
+CVE-2026-126067|Low|3.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|Action Pack: Missing SameSite attribute on session cookies from Action Pack session stores
+CVE-2026-126068|Low|3.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|Action Mailbox: Possible signature replay in Action Mailbox Mailgun ingress
+CVE-2026-126069|Moderate|4.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:L/I:L/A:N|not stated|Unknown|Unknown|Action View: Possible XSS vulnerability in Action View tag helpers
 CVE-2026-126070|Moderate|6.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N|not stated|Unknown|Unknown|Action View: Possible XSS vulnerability in Action View strip_tags
 CVE-2026-126071|Moderate|5.3|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Active Storage: Possible DoS vulnerability in Active Storage proxy mode via storage errors during streaming
 CVE-2026-126072|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Action Pack: Possible DoS vulnerability in Action Controller Live streaming
@@ -331,22 +350,3 @@ CVE-2026-132145|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N|not st
 CVE-2026-132779|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|NGINX ngx_http_write_filter_module module vulnerability
 CVE-2026-132825|Important|7.4|CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Ruby before 3.3.14, 3.4.13, and 4.0.10 has a heap-based buffer overflow during case conversion. One byte can be written outside a buffer for, for example, ISO-8859-1 or Windows-1252.
 CVE-2026-132888|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|Librelp: certificate validation bypass in certvalid tls authentication mode
-CVE-2026-133167|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|OFFIS DCMTK 3.5.4 through 3.7.1 Heap Out-of-Bounds Read via encodeTrueLossless
-CVE-2026-133217|Moderate|3.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L/E:X/RL:O/RC:C|not stated|Unknown|Unknown|OSGeo shapelib dbfopen.c DBFCloneEmpty null pointer dereference
-CVE-2026-133421|Moderate|not stated|none published|not stated|Unknown|Unknown|Quadratic time timedelta validation in Pydantic V1
-CVE-2026-133422|Moderate|not stated|none published|not stated|Unknown|Unknown|Quadratic time unique_items list validation in Pydantic V1
-CVE-2026-133424|Moderate|not stated|none published|not stated|Unknown|Unknown|Validation bypass of aliased fields in TypedDict and dataclasses allowing extra data
-CVE-2026-133426|Moderate|not stated|none published|not stated|Unknown|Unknown|Unbounded exponent in Fraction validation
-CVE-2026-133428|Moderate|not stated|none published|not stated|Unknown|Unknown|Quadratic time and memory multi-host URL validation
-CVE-2026-133487|Low|6.3|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:L/E:P/RL:O/RC:C|not stated|Unknown|Unknown|nodejs undici BalancedPool balanced-pool.js Object.assign prototype pollution
-CVE-2026-133491|Moderate|6.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:L/E:X/RL:O/RC:C|not stated|Unknown|Unknown|Konstanty libmodplug ABC File load_abc.cpp abc_add_drum out-of-bounds
-CVE-2026-133624|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Missing Initialization of a Variable in Wireshark
-CVE-2026-133625|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Out-of-bounds Read in Wireshark
-CVE-2026-133709|Moderate|6.1|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:H|not stated|Unknown|Unknown|C-Blosc2 before 3.4.1 Heap Out-of-Bounds Read via frame_decompress_chunk
-CVE-2026-133730|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Dnsmasq: dhcpv6 relay remote crash via stale pointer in relay_upstream6()
-CVE-2026-133879|Important|7.7|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N/E:U|not stated|Unknown|Unknown|Kubevirt: containerized-data-importer: kubevirt/cdi: cross-namespace pvc clone authorization bypass via user-controlled checkstaticvolume datavolume annotation
-CVE-2026-133919|Moderate|4.9|CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Memory Exhaustion in Elasticsearch Mapping Updates
-CVE-2026-133949|Critical|not stated|none published|not stated|Unknown|Unknown|pip bundles compromised eMudhra certificates via certifi
-CVE-2026-133981|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Elasticsearch Unreachable Exit Condition ('Infinite Loop') Vulnerability
-CVE-2026-134056|Important|6.5|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:H|not stated|Unknown|Unknown|Out-of-bounds write in padded block cipher decryption in AWS-LC
-CVE-2026-134703|Moderate|3.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|libexpat through 2.10.0 Isolated High Surrogate via UTF-16 Conversion

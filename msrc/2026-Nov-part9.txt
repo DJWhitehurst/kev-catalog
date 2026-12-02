@@ -1,0 +1,124 @@
+# Microsoft MSRC 2026-Nov | fetched 2026-12-02T17:53:19Z | part 9 of 9 | 122 of 2922 CVEs | CVE-2026-99685 to CVE-2026-99995
+# cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-99685|Moderate|8.4|CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|iommu/virtio: Reset device before deleting virtqueues on probe failure
+CVE-2026-99686|not stated|7.8|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|vhost: fix used ring index wrap in vhost_add_used_n_in_order
+CVE-2026-99687|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|vhost-scsi: zero misaligned I/O bounce pages
+CVE-2026-99688|Moderate|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|net/sched: sch_qfq: prevent aggregate self-replacement
+CVE-2026-99689|Low|2.3|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:L/E:U|not stated|Unknown|Unknown|xfs: fix temporary cursor leak in btree shift corruption paths
+CVE-2026-99690|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|ocfs2: cache the mount context for dentry lock callbacks
+CVE-2026-99691|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|ocfs2/cluster: unlink socket containers before releasing resources
+CVE-2026-99692|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|ocfs2: stop recovery before shutting down local allocators
+CVE-2026-99693|Moderate|6.2|CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|ocfs2/dlm: serialize migration MLE cleanup on failure
+CVE-2026-99694|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:L/E:U|not stated|Unknown|Unknown|ocfs2: do not index before the entry array when dividing an empty bucket
+CVE-2026-99695|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H/E:U|not stated|Unknown|Unknown|ocfs2: find the xattr entry again after converting a block to a bucket
+CVE-2026-99696|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|ocfs2: find the xattr entry again after defragmenting a bucket
+CVE-2026-99697|Moderate|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|mm: memcontrol: fix NULL pointer deref and UAF from high_work_func() on dying memcg
+CVE-2026-99698|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|mm/cma: accept memory of CMA areas reserved at a fixed address
+CVE-2026-99699|not stated|not stated|none published|not stated|Unknown|Unknown|mm/cma: accept memory of multi-range CMA areas
+CVE-2026-99701|Moderate|5.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:L/E:U|not stated|Unknown|Unknown|mm/ksm: fix userfaultfd protection during merge and unmerge
+CVE-2026-99703|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|mm/hugetlb: fix mremap deadlock when PMD sharing is possible
+CVE-2026-99704|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|mm/page-writeback: avoid 32-bit overflow in dirty threshold shares
+CVE-2026-99705|not stated|not stated|none published|not stated|Unknown|Unknown|mm: memory: fix truncation removing mapped folios
+CVE-2026-99707|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|mm/khugepaged: flush deferred unmaps before dropping a failed folio
+CVE-2026-99708|not stated|not stated|none published|not stated|Unknown|Unknown|ipv6: reject wrapped temporary address preferred lifetimes
+CVE-2026-99710|Moderate|6.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|KVM: x86/mmu: Cap number of parent PTEs per SP at 1000 (the arbitrary rmap limit)
+CVE-2026-99711|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|KVM: nVMX: Process each host MSR entry at most once when unwinding failed VM-Entry
+CVE-2026-99712|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|KVM: x86: Conditionally resched when restarting REP string emulation
+CVE-2026-99713|Moderate|6.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|KVM: x86/mmu: Conditionally resched when retrying gPTE walk on A/D update failure
+CVE-2026-99717|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|hwmon: (pmbus/q54sj108a2) Add missing NULL pointer check
+CVE-2026-99718|Low|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|hwmon: (peci/dimmtemp) Fix devres leak and UAF on concurrent unbind
+CVE-2026-99719|Moderate|5.6|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:L/I:L/A:H/E:U|not stated|Unknown|Unknown|hwmon: (lm87) Fix drvdata type confusion in vrm_show() and vrm_store()
+CVE-2026-99721|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|hwmon: (aquacomputer_d5next) reject short status reports
+CVE-2026-99722|Moderate|6.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|vringh: bound top-level re-entry into indirect tables
+CVE-2026-99723|Low|3.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L/E:U|not stated|Unknown|Unknown|vhost-vdpa: fix pinned page leak in vhost_vdpa_pa_map() error path
+CVE-2026-99725|Moderate|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|cipso: fix optlen corruption in cipso_v4_delopt()
+CVE-2026-99729|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|mm/rmap: handle device-exclusive entries in folio_referenced_one()
+CVE-2026-99730|Moderate|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|mm/filemap: finish fault cleanup before dropping the fault lock
+CVE-2026-99731|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|mm/filemap: don't lose a folio lock wakeup to a signal
+CVE-2026-99732|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|mm/filemap: read mapping->a_ops->free_folio under i_lock
+CVE-2026-99734|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|mm/shmem: make shmem_file() check the file's inode
+CVE-2026-99735|Moderate|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|mm/mglru: don't use stack pointers when walking PUD and PMD tables
+CVE-2026-99736|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|mm/shmem: fix accounting of swapin-error markers
+CVE-2026-99740|not stated|not stated|none published|not stated|Unknown|Unknown|mm/shmem: stop retrying folios that cannot be split
+CVE-2026-99741|Low|3.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L/E:U|not stated|Unknown|Unknown|tmpfs: keep the quota soft limits of an unused id
+CVE-2026-99742|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|mm/mempolicy: charge shared policy nodes
+CVE-2026-99743|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|ksmbd: grant a POSIX ACL group entry only to the group's members
+CVE-2026-99744|Moderate|7.1|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:H|not stated|Unknown|Unknown|net: atl1c: drop oversized RX frames instead of panicking
+CVE-2026-99745|not stated|not stated|none published|not stated|Unknown|Unknown|x86/bugs: Select the BHI mitigation based on the attack vector properly
+CVE-2026-99749|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|ksmbd: enforce the read-only share flag when creating a stream
+CVE-2026-99750|Moderate|6.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:L/E:U|not stated|Unknown|Unknown|ksmbd: require DELETE access for delete-on-close opens
+CVE-2026-99751|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|bpf: Fix skb_pull() BUG in __bpf_redirect_neigh()
+CVE-2026-99752|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|drm/loongson: Handle buffer mapping failures when clearing a BO
+CVE-2026-99753|Moderate|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|drm/loongson: Fix double free on BO initialization failure
+CVE-2026-99754|Moderate|7.1|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:H|not stated|Unknown|Unknown|scsi: target: Verify the iSCSI ISID is null-terminated
+CVE-2026-99755|not stated|not stated|none published|not stated|Unknown|Unknown|ptp: fix use-after-free in extts_fifo_show() reading tsevqs unlocked
+CVE-2026-99756|Moderate|6.3|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:H/A:H/E:U|not stated|Unknown|Unknown|btrfs: prevent deleting the wrong subvolume by ID
+CVE-2026-99757|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|btrfs: sysfs: restore NOFS context on early return in btrfs_sysfs_add_block_group_type()
+CVE-2026-99758|Moderate|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|sctp: account for chunk padding in sctp_init_cause()
+CVE-2026-99759|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H/E:U|not stated|Unknown|Unknown|batman-adv: tt: don't drop local events queued during TVLV update
+CVE-2026-99760|Moderate|7.6|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:H|not stated|Unknown|Unknown|batman-adv: tt: ignore ROAM flag of received ADD changes
+CVE-2026-99761|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|batman-adv: stop originator purge worker before freeing TT
+CVE-2026-99762|not stated|not stated|none published|not stated|Unknown|Unknown|batman-adv: mcast: validate tracker padding before forwarding
+CVE-2026-99763|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|9p: don't decrement a server-owned zero nlink
+CVE-2026-99764|Moderate|6.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|9p/xen: validate the response size from the backend
+CVE-2026-99765|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|scsi: target: Fix demo-mode dynamic ACL dev-entry UAF vs LUN teardown
+CVE-2026-99766|not stated|not stated|none published|not stated|Unknown|Unknown|scsi: aic79xx: Fix NULL pointer dereference in device reset
+CVE-2026-99767|not stated|not stated|none published|not stated|Unknown|Unknown|xfrm4: use a full socket for local errors
+CVE-2026-99768|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|wifi: mac80211: reinstate IEEE80211_TX_CTL_AMPDU flag in ieee80211_tx_prep_agg()
+CVE-2026-99769|not stated|not stated|none published|not stated|Unknown|Unknown|drm/vc4: Drop the BO reservations outside of job_lock
+CVE-2026-99770|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|drm/vc4: Publish the output fence outside of job_lock
+CVE-2026-99771|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|wifi: mac80211: reload TDLS header pointer after skb_linearize()
+CVE-2026-99773|Moderate|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|drm/drm_crtc: ensure dma_fence_ops remain valid during device unbind
+CVE-2026-99774|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|xfrm: espintcp: reorder operations within espintcp_init_sk
+CVE-2026-99775|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|xfrm: interface: validate the IP header on xmit
+CVE-2026-99776|not stated|not stated|none published|not stated|Unknown|Unknown|net/9p/usbg: clear stale client pointer on close
+CVE-2026-99777|not stated|not stated|none published|not stated|Unknown|Unknown|net/9p/usbg: remove bogus context initialization in alloc_requests
+CVE-2026-99778|not stated|not stated|none published|not stated|Unknown|Unknown|net/9p/usbg: fix out_req buffer leak in disable_usb9pfs
+CVE-2026-99779|not stated|not stated|none published|not stated|Unknown|Unknown|net/9p/usbg: call disable_usb9pfs() from usb9pfs_disable()
+CVE-2026-99780|not stated|not stated|none published|not stated|Unknown|Unknown|net/9p/usbg: always reset completion when disconnecting
+CVE-2026-99781|not stated|not stated|none published|not stated|Unknown|Unknown|net/9p/usbg: set client to Disconnected on usb9pfs_disable
+CVE-2026-99782|not stated|not stated|none published|not stated|Unknown|Unknown|net/9p/usbg: also disable endpoints on p9_usbg_close
+CVE-2026-99783|not stated|not stated|none published|not stated|Unknown|Unknown|net/9p/usbg: Fix use-after-free in disable_usb9pfs()
+CVE-2026-99784|Low|4.0|CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L/E:U|not stated|Unknown|Unknown|9p/xen: fix refcount leak in p9_xen_response() on wrong tag
+CVE-2026-99785|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|9p/trans_virtio: reject mount tags longer than NAME_MAX at probe
+CVE-2026-99786|Moderate|4.8|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N/E:U|not stated|Unknown|Unknown|xfrm: retry inexact policy lookup after node reinsertion
+CVE-2026-99788|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|ACPI: CPPC: Validate FFH register fields before hardware access
+CVE-2026-99790|not stated|not stated|none published|not stated|Unknown|Unknown|NFSD: stop registering with rpcbind after a failure in listener_set
+CVE-2026-99791|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|xfs: improve dirent bounds checking in scrub and repair
+CVE-2026-99792|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|smb/server: prevent file publication after tree disconnect
+CVE-2026-99793|Moderate|8.1|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Bluetooth: L2CAP: Only accept connection responses to outstanding requests
+CVE-2026-99794|Important|8.3|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:L|not stated|Unknown|Unknown|Bluetooth: L2CAP: Reject signalling responses in invalid states
+CVE-2026-99795|not stated|not stated|none published|not stated|Unknown|Unknown|cxl/features: Ensure that count is set before access to ent[] __counted_by()
+CVE-2026-99796|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|io_uring/poll: cancel all matching requests in one pass
+CVE-2026-99797|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|io_uring/cancel: drop sqd->lock while SQPOLL waits
+CVE-2026-99798|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|io_uring: defer foreign io-wq enqueues to task_work
+CVE-2026-99799|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|io_uring/sqpoll: don't wait for the thread to exit
+CVE-2026-99804|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|io_uring/io-wq: save worker type before dropping its reference
+CVE-2026-99809|Low|2.5|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|vfio/platform: prevent read-only region mappings from becoming writable
+CVE-2026-99810|Low|2.5|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|vfio/fsl-mc: prevent read-only region mappings from becoming writable
+CVE-2026-99811|Low|2.5|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|vfio/cdx: prevent read-only region mappings from becoming writable
+CVE-2026-99818|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N/E:U|not stated|Unknown|Unknown|fs/ntfs3: do not mark frame pages uptodate on read error
+CVE-2026-99821|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|ceph: fix off-by-one NUL termination in decode_encrypted_symlink()
+CVE-2026-99823|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|x86/bugs: Mitigate TSA on AMD Zen5
+CVE-2026-99831|Low|2.3|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|apparmor: fix profile leak when a policy load fails
+CVE-2026-99836|Moderate|6.0|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|apparmor: check accept index + 1 is in bounds
+CVE-2026-99860|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|inet: frags: prevent acceptance of partially authenticated reassembly
+CVE-2026-99873|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|drm/amdkfd: tear down KFD processes before early fini_sw on disconnect
+CVE-2026-99874|Moderate|6.3|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|drm/amdkfd: Validate the control stack of a restored queue
+CVE-2026-99877|Low|2.5|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|LoongArch: Only send SIGTRAP signal if necessary in do_watch()
+CVE-2026-99881|Moderate|6.1|CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|ALSA: ua101: Bound packet copies by the PCM buffer size
+CVE-2026-99892|Important|8.2|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:H|not stated|Unknown|Unknown|ceph: validate fscrypt auth blob length
+CVE-2026-99904|Critical|9.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|ceph: fix longname buffer overflow in ceph_fname_to_usr()
+CVE-2026-99908|Low|2.5|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|tick/nohz: Reevaluate the tick for kicks flushed outside hardirq
+CVE-2026-99910|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|mm: multi-gen LRU: fix NULL lruvec->pgdat deref with memcg disabled on cmdline
+CVE-2026-99928|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|mm/hugetlb: don't clear the resv_map of a VMA whose lock is held
+CVE-2026-99932|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|scsi: ufs: core: Remove completed-without-interrupt path in ufshcd_abort()
+CVE-2026-99934|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|scsi: sd: Mark the disk dead if runtime resume fails in sd_remove()
+CVE-2026-99937|Moderate|6.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:H|not stated|Unknown|Unknown|scsi: ufs: bsg: Validate request_len before accessing request
+CVE-2026-99939|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|scsi: ufs: bsg: Complete the job on error
+CVE-2026-99953|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|exportfs: Release the get_name() directory file synchronously
+CVE-2026-99964|Moderate|6.0|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|ocfs2: use the stored hash when checking xattr bucket collision
+CVE-2026-99973|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|PCI: qcom-ep: Deinitialize endpoint on remove
+CVE-2026-99975|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|fbcon: Include font geometry in the rotated font cache
+CVE-2026-99983|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|drm/amdgpu/gmc9: add extra type-2 TLB flush for gfx942/gfx950
+CVE-2026-99995|Moderate|5.7|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|ntfs: add a runlist merge that leaves the source runlist to the caller
