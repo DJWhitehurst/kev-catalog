@@ -1,5 +1,62 @@
-# Microsoft MSRC 2026-Nov | fetched 2026-12-03T04:22:20Z | part 9 of 9 | 122 of 2922 CVEs | CVE-2026-99685 to CVE-2026-99995
+# Microsoft MSRC 2026-Nov | fetched 2026-12-03T21:51:44Z | part 9 of 9 | 179 of 2979 CVEs | CVE-2026-99620 to CVE-2026-99995
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-99620|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|drm/amdgpu: don't walk the CS chunks when allocating them failed
+CVE-2026-99622|not stated|not stated|none published|not stated|Unknown|Unknown|drm/amdgpu: drop the dma-buf reference when a KFD import fails
+CVE-2026-99623|not stated|not stated|none published|not stated|Unknown|Unknown|drm/amdgpu: Clamp the ATIF backlight curve to its 99 points
+CVE-2026-99624|not stated|not stated|none published|not stated|Unknown|Unknown|drm/amdgpu: Report MES ring wait timeouts.
+CVE-2026-99625|Moderate|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|drm/amdgpu: Fix duplicate dependency fence releases
+CVE-2026-99626|not stated|not stated|none published|not stated|Unknown|Unknown|drm/amd/display: Fix NULL deref in dcn401_update_clocks_update_dtb_dto
+CVE-2026-99627|not stated|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|drm/amdgpu/gfx12: disallow GFXOFF while updating the SPM VMID
+CVE-2026-99628|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|drm/amd/display: Avoid closing unowned DDC pins
+CVE-2026-99629|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|drm/amdgpu: clear RB_OVERFLOW bit when enabling interrupts for navi10_ih
+CVE-2026-99631|not stated|not stated|none published|not stated|Unknown|Unknown|drm/amdgpu: check amdgpu_vm_ready() in dma-buf move notify
+CVE-2026-99632|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|drm/amdkfd: use the queue's process info for the WPTR BO eviction fence
+CVE-2026-99633|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|drm/amdgpu: keep the CS user fence BO in GTT
+CVE-2026-99634|Important|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|mptcp: do not use Fast Open on MP_JOIN subflows
+CVE-2026-99635|Moderate|6.0|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|vhost/vsock: size receive SKBs from declared payload
+CVE-2026-99637|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|ovl: inherit FMODE_NONOTIFY when opening directory realfiles
+CVE-2026-99638|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|net/sched: clamp skb->queue_mapping before indexing the tx queue
+CVE-2026-99640|not stated|not stated|none published|not stated|Unknown|Unknown|ovl: do not let chattr change the casefold flag
+CVE-2026-99641|not stated|not stated|none published|not stated|Unknown|Unknown|ovl: fail the mount if the casefold flag has changed
+CVE-2026-99642|not stated|not stated|none published|not stated|Unknown|Unknown|mm/gup: check folio->mapping under folio lock in memfd_pin_folios()
+CVE-2026-99643|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|khugepaged: fix readahead lock inversion in collapse_file()
+CVE-2026-99644|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|mm/memory-tiers: unregister empty tiers outside memory_tier_lock
+CVE-2026-99646|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|mm/vma: don't leak the charge for stack growth
+CVE-2026-99647|not stated|not stated|none published|not stated|Unknown|Unknown|mm/huge_memory: split huge PUDs when adjusting VMA boundaries
+CVE-2026-99648|not stated|not stated|none published|not stated|Unknown|Unknown|mm/vma: call ->may_split() before a partial merge
+CVE-2026-99650|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|mm/ksm: fix use of a freed anon_vma at swap-in
+CVE-2026-99651|Moderate|6.4|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|mm/ksm: reset the unstable trees of all nodes
+CVE-2026-99653|not stated|not stated|none published|not stated|Unknown|Unknown|mm: fix unkillable fault loop on MAP_DROPPABLE memory
+CVE-2026-99654|Moderate|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|mm: fix unmap_mapping_range() beyond 4 GiB on 32-bit
+CVE-2026-99655|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|mm/memory: reject remote COW faults on PFN mappings
+CVE-2026-99656|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|mm/madvise: fix data loss from MADV_FREE on a KSM page
+CVE-2026-99657|Moderate|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|mm/mmu_notifier: set ->mm only after mmgrab()
+CVE-2026-99658|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|mm/mmu_notifier: finish non-blocking interval invalidation on error
+CVE-2026-99659|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|mm/mmu_gather: fix flushing ranges with 4 GiB or larger
+CVE-2026-99660|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|mm/userfaultfd: write-lock the VMA before waking waiters when unregistering
+CVE-2026-99661|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|mm/gup: check for overflow when converting nr_pages to bytes in GUP-fast
+CVE-2026-99662|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|mm/gup: fix out-of-bounds write for nr_pages == 0 in GUP-fast
+CVE-2026-99663|not stated|not stated|none published|not stated|Unknown|Unknown|mm/gup: fix clearing folios in memfd_pin_folios()
+CVE-2026-99664|not stated|not stated|none published|not stated|Unknown|Unknown|mm/gup: recheck the PUD under PTL in follow_pud_mask()
+CVE-2026-99665|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U|not stated|Unknown|Unknown|mm/khugepaged: preserve dirty bits when collapsing PTE-mapped THPs
+CVE-2026-99666|not stated|not stated|none published|not stated|Unknown|Unknown|mm/khugepaged: fix PMD table lock leak in try_collapse_pte_mapped_thp()
+CVE-2026-99667|not stated|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|mm/khugepaged: always recheck the pmd in try_collapse_pte_mapped_thp()
+CVE-2026-99669|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|mm/huge_memory: fix truncate racing with PMD zapping
+CVE-2026-99670|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|can: dev: can_fill_info(): don't wake up controller if interface is down
+CVE-2026-99671|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|can: raw, isotp: copy socket options outside of lock_sock()
+CVE-2026-99672|Moderate|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|can: protect the receive lists with a per-device lock
+CVE-2026-99673|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|can: replace ARPHRD_CAN type checks with can_get_ml_priv()
+CVE-2026-99674|Moderate|6.7|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|can: dev: can_dropped_invalid_skb: drop CAN XL frames on non-CAN XL devices
+CVE-2026-99675|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|nvmet: reject keep-alive timeouts that would overflow
+CVE-2026-99676|Moderate|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|net: restore refcount ordering for lockless socket access
+CVE-2026-99677|Moderate|7.1|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:H/E:U|not stated|Unknown|Unknown|xfs: clamp the pNFS layout range to the maximum file size
+CVE-2026-99678|Moderate|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|xfs: cap the block count of xfs_iomap_write_direct() at one extent
+CVE-2026-99679|Moderate|7.1|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:H/E:U|not stated|Unknown|Unknown|xfs: refuse a pNFS LAYOUTCOMMIT of a range without blocks
+CVE-2026-99680|Moderate|9.4|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:L|not stated|Unknown|Unknown|xfs: mark the inode preallocated for pNFS write layouts past EOF
+CVE-2026-99681|not stated|not stated|none published|not stated|Unknown|Unknown|blk-mq: fix out-of-bounds read in blk_mq_free_rqs
+CVE-2026-99682|not stated|not stated|none published|not stated|Unknown|Unknown|virtio_blk: use synchronous quiesce in virtblk_freeze_priv()
+CVE-2026-99683|Moderate|6.7|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|vduse: fix VA/PA confusion in the coherent page fault path
+CVE-2026-99684|Low|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|hwrng: virtio - prevent use-after-free after a failed restore
 CVE-2026-99685|Moderate|8.4|CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|iommu/virtio: Reset device before deleting virtqueues on probe failure
 CVE-2026-99686|not stated|7.8|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|vhost: fix used ring index wrap in vhost_add_used_n_in_order
 CVE-2026-99687|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|vhost-scsi: zero misaligned I/O bounce pages

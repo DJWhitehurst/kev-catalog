@@ -1,5 +1,15 @@
-# Microsoft MSRC 2026-Nov | fetched 2026-12-03T04:22:20Z | part 3 of 9 | 350 of 2922 CVEs | CVE-2026-119269 to CVE-2026-121124
+# Microsoft MSRC 2026-Nov | fetched 2026-12-03T21:51:44Z | part 3 of 9 | 350 of 2979 CVEs | CVE-2026-119192 to CVE-2026-121113
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-119192|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|Forge: RSA PKCS#1 v1.5 signature forgery via non-canonical DigestInfo encoding
+CVE-2026-119260|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-119260: Use after free
+CVE-2026-119261|Important|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-119261: Improper input validation
+CVE-2026-119262|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-119262: Improper input validation
+CVE-2026-119263|Important|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-119263: Memory corruption
+CVE-2026-119264|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-119264: Memory corruption
+CVE-2026-119265|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-119265: Memory corruption
+CVE-2026-119266|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-119266: Use after free
+CVE-2026-119267|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-119267: Memory corruption
+CVE-2026-119268|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-119268: Integer overflow
 CVE-2026-119269|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-119269: Use after free
 CVE-2026-119270|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-119270: Improper input validation
 CVE-2026-119271|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-119271: Use after free
@@ -340,13 +350,3 @@ CVE-2026-121108|Moderate|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not st
 CVE-2026-121109|Low|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-121109: Inadequate encryption strength
 CVE-2026-121111|Low|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-121111: Incorrect authorization
 CVE-2026-121113|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-121113: Buffer overflow
-CVE-2026-121114|Important|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-121114: Use after free
-CVE-2026-121115|Moderate|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-121115: Improper input validation
-CVE-2026-121117|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-121117: Use after free
-CVE-2026-121118|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-121118: Use after free
-CVE-2026-121119|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-121119: Use after free
-CVE-2026-121120|Moderate|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-121120: Improper input validation
-CVE-2026-121121|Low|5.4|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:L|not stated|Unknown|Unknown|Chromium CVE-2026-121121: UI misrepresentation
-CVE-2026-121122|Moderate|5.4|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:L|not stated|Unknown|Unknown|Chromium CVE-2026-121122: UI misrepresentation
-CVE-2026-121123|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-121123: Use after free
-CVE-2026-121124|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-121124: Improper adherence to coding standards
