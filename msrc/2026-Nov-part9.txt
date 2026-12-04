@@ -1,5 +1,14 @@
-# Microsoft MSRC 2026-Nov | fetched 2026-12-04T05:36:19Z | part 9 of 9 | 179 of 2979 CVEs | CVE-2026-99620 to CVE-2026-99995
+# Microsoft MSRC 2026-Nov | fetched 2026-12-04T11:18:46Z | part 9 of 9 | 189 of 2989 CVEs | CVE-2026-99610 to CVE-2026-99995
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-99610|Low|2.4|CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L/E:U|not stated|Unknown|Unknown|ALSA: caiaq: free the EP4 URB when input setup fails
+CVE-2026-99611|Moderate|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|ALSA: line6: Reject capture buffers smaller than two packets
+CVE-2026-99613|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|ALSA: cs46xx: Handle SCB creation failures before dereferencing
+CVE-2026-99614|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|drm/nouveau/nvkm: clear use.enabled when subdev init fails
+CVE-2026-99615|not stated|not stated|none published|not stated|Unknown|Unknown|l2tp: only return sessions of the given tunnel in l2tp_session_get()
+CVE-2026-99616|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U|not stated|Unknown|Unknown|ovl: look up the index by the decoded origin
+CVE-2026-99617|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|arm64: mm: validate /dev/mem mmap ranges without overflow
+CVE-2026-99618|Moderate|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|nvmet: don't return memory contents beyond valid data when reading ANA log page
+CVE-2026-99619|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|drm/amdgpu: don't drop the gang dependency fence twice
 CVE-2026-99620|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|drm/amdgpu: don't walk the CS chunks when allocating them failed
 CVE-2026-99622|not stated|not stated|none published|not stated|Unknown|Unknown|drm/amdgpu: drop the dma-buf reference when a KFD import fails
 CVE-2026-99623|not stated|not stated|none published|not stated|Unknown|Unknown|drm/amdgpu: Clamp the ATIF backlight curve to its 99 points
@@ -151,6 +160,7 @@ CVE-2026-99797|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not
 CVE-2026-99798|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|io_uring: defer foreign io-wq enqueues to task_work
 CVE-2026-99799|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|io_uring/sqpoll: don't wait for the thread to exit
 CVE-2026-99804|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|io_uring/io-wq: save worker type before dropping its reference
+CVE-2026-99805|Important|8.4|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:H|not stated|Unknown|Unknown|net: limit priority VLAN untag depth
 CVE-2026-99809|Low|2.5|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|vfio/platform: prevent read-only region mappings from becoming writable
 CVE-2026-99810|Low|2.5|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|vfio/fsl-mc: prevent read-only region mappings from becoming writable
 CVE-2026-99811|Low|2.5|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|vfio/cdx: prevent read-only region mappings from becoming writable

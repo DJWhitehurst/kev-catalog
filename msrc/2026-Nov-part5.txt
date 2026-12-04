@@ -1,16 +1,22 @@
-# Microsoft MSRC 2026-Nov | fetched 2026-12-04T05:36:19Z | part 5 of 9 | 350 of 2979 CVEs | CVE-2026-125134 to CVE-2026-131084
+# Microsoft MSRC 2026-Nov | fetched 2026-12-04T11:18:46Z | part 5 of 9 | 350 of 2989 CVEs | CVE-2026-125111 to CVE-2026-131076
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-125111|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Rack: Multipart parsing allows DoS via unbounded scan buffer growth
 CVE-2026-125134|Critical|7.5|CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Windows Function Discovery Resource Publication Remote Code Execution Vulnerability
 CVE-2026-125135|Important|6.8|CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|HID Parser Library Elevation of Privilege Vulnerability
 CVE-2026-125136|Critical|8.8|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Windows Network Connected Devices Auto-Setup Service Remote Code Execution Vulnerability
 CVE-2026-125137|Critical|7.8|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Graphics Kernel Elevation of Privilege Vulnerability
 CVE-2026-125180|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|FFmpeg 8.1 through 9.0.2 EXIF Parser Memory Exhaustion via Overlapping Tags
 CVE-2026-125185|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|FFmpeg through 9.0.2 Division by Zero via AFGS1 Film Grain Scaling Points
+CVE-2026-125204|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|FFmpeg through 9.0.2 Heap Buffer Overflow in libwebp Encoder Conditional Replenishment
+CVE-2026-125212|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|FFmpeg through 9.0.2 Heap Buffer Overflow via VideoToolbox Encoder
+CVE-2026-125218|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|FFmpeg through 9.0.2 APNG Encoder Heap Buffer Overflow via encode_apng()
 CVE-2026-125223|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|FFmpeg 8.0 through 9.0.2 Memory Leak in VP9 Decoder via vp9_decode_frame
 CVE-2026-125224|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|FFmpeg through 9.0.2 Vorbis Parser CPU Exhaustion via Invalid Extradata
 CVE-2026-125225|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|FFmpeg through 9.0.2 NULL Pointer Dereference via aac_adtstoasc Bitstream Filter
+CVE-2026-125235|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|FFmpeg through 9.0.2 Heap Overflow via QSV Encoder submit_frame()
 CVE-2026-125252|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|FFmpeg through 9.0.2 VAAPI Memory Leak via Abandoned Picture Buffers
 CVE-2026-125253|Moderate|5.3|CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:L/I:N/A:H|not stated|Unknown|Unknown|FFmpeg through 9.0.2 VP9 CBS Superframe Integer Overflow Out-of-Bounds Read
+CVE-2026-125260|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|FFmpeg through 9.0.2 Heap Buffer Overflow in EXR Encoder RLE Path
 CVE-2026-125283|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|NGINX try_files vulnerability
 CVE-2026-125332|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Forge: TLS client crash on an unsupported ServerHello compression method
 CVE-2026-125333|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Forge: ReDoS in forge.http response header and cookie trimming
@@ -344,9 +350,3 @@ CVE-2026-131067|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N|not st
 CVE-2026-131068|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-131068: Use after free
 CVE-2026-131070|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-131070: Information leak
 CVE-2026-131076|Important|3.4|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-131076: Uninitialized resource
-CVE-2026-131077|Moderate|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-131077: Out of bounds write
-CVE-2026-131078|Moderate|8.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-131078: Use after free
-CVE-2026-131079|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-131079: Use after free
-CVE-2026-131082|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-131082: Use after free
-CVE-2026-131083|Important|3.4|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-131083: Uninitialized resource
-CVE-2026-131084|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-131084: Use after free

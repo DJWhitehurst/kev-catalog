@@ -1,0 +1,74 @@
+# Microsoft MSRC 2026-Dec | fetched 2026-12-04T11:18:46Z | part 2 of 2 | 72 of 422 CVEs | CVE-2026-143293 to CVE-2026-46675
+# cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-143293|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|virtio_blk: freeze the virtqueue layout at probe time
+CVE-2026-143295|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H/E:U|not stated|Unknown|Unknown|block: partitions: reject GPT entries with starting_lba > ending_lba
+CVE-2026-143296|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|virtio-blk: Fix zone append sector reporting in batched completion
+CVE-2026-143297|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|blk-mq: reset queue state on scheduler teardown
+CVE-2026-143299|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|virtio_ring: use shadow flags when detaching split descriptors
+CVE-2026-143300|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|vhost-scsi: validate event queue descriptor direction
+CVE-2026-143302|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|vhost-scsi: do not count PI bytes in the data length
+CVE-2026-143307|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|Bluetooth: validate retained LE Set CIG Parameters command length
+CVE-2026-143308|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|Bluetooth: validate retained LE Create CIS command length
+CVE-2026-143309|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H/E:U|not stated|Unknown|Unknown|Bluetooth: hci_core: Initialize advertising RPA work only once
+CVE-2026-143310|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|Bluetooth: hci_sync: Copy the resolving-list IRK under RCU
+CVE-2026-143311|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|Bluetooth: SMP: Protect LTK encryption with RCU
+CVE-2026-143312|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|Bluetooth: SMP: Protect link keys during LTK derivation
+CVE-2026-143313|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U|not stated|Unknown|Unknown|Bluetooth: hci_core: Keep link-key filtering inside RCU
+CVE-2026-143314|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|Bluetooth: hci_sync: Protect resolving-list lookups
+CVE-2026-143315|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|Bluetooth: hci_sync: Copy the LE accept list under hdev->lock
+CVE-2026-143316|Moderate|5.7|CVSS:3.1/AV:A/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U|not stated|Unknown|Unknown|Bluetooth: L2CAP: Hold incoming data until encryption key size is known
+CVE-2026-143317|Moderate|5.7|CVSS:3.1/AV:A/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N/E:U|not stated|Unknown|Unknown|Bluetooth: hci_event: Clear explicit connect state on LE connection
+CVE-2026-143318|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H/E:U|not stated|Unknown|Unknown|Bluetooth: hci_core: Fix queuing rx_work while workqueue is drained
+CVE-2026-143319|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|Bluetooth: hci_core: Initialize IRK before publication
+CVE-2026-143322|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|ASoC: meson: axg-fifo: request the irq with the clock enabled
+CVE-2026-143325|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|gpio: mpc8xxx: Fix potential use-after-free of IRQ domain
+CVE-2026-143326|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|net: sparx5/lan969x: release the in-flight slot of a stale TX skb
+CVE-2026-143327|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|regulator: qcom_spmi: don't take a sleeping lock in the SAW IPI
+CVE-2026-143328|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H/E:U|not stated|Unknown|Unknown|virtio_blk: Reset device on probe error paths after DRIVER_OK
+CVE-2026-143329|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|vduse: avoid infinite loop when no affinity CPU is online
+CVE-2026-143330|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|vhost-vdpa: drop the parent's vq callback before the call fd is released
+CVE-2026-143331|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|vhost: reject invalid IOTLB update permissions
+CVE-2026-143332|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|vdpa: fix double free of the reply skb in vdpa_nl_cmd_dev_config_get_doit()
+CVE-2026-143335|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|vdpa: invalidate DMA mappings before releasing memory
+CVE-2026-143336|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|vdpa_sim: serialize IOTLB updates with dataplane access
+CVE-2026-143340|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|net: lan966x: don't free XDP buffers in fdma tx clear with budget 0
+CVE-2026-143341|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|net: stmmac: fix XDP RX buffer DMA sync length
+CVE-2026-143342|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|net: stmmac: fix VLAN tag stripping on short and non-linear RX frames
+CVE-2026-143343|Moderate|6.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:H/E:U|not stated|Unknown|Unknown|net: stmmac: copy XDP metadata in AF_XDP zero-copy RX
+CVE-2026-143344|Moderate|7.1|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:H/E:U|not stated|Unknown|Unknown|net: stmmac: drop multi-buffer frames in XDP mode
+CVE-2026-143345|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|net: stmmac: drop split frames on AF_XDP zero-copy RX
+CVE-2026-143346|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|net: stmmac: take ownership of saved RX state at poll entry
+CVE-2026-143347|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|tcp: do not let tcp_collapse() drive sk_forward_alloc negative
+CVE-2026-143348|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H/E:U|not stated|Unknown|Unknown|ipv6: fix fib6 walker UAF on NLM_F_REPLACE
+CVE-2026-143349|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|net/mlx5: macsec: free struct mlx5_fs_id after an RCU grace period
+CVE-2026-143350|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|bpf: lwt: Free the skb when bpf_xmit() fails to expand the headroom
+CVE-2026-143351|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|bpf: Check the offset in bpf_skb_generic_{push,pop}()
+CVE-2026-143352|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|bpf: Move the transport header with the moved headers
+CVE-2026-143353|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|bpf: Don't let lwt_in progs call into IPv6 when it is disabled
+CVE-2026-143354|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|bpf: Require BPF_LWT_REROUTE when an lwt_in prog changes the protocol
+CVE-2026-143355|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N/E:U|not stated|Unknown|Unknown|bpf: Reset skb->cb after an lwt prog pushes an IP header
+CVE-2026-143356|Low|3.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N/E:U|not stated|Unknown|Unknown|bpf: Move the MAC header in bpf_lwt_seg6_adjust_srh()
+CVE-2026-143357|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|bpf: Don't look for the SRH again in the End.BPF helpers
+CVE-2026-143358|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|bpf: Set a dst for test runs of lwt_in progs
+CVE-2026-143359|Important|9.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H/E:U|not stated|Unknown|Unknown|bpf: Reject non-IPv6 packets in BPF_LWT_ENCAP_SEG6
+CVE-2026-143360|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|bpf: Don't let bpf_skb_adjust_room() raise gso_size to GSO_BY_FRAGS
+CVE-2026-143361|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|bpf, cgroup: Keep the skb network offset signed
+CVE-2026-143362|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|bpf: Require prog fd or capability for cgroup detach
+CVE-2026-143366|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|spi: pic32-sqi: fail transfer when the BD ring is exhausted
+CVE-2026-143368|Moderate|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|netfilter: nft_reject: prevent unbounded recursion in output hooks
+CVE-2026-143372|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|tipc: reject attaching bearer of different media to the same occupied device
+CVE-2026-143373|Moderate|6.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:H/E:U|not stated|Unknown|Unknown|scsi: target: Validate REGISTER AND MOVE TransportID length
+CVE-2026-143374|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H/E:U|not stated|Unknown|Unknown|ptp: unwind partially completed virtual clock creation
+CVE-2026-143375|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|ptp: drain virtual clock sysfs operations before unregistering children
+CVE-2026-143376|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|net: ethernet: mtk_wed: free up rings during detach
+CVE-2026-143377|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|bpf: Drop percpu_counter from the htab element count
+CVE-2026-143378|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|btrfs: zoned: fix double free of bitmaps on clone failure
+CVE-2026-143379|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|btrfs: scrub: fix lost wakeup and hang when cancelling a scrub that is finishing
+CVE-2026-143382|Moderate|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|seg6: fix transport header for inner IPv4 with IP options
+CVE-2026-143385|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|9p: fall back to the normal open path for non-regular files
+CVE-2026-143394|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|xfrm: zero-initialise km_event in the replay-notify path
+CVE-2026-143397|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|9p: use fc->net_ns for network namespace in RDMA and socket transports
+CVE-2026-143398|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|Input: destroy force-feedback device on input unregistration
+CVE-2026-143399|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|udf: validate vat20->lengthHeader and VAT inode size in udf_load_vat()
+CVE-2026-143400|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|virtio_net: check RX buffer length before DMA sync
+CVE-2026-46675|not stated|not stated|none published|not stated|Unknown|Unknown|

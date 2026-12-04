@@ -1,5 +1,11 @@
-# Microsoft MSRC 2026-Nov | fetched 2026-12-04T05:36:19Z | part 6 of 9 | 350 of 2979 CVEs | CVE-2026-131090 to CVE-2026-140004
+# Microsoft MSRC 2026-Nov | fetched 2026-12-04T11:18:46Z | part 6 of 9 | 350 of 2989 CVEs | CVE-2026-131077 to CVE-2026-139876
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-131077|Moderate|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-131077: Out of bounds write
+CVE-2026-131078|Moderate|8.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-131078: Use after free
+CVE-2026-131079|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-131079: Use after free
+CVE-2026-131082|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-131082: Use after free
+CVE-2026-131083|Important|3.4|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-131083: Uninitialized resource
+CVE-2026-131084|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-131084: Use after free
 CVE-2026-131090|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-131090: Use after free
 CVE-2026-131092|Important|8.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-131092: Use after free
 CVE-2026-131093|Important|8.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-131093: Use after free
@@ -86,6 +92,8 @@ CVE-2026-136440|Important|7.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H|not s
 CVE-2026-136442|Moderate|6.5|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:L/A:N|not stated|Unknown|Unknown|BusyBox ftpd Directory Traversal Arbitrary File Read and Write Vulnerability
 CVE-2026-136504|Moderate|5.0|CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Debug log records the database password in clear text
 CVE-2026-136510|Moderate|4.8|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:L|not stated|Unknown|Unknown|Statement after an abandoned parameter array sends the abandoned batch's rows instead of its own
+CVE-2026-136838|Moderate|4.3|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Jenkins Subversion Plugin 1327.vc36e0019a_653 and earlier does not restrict URLs to HTTP or HTTPS schemes in the Sventon repository browser, allowing attackers with Item/Configure permission to determine the existence of paths on the Jenkins controller file system.
+CVE-2026-136839|Moderate|4.3|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Jenkins Subversion Plugin 1327.vc36e0019a_653 and earlier does not restrict URLs to HTTP or HTTPS schemes in the Sventon2 repository browser, allowing attackers with Item/Configure permission to determine the existence of paths on the Jenkins controller file system.
 CVE-2026-136905|Low|3.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|libyang through 6.4.13 Incomplete Cleanup in ly_out_reset()
 CVE-2026-136906|Low|3.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|libyang through 6.4.13 File Descriptor Leak via ly_in_new_filepath()
 CVE-2026-136907|Moderate|4.8|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N|not stated|Unknown|Unknown|libyang through 6.4.13 Wrong Status Code in ly_in_filepath()
@@ -335,18 +343,10 @@ CVE-2026-139762|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not st
 CVE-2026-139765|Low|3.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|RDMA/hns: Fix missing CQE when UD QP use different SL
 CVE-2026-139768|Important|7.3|CVSS:3.1/AV:A/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|dlm: fix buffer overflow from negative len in dlm_search_rsb_tree
 CVE-2026-139777|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|remoteproc: xlnx: Initialize mailbox work before requesting channels
+CVE-2026-139784|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|ASoC: qcom: q6apm: clear g_apm on driver removal
 CVE-2026-139786|Low|2.5|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|mm/vma: avoid spurious write locks when mm->mm_lock_seq overflows
 CVE-2026-139788|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|cipso: stop modifying live ip_options_rcu
 CVE-2026-139789|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|hugetlbfs: enforce F_SEAL_EXEC in setattr
 CVE-2026-139795|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|net: mana: Add support to process throttled EQEs
 CVE-2026-139844|Moderate|6.2|CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Glib2: glib2: denial of service via file descriptor exhaustion in gdbus
 CVE-2026-139876|Important|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Axios 1.7.6 before 1.21.0 Denial of Service via Prototype-Polluted unsubscribe
-CVE-2026-139880|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|FontForge through 20251009 Out-of-Bounds Read via PCF Glyph-Name Offsets
-CVE-2026-139881|Moderate|3.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|libexpat 2.2.3 through 2.11.0 Insufficient Entropy via /dev/urandom Short Read
-CVE-2026-139997|Moderate|not stated|none published|not stated|Unknown|Unknown|React Router: Open redirect via tab character in redirect() paths — bypass of the CVE-2026-53669 / CVE-2026-40181 normalization
-CVE-2026-139998|Important|not stated|none published|not stated|Unknown|Unknown|React Router: Polynomial-time ReDoS in matchPath and matchRoutes trailing-slash handling
-CVE-2026-140000|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|websocket-driver: Memory exhaustion triggered by small fragment frames holding long-lived references to TCP reads
-CVE-2026-140001|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|websocket-driver: Memory exhaustion triggered by buffering of zero-length fragmented frames
-CVE-2026-140002|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|websocket-driver: Memory exhaustion triggered by buffering of data received after socket is closed
-CVE-2026-140003|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|websocket-driver: Denial of service triggered by malformed Sec-WebSocket-Key1 header
-CVE-2026-140004|Critical|9.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|websocket-driver: Message corruption and denial of service triggered by crafted client message

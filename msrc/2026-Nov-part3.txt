@@ -1,5 +1,6 @@
-# Microsoft MSRC 2026-Nov | fetched 2026-12-04T05:36:19Z | part 3 of 9 | 350 of 2979 CVEs | CVE-2026-119192 to CVE-2026-121113
+# Microsoft MSRC 2026-Nov | fetched 2026-12-04T11:18:46Z | part 3 of 9 | 350 of 2989 CVEs | CVE-2026-119079 to CVE-2026-121111
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-119079|Moderate|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|Krb5: mit krb5 kdc unauthenticated cpu dos via quadratic asn.1 sequence of decoding
 CVE-2026-119192|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|Forge: RSA PKCS#1 v1.5 signature forgery via non-canonical DigestInfo encoding
 CVE-2026-119260|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-119260: Use after free
 CVE-2026-119261|Important|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-119261: Improper input validation
@@ -349,4 +350,3 @@ CVE-2026-121107|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not s
 CVE-2026-121108|Moderate|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-121108: Confused deputy
 CVE-2026-121109|Low|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-121109: Inadequate encryption strength
 CVE-2026-121111|Low|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-121111: Incorrect authorization
-CVE-2026-121113|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-121113: Buffer overflow
