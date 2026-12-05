@@ -1,5 +1,18 @@
-# Microsoft MSRC 2026-Nov | fetched 2026-12-05T03:52:53Z | part 9 of 9 | 189 of 2989 CVEs | CVE-2026-99610 to CVE-2026-99995
+# Microsoft MSRC 2026-Nov | fetched 2026-12-05T13:49:39Z | part 9 of 9 | 202 of 3002 CVEs | CVE-2026-99596 to CVE-2026-99995
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-99596|not stated|not stated|none published|not stated|Unknown|Unknown|nvme: wait for SRCU readers before splicing the namespace list
+CVE-2026-99597|Low|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|srcu: Add list_splice_init_srcu()
+CVE-2026-99598|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|MIPS: sgi-ip32: Leave MACE PCI control alone in config accesses
+CVE-2026-99599|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|udf: don't use eloc after the end of the unallocated space table
+CVE-2026-99600|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|udf: fix preallocation discarding before an empty allocation extent
+CVE-2026-99601|Moderate|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|udf: check the unallocated space table when it is loaded
+CVE-2026-99602|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|udf: don't let the extent type hide an exhausted free-space table extent
+CVE-2026-99603|Moderate|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|mptcp: pm: kernel: use RCU to free endpoint listeners
+CVE-2026-99604|Moderate|6.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:H/E:U|not stated|Unknown|Unknown|drm/etnaviv: Flush the tile status cache through both the PE and BLT
+CVE-2026-99606|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|net/smc: don't spin in smc_rx_recvmsg() while a pipe holds spliced data
+CVE-2026-99607|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|ext2: preserve IOMAP_F_DIRTY for extending direct writes
+CVE-2026-99608|Moderate|5.7|CVSS:3.1/AV:A/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|ALSA: usx2y: Guard the playback copy
+CVE-2026-99609|Moderate|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|ALSA: usx2y: Require a buffer of two URBs
 CVE-2026-99610|Low|2.4|CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L/E:U|not stated|Unknown|Unknown|ALSA: caiaq: free the EP4 URB when input setup fails
 CVE-2026-99611|Moderate|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|ALSA: line6: Reject capture buffers smaller than two packets
 CVE-2026-99613|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|ALSA: cs46xx: Handle SCB creation failures before dereferencing

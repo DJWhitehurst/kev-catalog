@@ -1,5 +1,13 @@
-# Microsoft MSRC 2026-Nov | fetched 2026-12-05T03:52:53Z | part 6 of 9 | 350 of 2989 CVEs | CVE-2026-131077 to CVE-2026-139876
+# Microsoft MSRC 2026-Nov | fetched 2026-12-05T13:49:39Z | part 6 of 9 | 350 of 3002 CVEs | CVE-2026-131062 to CVE-2026-139749
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-131062|Moderate|5.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-131062: Concurrent execution with improper synchronization
+CVE-2026-131063|Important|8.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-131063: Use after free
+CVE-2026-131064|Moderate|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-131064: Incorrect authorization
+CVE-2026-131065|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-131065: Use after free
+CVE-2026-131067|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-131067: Missing authorization
+CVE-2026-131068|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-131068: Use after free
+CVE-2026-131070|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-131070: Information leak
+CVE-2026-131076|Important|3.4|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-131076: Uninitialized resource
 CVE-2026-131077|Moderate|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-131077: Out of bounds write
 CVE-2026-131078|Moderate|8.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-131078: Use after free
 CVE-2026-131079|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-131079: Use after free
@@ -65,11 +73,15 @@ CVE-2026-134866|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not st
 CVE-2026-134867|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Assimp through 6.0.6 Uncontrolled Memory Allocation via FBX Rotation Keyframe Interpolation
 CVE-2026-134868|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Assimp through 6.0.6 Infinite Loop via Collada ReadPrimitives Index List
 CVE-2026-135124|Moderate|not stated|none published|not stated|Unknown|Unknown|Docker Engine race in docker cp lets a container write through read-only bind mounts
+CVE-2026-135134|Important|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|NULL pointer dereference when parsing server hello replies in the C Driver
 CVE-2026-135168|Moderate|4.8|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:L|not stated|Unknown|Unknown|msgpack-c cpp-3.0.0 through cpp-9.0.0 Out-of-Bounds Read via Boost.X3 Parser
 CVE-2026-135169|Important|6.5|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:H|not stated|Unknown|Unknown|msgpack-c cpp-3.0.0 through cpp-9.0.0 Use-After-Free via Boost.X3 Parser
+CVE-2026-135222|Low|3.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|Incorrect authorization in AWS credential selection in the C Driver
+CVE-2026-135224|Critical|9.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Improper validation of OCSP responder authorization in the C Driver
 CVE-2026-135290|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|OpenCV through 4.14.0 and 5.0.0 through 5.1.0 Infinite Loop via YAMLParser::parse
 CVE-2026-135295|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|FontForge through 20251009 Heap Out-of-Bounds Write via PCF Encodings Table
-CVE-2026-135388|Important|7.4|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Pion DTLS: DTLS handshake signature scheme confusion allows peer impersonation
+CVE-2026-135328|Moderate|5.8|CVSS:3.1/AV:A/AC:H/PR:L/UI:N/S:C/C:N/I:H/A:N|not stated|Unknown|Unknown|Kubevirt: containerized-data-importer: cdi: upload client certificate identity injection via uploadclientname pvc annotation enables cross-namespace writes
+CVE-2026-135388|Critical|9.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Pion DTLS: DTLS handshake signature scheme confusion allows peer impersonation
 CVE-2026-135389|Critical|9.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Pion DTLS: Client authentication bypass through premature DTLS 1.2 session caching
 CVE-2026-135390|Important|7.4|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Pion DTLS: Client authentication bypass when client and server connections share a session store
 CVE-2026-135391|Moderate|not stated|none published|not stated|Unknown|Unknown|Pion DTLS: Oversized peer RSA keys allow excessive CPU consumption during DTLS handshakes
@@ -77,6 +89,7 @@ CVE-2026-135392|Important|not stated|none published|not stated|Unknown|Unknown|P
 CVE-2026-135393|Moderate|not stated|none published|not stated|Unknown|Unknown|Pion DTLS: Repeated client certificate verification allows excessive CPU consumption during DTLS handshakes
 CVE-2026-135433|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|FLTK through 1.4.5 Heap Buffer Overflow via Fl_BMP_Image Row Pointer
 CVE-2026-135690|Moderate|3.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|CivetWeb through 1.16 Heap Out-of-Bounds Read via HPACK Huffman Decoder
+CVE-2026-135813|Moderate|6.0|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:H/I:N/A:N|not stated|Unknown|Unknown|Qemu-kvm: qemu-kvm: guest-triggerable host heap over-read via vhost vring unmap after queue size change
 CVE-2026-135844|Moderate|not stated|none published|not stated|Unknown|Unknown|Incomplete fix for unbounded user and group file reads in moby/sys/user
 CVE-2026-136171|Moderate|5.3|CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:L/I:N/A:H|not stated|Unknown|Unknown|Assimp through 6.0.6 Use-After-Free via BVH Loader Node List
 CVE-2026-136197|Moderate|6.1|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:H|not stated|Unknown|Unknown|Assimp through 6.0.6 Out-of-Bounds Read via glTF::Image::Read KHR_binary_glTF bufferView
@@ -337,16 +350,3 @@ CVE-2026-139737|Low|1.9|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:L|not stated|
 CVE-2026-139741|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|dmaengine: at_hdmac: Fix use-after-free by proper tasklet cleanup
 CVE-2026-139747|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|remoteproc: imx_rproc: Allow mappings ending at region boundary
 CVE-2026-139749|Moderate|5.1|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:L/I:N/A:H|not stated|Unknown|Unknown|ACPI: APEI: GHES: Validate memory error section length before payload access
-CVE-2026-139758|Moderate|5.9|CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:L/A:N|not stated|Unknown|Unknown|wifi: mac80211: drop encap offload frames with a tainted key
-CVE-2026-139759|Moderate|6.5|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|wifi: mac80211: don't send encap offload frames unencrypted
-CVE-2026-139762|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|wifi: ath11k: fix NULL dereference in ahb remove when QMI init incomplete
-CVE-2026-139765|Low|3.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|RDMA/hns: Fix missing CQE when UD QP use different SL
-CVE-2026-139768|Important|7.3|CVSS:3.1/AV:A/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|dlm: fix buffer overflow from negative len in dlm_search_rsb_tree
-CVE-2026-139777|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|remoteproc: xlnx: Initialize mailbox work before requesting channels
-CVE-2026-139784|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|ASoC: qcom: q6apm: clear g_apm on driver removal
-CVE-2026-139786|Low|2.5|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|mm/vma: avoid spurious write locks when mm->mm_lock_seq overflows
-CVE-2026-139788|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|cipso: stop modifying live ip_options_rcu
-CVE-2026-139789|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|hugetlbfs: enforce F_SEAL_EXEC in setattr
-CVE-2026-139795|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|net: mana: Add support to process throttled EQEs
-CVE-2026-139844|Moderate|6.2|CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Glib2: glib2: denial of service via file descriptor exhaustion in gdbus
-CVE-2026-139876|Important|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Axios 1.7.6 before 1.21.0 Denial of Service via Prototype-Polluted unsubscribe

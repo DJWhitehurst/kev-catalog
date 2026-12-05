@@ -1,5 +1,11 @@
-# Microsoft MSRC 2026-Nov | fetched 2026-12-05T03:52:53Z | part 4 of 9 | 350 of 2989 CVEs | CVE-2026-121113 to CVE-2026-125110
+# Microsoft MSRC 2026-Nov | fetched 2026-12-05T13:49:39Z | part 4 of 9 | 350 of 3002 CVEs | CVE-2026-121104 to CVE-2026-124949
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-121104|Important|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-121104: Incorrect authorization
+CVE-2026-121105|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-121105: Information leak
+CVE-2026-121107|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-121107: Incorrect authorization
+CVE-2026-121108|Moderate|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-121108: Confused deputy
+CVE-2026-121109|Low|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-121109: Inadequate encryption strength
+CVE-2026-121111|Low|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-121111: Incorrect authorization
 CVE-2026-121113|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-121113: Buffer overflow
 CVE-2026-121114|Important|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-121114: Use after free
 CVE-2026-121115|Moderate|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-121115: Improper input validation
@@ -261,6 +267,7 @@ CVE-2026-123576|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not s
 CVE-2026-123577|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Hickory DNS 0.24.0 before 0.26.2 DoH Unbounded Request Body Denial of Service
 CVE-2026-123580|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|Hickory-DNS 0.26.0-beta.1 before 0.26.2 DNSSEC Nonexistence Proof Forgery via NSEC3
 CVE-2026-123581|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|Hickory DNS through 0.26.0-alpha.1 DNSSEC Validation Bypass via Unrelated RRset
+CVE-2026-123582|Moderate|3.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|Hickory DNS 0.25.0 before 0.26.2 DNSSEC Validation Bypass via SOA Record
 CVE-2026-123589|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|Hickory DNS before 0.26.2 Denial of Service via Missing DNS-over-QUIC Request Read Timeout
 CVE-2026-123590|Moderate|4.8|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:L|not stated|Unknown|Unknown|Hickory DNS 0.26.0-beta.1 before 0.26.2 Improper NSEC/NSEC3 Signature Validation
 CVE-2026-123593|Moderate|4.8|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:L|not stated|Unknown|Unknown|Hickory DNS 0.26.0-beta.1 before 0.26.2 DNSSEC Validation Bypass via TrustAnchors
@@ -343,10 +350,3 @@ CVE-2026-124945|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not s
 CVE-2026-124946|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Invalid pointer in the JavaScript Engine: JIT component
 CVE-2026-124947|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Incorrect boundary conditions in the Graphics component
 CVE-2026-124949|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Other issue in the SVG component
-CVE-2026-124950|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Same-origin policy bypass in the CSS Parsing and Computation component
-CVE-2026-124987|Moderate|6.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:L|not stated|Unknown|Unknown|mikefarah yq encoder_properties.go Encode escape output
-CVE-2026-125041|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Gst-plugins-good: gst-plugins-good: qtdemux out-of-bounds heap read from invalid uncompressed video layout
-CVE-2026-125072|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|FFmpeg through 9.0.2 NULL Pointer Dereference in MPEG Audio Decoder
-CVE-2026-125108|Low|3.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|Rack: Multipart boundary ambiguity guard in Rack::Multipart::Parser can be bypassed with a quoted boundary value, allowing WAF bypass
-CVE-2026-125109|Moderate|4.8|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N|not stated|Unknown|Unknown|Rack: Rack::Request#host_with_port (and #base_url / #url) return the raw invalid Host header — incomplete fix of CVE-2026-34835
-CVE-2026-125110|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|Rack: Rack::Static header_rules bypass via dot-segment normalization mismatch

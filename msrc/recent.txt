@@ -1,4 +1,4 @@
-# Microsoft MSRC flagged CVEs | fetched 2026-12-05T03:52:53Z | months 2026-Dec, 2026-Nov | 3411 CVEs read, 309 flagged
+# Microsoft MSRC flagged CVEs | fetched 2026-12-05T13:49:39Z | months 2026-Dec, 2026-Nov | 3476 CVEs read, 312 flagged
 # flagged = Critical severity, OR Exploited:Yes, OR Publicly Disclosed:Yes | 1 exploited | 0 publicly disclosed
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
 CVE-2026-132092|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Potential SQL injection in range and in lookups
@@ -267,6 +267,7 @@ CVE-2026-126879|Critical|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not st
 CVE-2026-126885|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-126885: Use after free
 CVE-2026-126895|Critical|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-126895: Use after free
 CVE-2026-126911|Critical|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-126911: Use after free
+CVE-2026-127109|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|CVE-2026-127109
 CVE-2026-129289|Critical|not stated|none published|not stated|Unknown|Unknown|PHP-FPM request smuggling through an unread HTTP request body
 CVE-2026-129481|Critical|not stated|none published|not stated|Unknown|Unknown|Use-after-free after interrupted session shutdown
 CVE-2026-129483|Critical|9.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Cyrus SASL through 2.1.28 SRP Authentication Bypass via plugins/srp.c
@@ -278,6 +279,8 @@ CVE-2026-131031|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not st
 CVE-2026-131054|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-131054: Out of bounds write
 CVE-2026-131060|Critical|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-131060: Buffer overflow
 CVE-2026-133949|Critical|not stated|none published|not stated|Unknown|Unknown|pip bundles compromised eMudhra certificates via certifi
+CVE-2026-135224|Critical|9.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Improper validation of OCSP responder authorization in the C Driver
+CVE-2026-135388|Critical|9.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Pion DTLS: DTLS handshake signature scheme confusion allows peer impersonation
 CVE-2026-135389|Critical|9.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Pion DTLS: Client authentication bypass through premature DTLS 1.2 session caching
 CVE-2026-136411|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|BusyBox through 1.38.0 tftpd Absolute Path Traversal via networking/tftp.c
 CVE-2026-137199|Critical|not stated|none published|not stated|Unknown|Unknown|cross-spawn: Command injection on Windows when spawning batch files

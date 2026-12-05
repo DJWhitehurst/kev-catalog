@@ -1,6 +1,12 @@
-# Microsoft MSRC 2026-Nov | fetched 2026-12-05T03:52:53Z | part 3 of 9 | 350 of 2989 CVEs | CVE-2026-119079 to CVE-2026-121111
+# Microsoft MSRC 2026-Nov | fetched 2026-12-05T13:49:39Z | part 3 of 9 | 350 of 3002 CVEs | CVE-2026-118749 to CVE-2026-121103
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-118749|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:U/RL:O/RC:C|Denial of Service|No|No|ASP.NET Core Denial of Service Vulnerability
+CVE-2026-118750|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:U/RL:O/RC:C|Denial of Service|No|No|ASP.NET Core Denial of Service Vulnerability
+CVE-2026-118899|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|NGINX TLSv1.3 vulnerability
+CVE-2026-118968|Low|not stated|none published|not stated|Unknown|Unknown|Denial-of-service vulnerability in WAV audio decoding impacts Qt
+CVE-2026-119078|Critical|9.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Apache Commons Codec: Blake3 doFinalize is stateless; the documented KDF example derives identical keys
 CVE-2026-119079|Moderate|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|Krb5: mit krb5 kdc unauthenticated cpu dos via quadratic asn.1 sequence of decoding
+CVE-2026-119101|Important|7.9|CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:N|not stated|Unknown|Unknown|Runc: github.com/opencontainers/runc: runc: criu external mount key delimiter injection via symlink allows host path bind-mount on restore
 CVE-2026-119192|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|Forge: RSA PKCS#1 v1.5 signature forgery via non-canonical DigestInfo encoding
 CVE-2026-119260|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-119260: Use after free
 CVE-2026-119261|Important|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-119261: Improper input validation
@@ -344,9 +350,3 @@ CVE-2026-121100|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not s
 CVE-2026-121101|Low|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-121101: Missing authorization
 CVE-2026-121102|Moderate|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-121102: Missing authorization
 CVE-2026-121103|Moderate|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-121103: Incorrect authorization
-CVE-2026-121104|Important|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-121104: Incorrect authorization
-CVE-2026-121105|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-121105: Information leak
-CVE-2026-121107|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-121107: Incorrect authorization
-CVE-2026-121108|Moderate|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-121108: Confused deputy
-CVE-2026-121109|Low|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-121109: Inadequate encryption strength
-CVE-2026-121111|Low|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-121111: Incorrect authorization

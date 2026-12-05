@@ -1,5 +1,38 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-05T03:52:53Z | part 2 of 2 | 72 of 422 CVEs | CVE-2026-143293 to CVE-2026-46675
+# Microsoft MSRC 2026-Dec | fetched 2026-12-05T13:49:39Z | part 2 of 2 | 124 of 474 CVEs | CVE-2026-143254 to CVE-2026-46675
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-143254|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|calipso: do not charge request socket options to the listener
+CVE-2026-143256|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|net/mlx5e: IPoIB, Fix QPN lookup race
+CVE-2026-143257|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|locking/osq: Fix unlink queue corruption
+CVE-2026-143258|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|net/mlx5e: TC, Fix double free of branch in failure
+CVE-2026-143259|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|sched/deadline: Fix this_bw on class change of a dying task
+CVE-2026-143262|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|tcp: ipv6: free ireq->ipv6_opt after an RCU grace period
+CVE-2026-143263|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|netfilter: nat: zero newrange before filling it in
+CVE-2026-143264|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|netfilter: nf_tables: fix memleak when rule deletion fails with hardware offload
+CVE-2026-143265|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|netfilter: nf_conntrack_sip: fix OOB read in ct_sip_parse_transport()
+CVE-2026-143266|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|netfilter: x_tables: check target name before accessing verdict
+CVE-2026-143267|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|netfilter: bridge: use DEBUG_NET_WARN_ON_ONCE in nf_ct_bridge_refrag()
+CVE-2026-143269|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|tcp: initialize send sequence numbers before deferring TFO
+CVE-2026-143270|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|net: bridge: disable MRP ports before the FDB flush in del_nbp()
+CVE-2026-143271|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|bonding: fix missing down path on speed/duplex failure after FAIL->UP
+CVE-2026-143272|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|ip6mr: Serialize multicast router socket ownership
+CVE-2026-143273|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|net: 8139cp: keep Rx masked while NAPI is scheduled
+CVE-2026-143274|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|Bluetooth: L2CAP: Clear request identifiers on incoming LE connections
+CVE-2026-143275|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|firmware: cs_dsp: Fix memory leak on cs_dsp_power_up() error path
+CVE-2026-143276|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|tcp: ipv6: do not read ireq->pktopts from tcp_v6_send_synack()
+CVE-2026-143277|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|ipv4: Call rt_add_uncached_list() if !do_cache in ip_route_input_slow().
+CVE-2026-143278|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|ipv6: Flush rt->from in rt6_uncached_list_flush_dev().
+CVE-2026-143279|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|cpufreq: Hold the policy write lock when changing boost state
+CVE-2026-143281|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|nvmet-rdma: disconnect a queue on device removal
+CVE-2026-143282|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|nvmet-rdma: queue the release work under the mutex
+CVE-2026-143283|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|nvmet-rdma: take a device off the list last
+CVE-2026-143284|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|nvmet-tcp: limit the connections accepted per work run
+CVE-2026-143285|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|nvmet-rdma: disconnect only established queues
+CVE-2026-143286|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|nvmet-auth: keep the old keys if the new ones fail
+CVE-2026-143288|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H/E:U|not stated|Unknown|Unknown|nvme-loop: delete the controller if a reset fails
+CVE-2026-143289|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|ipmr, ip6mr: queue netlink route queries out of band
+CVE-2026-143290|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H/E:U|not stated|Unknown|Unknown|net: ethernet: mediatek: preserve sibling PPE bindings
+CVE-2026-143291|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|can: dev: can_tdc_fill_info(): don't read automatic TDCV if interface is down
+CVE-2026-143292|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|tcp: wait for TIME_WAIT teardown before freeing per-netns ehash
 CVE-2026-143293|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|virtio_blk: freeze the virtqueue layout at probe time
 CVE-2026-143295|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H/E:U|not stated|Unknown|Unknown|block: partitions: reject GPT entries with starting_lba > ending_lba
 CVE-2026-143296|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|virtio-blk: Fix zone append sector reporting in batched completion
@@ -71,4 +104,23 @@ CVE-2026-143397|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|no
 CVE-2026-143398|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|Input: destroy force-feedback device on input unregistration
 CVE-2026-143399|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|udf: validate vat20->lengthHeader and VAT inode size in udf_load_vat()
 CVE-2026-143400|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|virtio_net: check RX buffer length before DMA sync
+CVE-2026-144234|Moderate|6.8|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|RabbitMQ Server 4.4.0 CSRF in Management API via text/plain Requests
+CVE-2026-144235|Low|3.1|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|RabbitMQ Server from 4.4.0 before 4.4.1 Topic Authorization Bypass via Dead Letter Exchange
+CVE-2026-144236|Moderate|4.3|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|RabbitMQ Server 4.4.0 before 4.4.1 AMQP 1.0 Denial of Service via Modified Outcome
+CVE-2026-144237|Important|7.1|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:L/I:H/A:N|not stated|Unknown|Unknown|RabbitMQ Server 4.4.0 LDAP Backend Authorization Bypass via Unescaped Regex Variables
+CVE-2026-144239|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|RabbitMQ Server 4.3.0 before 4.3.7 Memory DoS via Incomplete AMQP 0-9-1 Messages
+CVE-2026-144240|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|RabbitMQ amqp10_client 4.3.0 before 4.3.7 SASL Credential Exposure in Crash Dumps
+CVE-2026-144247|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|RabbitMQ Server 4.3.0 before 4.3.7 LDAP Log Amplification via Format String
+CVE-2026-144248|Moderate|6.3|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:N/A:N|not stated|Unknown|Unknown|RabbitMQ Server 4.3.0 before 4.3.6 STOMP Insufficient Session Expiration
+CVE-2026-144249|Low|3.1|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|RabbitMQ Server 4.3.0 before 4.3.6 Vhost and Stream Enumeration via Stream Publisher API
+CVE-2026-144250|Low|3.1|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|RabbitMQ Server 4.3.0 before 4.3.6 Vhost Existence Disclosure via Stream Consumers Endpoint
+CVE-2026-144251|Moderate|5.3|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|RabbitMQ Server 4.3.0 before 4.3.6 MQTT Retained Message Store Memory Exhaustion
+CVE-2026-144252|Moderate|6.3|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:N/A:N|not stated|Unknown|Unknown|RabbitMQ Server 3.13.0 before 3.13.19 Shovel Credential Disclosure via Management API
+CVE-2026-144253|Important|7.5|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|RabbitMQ before 3.13.19 Policymaker RCE via federation-management nonmember RPC
+CVE-2026-144254|Moderate|6.6|CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|RabbitMQ 3.13.0 before 3.13.19 Authenticated Administrator RCE via Erlang Distribution Reflection
+CVE-2026-144255|Low|3.1|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|RabbitMQ before 4.2.10 Denial of Service via consistent-hash exchange DLX
+CVE-2026-144339|Low|2.5|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|filelock: Read-handle oplock stalls unrelated async tasks on Windows
+CVE-2026-144340|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|filelock: Untrusted lock waits can stall release of private async locks
+CVE-2026-144383|Low|3.6|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L|not stated|Unknown|Unknown|filelock: Failed async release can unlock under a later holder
+CVE-2026-15268|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|Libvirt: local privilege escalation via nested ext uri
 CVE-2026-46675|not stated|not stated|none published|not stated|Unknown|Unknown|
