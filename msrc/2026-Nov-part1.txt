@@ -1,4 +1,4 @@
-# Microsoft MSRC 2026-Nov | fetched 2026-12-06T03:33:12Z | part 1 of 9 | 350 of 3002 CVEs | CVE-2024-38445 to CVE-2026-112811
+# Microsoft MSRC 2026-Nov | fetched 2026-12-06T13:58:58Z | part 1 of 9 | 350 of 3062 CVEs | CVE-2024-38445 to CVE-2026-112809
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
 CVE-2024-38445|not stated|not stated|none published|not stated|Unknown|Unknown|
 CVE-2024-58407|Moderate|6.1|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:H|not stated|Unknown|Unknown|Microsoft jxrlib through 1.1 Global Buffer Over-read via DecodeSignificantRun
@@ -30,6 +30,7 @@ CVE-2026-102219|Important|8.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/R
 CVE-2026-102224|Important|8.4|CVSS:3.1/AV:N/AC:L/PR:H/UI:R/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Azure CycleCloud Elevation of Privilege Vulnerability
 CVE-2026-102230|Important|7.4|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Visual Studio Code Information Disclosure Vulnerability
 CVE-2026-102236|Important|8.6|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C|Security Feature Bypass|No|No|Visual Studio Code Security Feature Bypass Vulnerability
+CVE-2026-102523|Important|8.0|CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|MariaDB server: Authorization bypass via ALTER TABLE ... CONVERT ... PARTITION
 CVE-2026-102589|Important|7.1|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:L|not stated|Unknown|Unknown|Cross-instance user impersonation through image renderer JWTs
 CVE-2026-102868|Important|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Windows Shell Information Disclosure Vulnerability
 CVE-2026-103022|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|Urwid: handle_short_request() crashes on non-ASCII POST body (UnicodeEncodeError DoS)
@@ -125,6 +126,7 @@ CVE-2026-105590|Important|5.3|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:H/A:N/E:U/R
 CVE-2026-105734|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Azure Local Elevation of Privilege Vulnerability
 CVE-2026-105802|Important|not stated|none published|not stated|Unknown|Unknown|Git LFS may execute arbitrary commands via crafted Git configurations
 CVE-2026-105803|Important|not stated|none published|not stated|Unknown|Unknown|Git LFS may execute arbitrary commands via crafted Git LFS configurations
+CVE-2026-105925|Important|not stated|none published|not stated|Unknown|Unknown|Denial of service vulnerability in QXmlSimpleReader impacts Qt
 CVE-2026-105929|Important|8.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|Ansible-core: ansible-galaxy role install path traversal via unvalidated role name allows file writes and directory deletion outside the roles directory
 CVE-2026-106012|Important|7.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L|not stated|Unknown|Unknown|Apache Tomcat: Incorrect security-role-ref with RequestDispatcher.forward()
 CVE-2026-106023|not stated|not stated|none published|not stated|Unknown|Unknown|Apache HTTP Server: mod_md NULL pointer dereference leads to child process crash
@@ -133,7 +135,7 @@ CVE-2026-106475|Important|7.1|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:L/A:N|not s
 CVE-2026-107189|Moderate|not stated|none published|not stated|Unknown|Unknown|Integer Overflow in GNU m4
 CVE-2026-107493|Important|7.7|CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H|not stated|Unknown|Unknown|Use-After-Free in PEM_X509_INFO_read_bio_ex() when appending to a caller-supplied stack fails
 CVE-2026-107494|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|The QUIC stack queues a RETIRE_CONNECTION_ID frame also for retransmitted NEW_CONNECTION_ID frames. This allows a remote malicious QUIC stack to queue an unlimited number of RETIRE_CONNECTION_ID frames.
-CVE-2026-107496|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|Infinite Loop in CMS_encrypt() With an EC Group Order of 1
+CVE-2026-107496|Moderate|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Infinite Loop in CMS_encrypt() With an EC Group Order of 1
 CVE-2026-107784|Moderate|not stated|none published|not stated|Unknown|Unknown|tarfile extraction filters accept drive-relative paths on Windows
 CVE-2026-107934|Critical|9.1|CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Freeipa: idm: freeipa: krbprincipalmatch uniqueness bypass via whitespace-padded kerberos principal names (incomplete fix of cve-2025-4404 / cve-2025-7493)
 CVE-2026-108122|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Freeipa: freeipa: predictable all-zero nt hash accepted for samba pass-the-hash authentication when nthash generation is disabled
@@ -348,5 +350,3 @@ CVE-2026-112806|Important|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U/R
 CVE-2026-112807|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U/RL:O/RC:C|Denial of Service|No|No|Windows Local Security Authority Subsystem Service (LSASS) Denial of Service Vulnerability
 CVE-2026-112808|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Windows Print Spooler Components Information Disclosure Vulnerability
 CVE-2026-112809|Important|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Windows Composite Image File System Information Disclosure Vulnerability
-CVE-2026-112810|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Cloud Files Mini Filter Driver Elevation of Privilege Vulnerability
-CVE-2026-112811|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Print Spooler Components Elevation of Privilege Vulnerability

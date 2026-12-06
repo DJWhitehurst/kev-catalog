@@ -1,5 +1,7 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-06T03:33:12Z | part 2 of 2 | 124 of 474 CVEs | CVE-2026-143254 to CVE-2026-46675
+# Microsoft MSRC 2026-Dec | fetched 2026-12-06T13:58:58Z | part 2 of 2 | 131 of 481 CVEs | CVE-2026-143252 to CVE-2026-46675
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-143252|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|tracing/probes: bound symstr stores to reserved length
+CVE-2026-143253|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|ipv6: Check the Home Address option again before its address is used
 CVE-2026-143254|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|calipso: do not charge request socket options to the listener
 CVE-2026-143256|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|net/mlx5e: IPoIB, Fix QPN lookup race
 CVE-2026-143257|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|locking/osq: Fix unlink queue corruption
@@ -119,6 +121,11 @@ CVE-2026-144252|Moderate|6.3|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:N/A:N|not st
 CVE-2026-144253|Important|7.5|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|RabbitMQ before 3.13.19 Policymaker RCE via federation-management nonmember RPC
 CVE-2026-144254|Moderate|6.6|CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|RabbitMQ 3.13.0 before 3.13.19 Authenticated Administrator RCE via Erlang Distribution Reflection
 CVE-2026-144255|Low|3.1|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|RabbitMQ before 4.2.10 Denial of Service via consistent-hash exchange DLX
+CVE-2026-144292|Important|not stated|none published|not stated|Unknown|Unknown|DOMPurify SAFE_FOR_TEMPLATES bypass: nested <form> makes a template expression reassemble when sanitized output is reparsed
+CVE-2026-144295|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|websocket-driver: Excessive memory use caused by draft-75/76 buffering
+CVE-2026-144302|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|websocket-driver: Memory exhaustion triggered by client continuing to send message data after the server sent a Close frame
+CVE-2026-144303|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|websocket-driver: Server crash triggered by client sending message data in the same TCP chunk as request headers
+CVE-2026-144304|Critical|not stated|none published|not stated|Unknown|Unknown|Certifi: Removal of emSign root cerificate
 CVE-2026-144339|Low|2.5|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|filelock: Read-handle oplock stalls unrelated async tasks on Windows
 CVE-2026-144340|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|filelock: Untrusted lock waits can stall release of private async locks
 CVE-2026-144383|Low|3.6|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L|not stated|Unknown|Unknown|filelock: Failed async release can unlock under a later holder

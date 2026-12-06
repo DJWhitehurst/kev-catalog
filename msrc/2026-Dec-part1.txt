@@ -1,4 +1,4 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-06T03:33:12Z | part 1 of 2 | 350 of 474 CVEs | CVE-2026-103657 to CVE-2026-143253
+# Microsoft MSRC 2026-Dec | fetched 2026-12-06T13:58:58Z | part 1 of 2 | 350 of 481 CVEs | CVE-2026-103657 to CVE-2026-143246
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
 CVE-2026-103657|Important|8.2|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:N/E:U|not stated|Unknown|Unknown|Openshift-cloud-provider-kubevirt: tenant service annotations and externalips propagated unfiltered to infra-cluster loadbalancer service
 CVE-2026-115423|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Freeipa: ipa: freeipa: unrestricted secret-attribute search grant permits authenticated value reconstruction
@@ -21,6 +21,8 @@ CVE-2026-119642|Moderate|2.7|CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:N/A:N|not st
 CVE-2026-120667|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Heap Buffer Overflow When Re-Encoding Cached ASN.1 Items Above INT_MAX
 CVE-2026-121476|Low|3.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:N/I:L/A:N|not stated|Unknown|Unknown|Openpgp-cert-d: following symbolic links when updating certificates enables arbitrary file modification
 CVE-2026-121477|Low|3.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:L/I:N/A:N|not stated|Unknown|Unknown|Openpgp-cert-d: following symbolic links when reading certificates enables information disclosure
+CVE-2026-121847|Important|7.2|CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|389-ds-base: 389-ds-base: replication session grants unauthorized cn=config access
+CVE-2026-125130|Important|9.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|OFFIS DCMTK (DICOM Toolkit) Missing Authorization
 CVE-2026-125673|Moderate|3.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|Potential cache poisoning via dot segments in request paths
 CVE-2026-126500|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:H/A:L|not stated|Unknown|Unknown|OFFIS DCMTK (DICOM Toolkit) Partial String Comparison
 CVE-2026-127929|Moderate|2.7|CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Information leakage in admin changelist via reverse relations
@@ -348,5 +350,3 @@ CVE-2026-143241|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|no
 CVE-2026-143242|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|btrfs: zoned: fix possible UAF in wait_eb_writebacks()
 CVE-2026-143243|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|btrfs: zoned: only change active zone counter on successful (de)activation
 CVE-2026-143246|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|gpiolib: fix GPIO descriptor leak in gpiod_get_array()
-CVE-2026-143252|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|tracing/probes: bound symstr stores to reserved length
-CVE-2026-143253|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|ipv6: Check the Home Address option again before its address is used
