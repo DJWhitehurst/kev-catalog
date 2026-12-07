@@ -1,4 +1,4 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-07T03:49:22Z | part 1 of 2 | 350 of 481 CVEs | CVE-2026-103657 to CVE-2026-143246
+# Microsoft MSRC 2026-Dec | fetched 2026-12-07T16:23:46Z | part 1 of 2 | 350 of 494 CVEs | CVE-2026-103657 to CVE-2026-143231
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
 CVE-2026-103657|Important|8.2|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:N/E:U|not stated|Unknown|Unknown|Openshift-cloud-provider-kubevirt: tenant service annotations and externalips propagated unfiltered to infra-cluster loadbalancer service
 CVE-2026-115423|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Freeipa: ipa: freeipa: unrestricted secret-attribute search grant permits authenticated value reconstruction
@@ -17,11 +17,13 @@ CVE-2026-118474|Moderate|4.3|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N|not st
 CVE-2026-119101|Important|7.9|CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:N|not stated|Unknown|Unknown|Runc: github.com/opencontainers/runc: runc: criu external mount key delimiter injection via symlink allows host path bind-mount on restore
 CVE-2026-119150|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Uncontrolled Recursion in Elasticsearch Leading to Denial of Service
 CVE-2026-119584|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|389-ds-base: 389-ds-base: memory leaks in get_substring_filter() substring-filter parsing lead to unauthenticated remote denial of service
+CVE-2026-119614|Important|7.9|CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:N|not stated|Unknown|Unknown|Criu: criu: external mount key delimiter injection allows host path bind-mount on restore
 CVE-2026-119642|Moderate|2.7|CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Information leakage in admin changelist via "pk" alias for OneToOneField
 CVE-2026-120667|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Heap Buffer Overflow When Re-Encoding Cached ASN.1 Items Above INT_MAX
 CVE-2026-121476|Low|3.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:N/I:L/A:N|not stated|Unknown|Unknown|Openpgp-cert-d: following symbolic links when updating certificates enables arbitrary file modification
 CVE-2026-121477|Low|3.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:L/I:N/A:N|not stated|Unknown|Unknown|Openpgp-cert-d: following symbolic links when reading certificates enables information disclosure
 CVE-2026-121847|Important|7.2|CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|389-ds-base: 389-ds-base: replication session grants unauthorized cn=config access
+CVE-2026-124827|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Server-side file-write via RasterField assignment
 CVE-2026-125130|Important|9.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|OFFIS DCMTK (DICOM Toolkit) Missing Authorization
 CVE-2026-125673|Moderate|3.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|Potential cache poisoning via dot segments in request paths
 CVE-2026-126500|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:H/A:L|not stated|Unknown|Unknown|OFFIS DCMTK (DICOM Toolkit) Partial String Comparison
@@ -58,9 +60,11 @@ CVE-2026-140364|Moderate|4.8|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:L|not st
 CVE-2026-140366|Low|2.5|CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|ImageMagick before 7.1.2-36 Heap Buffer Overflow via C++ readImages and montage
 CVE-2026-140367|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|ImageMagick before 7.1.2-36 Information Disclosure via PGX and FITS Decoders
 CVE-2026-140368|Moderate|6.1|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:H|not stated|Unknown|Unknown|ImageMagick before 7.1.2-36 Heap Buffer Overflow When Encoding 12-Bit Images
+CVE-2026-140370|Important|8.2|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:H|not stated|Unknown|Unknown|ImageMagick before 7.1.2-36 Heap Buffer Overflow in MAC Decoder
 CVE-2026-140371|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|ImageMagick before 7.1.2-36 Information Disclosure via DJVU Decoder
 CVE-2026-140372|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|ImageMagick before 7.1.2-36 Heap Buffer Over-Read via HEIC Decoder
 CVE-2026-140373|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:L|not stated|Unknown|Unknown|ImageMagick before 7.1.2-36 Heap Buffer Overflow in Postscript Decoders
+CVE-2026-140374|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|ImageMagick before 7.1.2-36 Denial of Service via MSVG Decoder
 CVE-2026-140375|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|ImageMagick before 7.1.2-36 Denial of Service via FITS Decoder
 CVE-2026-140377|Moderate|3.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|ImageMagick before 7.1.2-36 Use After Free in Image Registry
 CVE-2026-140378|Moderate|3.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|ImageMagick before 7.1.2-36 Uninitialized Pointer Dereference in MSL Decoder
@@ -92,14 +96,19 @@ CVE-2026-142105|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not st
 CVE-2026-142189|Moderate|6.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N|not stated|Unknown|Unknown|http-server through 14.1.1 Open Redirect via Directory Trailing-Slash Redirect
 CVE-2026-142207|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|PyYAML through 6.0.4 CPU Denial of Service via Sexagesimal Integer Construction
 CVE-2026-142213|Moderate|3.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|xml2js through 0.6.2 XML Injection via Builder CDATA Escaping
+CVE-2026-142228|Important|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Encode httpx through 0.29.0 Memory Exhaustion via Unbounded Response Decompression
 CVE-2026-142230|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|httpx2 through 2.17.0 Memory Exhaustion via iter_lines and aiter_lines
 CVE-2026-142232|Important|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|quinn-proto through 0.11.19 Memory Exhaustion via Unordered Stream Reassembly
 CVE-2026-142245|Critical|7.4|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|kin-openapi through 0.153.0 Security Requirement Bypass via Encoded Request Paths
+CVE-2026-142494|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|libheif 1.20.0 before 1.23.4 Memory Leak in Raw Sequence Sample API
 CVE-2026-142495|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|libheif 1.19.0 before 1.23.4 Resource Exhaustion via Unenforced iinf Item Limit
 CVE-2026-142496|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|libheif 1.16.0 before 1.23.4 Uncontrolled Recursion in Reference Cycle Check
 CVE-2026-142499|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|libheif 1.20.0 before 1.23.6 NULL Pointer Dereference via Track_Visual::decode_next_image_sample()
+CVE-2026-142501|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|libheif 1.19.0 before 1.23.6 CPU Exhaustion DoS via unci Codec Decompression
+CVE-2026-142502|Important|7.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:H|not stated|Unknown|Unknown|libheif 1.16.0 before 1.23.6 Out-of-Bounds Read via Sharp-YUV Conversion
 CVE-2026-142590|Moderate|4.8|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N|not stated|Unknown|Unknown|Rack: `Rack::Multipart::Parser` preserves CRLF from multipart part headers in parsed parameter names (incomplete fix for CVE-2026-26962)
 CVE-2026-142591|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|Rack: `Rack::QueryParser` separator pattern allocates ~48 bytes per space after `&`, allowing denial of service via memory amplification.
+CVE-2026-142592|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Rack: Multipart parser searches the load path for every unknown part `charset`, allowing denial of service via CPU exhaustion.
 CVE-2026-142593|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Rack: `Rack::Directory` lists directories outside the root when `..` follows a symbolic link.
 CVE-2026-142594|Low|3.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|Rack: `Rack::Multipart` extracts the boundary by substring match rather than parameter parsing, allowing parser differentials and WAF bypass.
 CVE-2026-142694|Moderate|6.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N|not stated|Unknown|Unknown|feedparser through 6.0.14 XSS via SVG xlink:href and Form Action
@@ -341,12 +350,3 @@ CVE-2026-143227|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|no
 CVE-2026-143228|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|i40e: xsk: fix multi-buffer XDP_PASS skb construction
 CVE-2026-143230|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|ice: xsk: do not free in-flight frags on XDP_TX completion
 CVE-2026-143231|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|ice: xsk: fix leaking Rx buffers in multi-buffer path
-CVE-2026-143232|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|i40e: xsk: fix xsk_buff_add_frag() error handling in Rx
-CVE-2026-143233|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|xsk: fix list corruption in xsk_buff_add_frag()
-CVE-2026-143234|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|net: skbuff: preserve fclone lifetime when freeing stolen heads
-CVE-2026-143235|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|ublk: publish a new device by its id only once it is set up
-CVE-2026-143240|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|tcp: rate limit receive queue collapsing
-CVE-2026-143241|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|btrfs: zoned: don't wait for ordered extents in do_zone_finish()
-CVE-2026-143242|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|btrfs: zoned: fix possible UAF in wait_eb_writebacks()
-CVE-2026-143243|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|btrfs: zoned: only change active zone counter on successful (de)activation
-CVE-2026-143246|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|gpiolib: fix GPIO descriptor leak in gpiod_get_array()

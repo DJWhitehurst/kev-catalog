@@ -1,5 +1,9 @@
-# Microsoft MSRC 2026-Nov | fetched 2026-12-07T03:49:22Z | part 3 of 9 | 350 of 3062 CVEs | CVE-2026-118746 to CVE-2026-121094
+# Microsoft MSRC 2026-Nov | fetched 2026-12-07T16:23:46Z | part 3 of 9 | 350 of 3101 CVEs | CVE-2026-118740 to CVE-2026-121082
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-118740|Important|9.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N/E:U/RL:O/RC:C|Security Feature Bypass|No|No|Aspire Security Feature Bypass Vulnerability
+CVE-2026-118741|Important|8.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|ASP.NET Core Elevation of Privilege Vulnerability
+CVE-2026-118742|Important|8.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:L/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Azure Front Door Elevation of Privilege Vulnerability
+CVE-2026-118745|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Visual Studio Remote Code Execution Vulnerability
 CVE-2026-118746|Important|6.8|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:N/E:U/RL:O/RC:C|Security Feature Bypass|No|No|.NET Security Feature Bypass Vulnerability
 CVE-2026-118747|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:U/RL:O/RC:C|Denial of Service|No|No|.NET Denial of Service Vulnerability
 CVE-2026-118748|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:U/RL:O/RC:C|Denial of Service|No|No|ASP.NET Core Denial of Service Vulnerability
@@ -234,6 +238,13 @@ CVE-2026-120221|Important|not stated|none published|not stated|Unknown|Unknown|f
 CVE-2026-120222|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|undici vulnerable to Denial of Service via unhandled exception in cache-interceptor response replay
 CVE-2026-120415|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N/E:U|not stated|Unknown|Unknown|undici vulnerable to cross-origin credential disclosure via array-of-tuples headers bypassing redirect stripping
 CVE-2026-120423|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|undici vulnerable to Subresource Integrity bypass via whitespace in integrity metadata
+CVE-2026-120431|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Netpbm before 10.86.51, 11.02.29, and 11.15.07 sgitopnm Heap Buffer Overflow
+CVE-2026-120432|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Netpbm before 10.86.51, 11.02.30, and 11.15.08 Integer Overflow in winicontopam
+CVE-2026-120433|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Netpbm before 10.86.51, 11.02.30, and 11.15.08 picttoppm Stack Buffer Overflow via paintPoly
+CVE-2026-120434|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Netpbm before 10.86.51, 11.02.30, and 11.15.08 picttoppm Stack Overflow via scanPoly
+CVE-2026-120435|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Netpbm before 10.86.51, 11.02.30, and 11.15.08 Heap Overflow in xpmtoppm
+CVE-2026-120436|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Netpbm before 10.86.51, 11.02.30, and 11.15.08 Heap Overflow via jbigtopnm
+CVE-2026-120451|Important|6.8|CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|libgphoto2 through 2.5.34 Buffer Overflow via jl2005c Camera Driver
 CVE-2026-120452|Moderate|5.4|CVSS:3.1/AV:P/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:H|not stated|Unknown|Unknown|libgphoto2 through 2.5.34 Heap Out-of-Bounds Read/Write via jl2005c Thumbnail Conversion
 CVE-2026-120453|Moderate|3.3|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|The Sleuth Kit through 4.15.0 Heap Out-of-Bounds Read via HFS+ decmpfs Header
 CVE-2026-120454|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|The Sleuth Kit through 4.15.0 NULL Pointer Dereference via decmpfs LZVN Decompression
@@ -339,14 +350,3 @@ CVE-2026-121079|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not s
 CVE-2026-121080|Important|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-121080: Use after free
 CVE-2026-121081|Low|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-121081: UI misrepresentation
 CVE-2026-121082|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-121082: Type confusion
-CVE-2026-121083|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-121083: Use after free
-CVE-2026-121084|Important|8.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-121084: Out of bounds read
-CVE-2026-121085|Low|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-121085: Incorrect authorization
-CVE-2026-121086|Important|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-121086: Buffer overflow
-CVE-2026-121087|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-121087: Improper input validation
-CVE-2026-121088|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-121088: Missing authorization
-CVE-2026-121089|Important|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-121089: Use after free
-CVE-2026-121091|Moderate|5.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-121091: Incorrect authorization
-CVE-2026-121092|Low|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-121092: Uncontrolled recursion
-CVE-2026-121093|Low|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-121093: Out of bounds read
-CVE-2026-121094|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-121094: Type confusion

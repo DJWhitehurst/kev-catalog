@@ -1,5 +1,44 @@
-# Microsoft MSRC 2026-Nov | fetched 2026-12-07T03:49:22Z | part 9 of 9 | 262 of 3062 CVEs | CVE-2026-99512 to CVE-2026-99995
+# Microsoft MSRC 2026-Nov | fetched 2026-12-07T16:23:46Z | part 9 of 9 | 301 of 3101 CVEs | CVE-2026-99454 to CVE-2026-99995
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-99454|Important|8.8|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|staging: rtl8723bs: fix protected RX frame validation in decrypt path
+CVE-2026-99455|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|serial: core: shut down initialized port on removal
+CVE-2026-99456|Low|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|scsi: dc395x: sync the waiting_timer before freeing the host
+CVE-2026-99460|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|mptcp: hold MP_JOIN msk ref when cloning reqsk
+CVE-2026-99461|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|mm: khugepaged: fix swap entry value to folio_pfn()
+CVE-2026-99462|not stated|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|mm/truncate: look up the end-edge straddler by index
+CVE-2026-99464|Moderate|4.6|CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|media: redrat3: fix UAF in probe error path leaving rc device registered
+CVE-2026-99465|Moderate|6.7|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|media: microchip-isc: take a reference on the parsed endpoints
+CVE-2026-99466|Low|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|media: microchip-csi2dc: fix async notifier leak on probe error path
+CVE-2026-99467|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|media: marvell: mcam: stop DMA and cancel s_bh_work before freeing DMA buffers
+CVE-2026-99468|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|media: imx-jpeg: cancel timeout worker when streaming stops
+CVE-2026-99469|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|media: gspca: use vb2_video_unregister_device() on disconnect
+CVE-2026-99470|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|media: cx23885: unregister DVB bus when SP2 CI setup fails
+CVE-2026-99471|Important|8.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|KVM: PPC: Book3S HV: Add SRCU protection for virtual-mode HPT hcalls
+CVE-2026-99473|not stated|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|KVM: guest_memfd: Gracefully handle xarray errors when binding a memslot
+CVE-2026-99474|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|HID: hiddev: keep state alive through disconnect unlock
+CVE-2026-99475|Low|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|genirq: Defer kfree(irqaction) until irq_thread_dtor() finishes
+CVE-2026-99479|Low|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|fbdev: atmel_lcdfb: Prevent FIFO work after removal
+CVE-2026-99482|Low|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|ASoC: amd: ps: fix snd_acp63_remove() teardown ordering
+CVE-2026-99483|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|ALSA: pcmtest: handle multiple wraps in random capture fill
+CVE-2026-99484|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|ALSA: emux: Fix UAF of soundfont zones at note-on
+CVE-2026-99487|not stated|not stated|none published|not stated|Unknown|Unknown|rust: bug: pass TAINT_WARN to warn_slowpath_fmt() on UML
+CVE-2026-99488|Low|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|klist: avoid accesses after waking klist_remove()
+CVE-2026-99489|Moderate|4.6|CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|HID: wacom: Redesign shared sibling data lifecycle
+CVE-2026-99490|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|HID: wacom: Fix Use-After-Free in wacom_bamboo_pad
+CVE-2026-99491|Moderate|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|HID: wacom: Fix Use-After-Free in wacom_intuos_pad
+CVE-2026-99492|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|HID: wacom: Advertise SW_MUTE_DEVICE capability prior to registration
+CVE-2026-99494|Moderate|6.1|CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|s390/zcrypt: Fix out-of-bounds ptr advance in cca_query_crypto_facility()
+CVE-2026-99495|Moderate|6.3|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|s390/zcrypt: Fix and improve zcrypt reply message verification checks
+CVE-2026-99496|Low|3.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:L/I:N/A:L/E:U|not stated|Unknown|Unknown|s390/vmcp: Initialize full session info to zero
+CVE-2026-99497|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|s390/probes: Fix wrong opcode for cgrb fixup
+CVE-2026-99503|Low|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|ata: sata_fsl: Fix use-after-free of host_priv on probe() failure
+CVE-2026-99505|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|apparmor: fix a use-after-free in aa_lookupn_ns()
+CVE-2026-99506|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|mm/hugetlb: fix use-after-free of a new anon folio
+CVE-2026-99507|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|mm/hugetlb: fix use-after-free in hugetlb_mfill_atomic_pte()
+CVE-2026-99508|Low|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|media: ipu-bridge: Fix use-after-free in IVSC error path
+CVE-2026-99509|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|media: imon: fix use-after-free in display_close via dev_dbg
+CVE-2026-99510|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|media: hackrf: fix use-after-free in hackrf_alloc_urbs() error path
+CVE-2026-99511|Low|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|media: cx23885: Fix use-after-free in cx23885_finidev due to race condition
 CVE-2026-99512|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|media: au0828: fix use-after-free in bulk_timeout timer on disconnect
 CVE-2026-99513|Low|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|lockd: Fix use-after-free in nlmsvc_retry_blocked
 CVE-2026-99514|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|landlock: Fix superblock use-after-free in release_inode()

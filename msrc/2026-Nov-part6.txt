@@ -1,5 +1,29 @@
-# Microsoft MSRC 2026-Nov | fetched 2026-12-07T03:49:22Z | part 6 of 9 | 350 of 3062 CVEs | CVE-2026-130989 to CVE-2026-139452
+# Microsoft MSRC 2026-Nov | fetched 2026-12-07T16:23:46Z | part 6 of 9 | 350 of 3101 CVEs | CVE-2026-130943 to CVE-2026-139318
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-130943|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-130943: Use after free
+CVE-2026-130944|Important|8.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-130944: Use after free
+CVE-2026-130946|Important|8.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-130946: Incorrect authorization
+CVE-2026-130948|Moderate|8.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-130948: Use after free
+CVE-2026-130951|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-130951: Use after free
+CVE-2026-130954|Important|4.7|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-130954: Incorrect reference resolution
+CVE-2026-130956|Moderate|8.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-130956: Improper input validation
+CVE-2026-130959|Moderate|8.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-130959: Missing authorization
+CVE-2026-130960|Moderate|8.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-130960: Use after free
+CVE-2026-130965|Moderate|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-130965: Uninitialized resource
+CVE-2026-130968|Important|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-130968: Use after free
+CVE-2026-130969|Moderate|8.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-130969: Incorrect authorization
+CVE-2026-130970|Important|3.4|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-130970: Uninitialized resource
+CVE-2026-130971|Moderate|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-130971: Out of bounds write
+CVE-2026-130974|Moderate|8.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-130974: Use after free
+CVE-2026-130975|Critical|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-130975: Use after free
+CVE-2026-130976|Moderate|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-130976: Use after free
+CVE-2026-130979|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-130979: Use after free
+CVE-2026-130980|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-130980: Use after free
+CVE-2026-130981|Low|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-130981: Information leak
+CVE-2026-130984|Important|8.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-130984: Incorrect authorization
+CVE-2026-130985|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-130985: Improper input validation
+CVE-2026-130986|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-130986: Incorrect authorization
+CVE-2026-130987|Moderate|8.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-130987: Race condition
 CVE-2026-130989|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-130989: Missing authorization
 CVE-2026-130990|Moderate|8.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-130990: Missing authorization
 CVE-2026-130991|Moderate|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-130991: Uninitialized resource
@@ -64,6 +88,7 @@ CVE-2026-131101|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not s
 CVE-2026-131103|Important|3.4|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-131103: Uninitialized resource
 CVE-2026-131106|Moderate|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-131106: Buffer overflow
 CVE-2026-131842|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|Poppler pdfdetach 24.03.0 through 26.11.0 Path Traversal via Embedded File Names
+CVE-2026-131844|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Poppler through 26.11.0 Uncontrolled Memory Allocation via Forged HTTP Content-Length
 CVE-2026-132049|Moderate|4.3|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Lldpd: lldpd: out-of-bounds read in liblldpctl on a short lldp-med location
 CVE-2026-132145|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Rsyslog: rsyslog: omdtls name and fingerprint modes do not verify the dtls server identity
 CVE-2026-132779|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|NGINX ngx_http_write_filter_module module vulnerability
@@ -107,7 +132,9 @@ CVE-2026-134844|Important|7.5|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not s
 CVE-2026-134845|Important|7.4|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|pgjdbc does not enforce TLS for some ssl, service and DataSource settings
 CVE-2026-134847|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:L|not stated|Unknown|Unknown|pgjdbc stores a different number for a BigDecimal outside the binary numeric range
 CVE-2026-134848|Important|7.4|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|pgjdbc lets a NUL character in a connection property add startup parameters
+CVE-2026-134859|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Assimp through 6.0.6 Out-of-Bounds Write via PLY Importer Face Indices
 CVE-2026-134860|Moderate|6.1|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:H|not stated|Unknown|Unknown|Assimp through 6.0.6 Out-of-Bounds Read via Collada ReadFloat
+CVE-2026-134861|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Assimp through 6.0.6 Out-of-Bounds Write via glTF 1.0 Accessor Element Size
 CVE-2026-134862|Moderate|6.6|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:H|not stated|Unknown|Unknown|Assimp through 6.0.6 Out-of-Bounds Read via glTF 1.0 Accessor Counts
 CVE-2026-134863|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Assimp through 6.0.6 Invalid Pointer Dereference via glTF 1.0 Embedded Image
 CVE-2026-134864|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Assimp through 6.0.6 Uninitialized Resource Use via glTF 1.0 Strip/Fan Faces
@@ -115,6 +142,7 @@ CVE-2026-134865|Moderate|6.1|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:H|not st
 CVE-2026-134866|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Assimp 6.0.0 through 6.0.6 Infinite Loop via Comment Line in SkipLine
 CVE-2026-134867|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Assimp through 6.0.6 Uncontrolled Memory Allocation via FBX Rotation Keyframe Interpolation
 CVE-2026-134868|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Assimp through 6.0.6 Infinite Loop via Collada ReadPrimitives Index List
+CVE-2026-135055|Important|8.0|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:N/A:H|not stated|Unknown|Unknown|Webkitgtk: webkitgtk: out-of-bounds read in uiprocess via mismatched dmabufbufferattributes plane vectors
 CVE-2026-135124|Moderate|not stated|none published|not stated|Unknown|Unknown|Docker Engine race in docker cp lets a container write through read-only bind mounts
 CVE-2026-135134|Important|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|NULL pointer dereference when parsing server hello replies in the C Driver
 CVE-2026-135146|Critical|7.4|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Improper certificate revocation check for stapled OCSP responses in the Python Driver
@@ -137,7 +165,9 @@ CVE-2026-135813|Moderate|6.0|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:H/I:N/A:N|not st
 CVE-2026-135843|Critical|9.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|Net::Server::PSGI versions through 2.018 for Perl allow a client that stops reading a response to hold a server process indefinitely, as the timeout_idle alarm cannot end a blocked write
 CVE-2026-135844|Moderate|not stated|none published|not stated|Unknown|Unknown|Incomplete fix for unbounded user and group file reads in moby/sys/user
 CVE-2026-135898|Important|8.2|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:H|not stated|Unknown|Unknown|Out-of-bounds read in BSON array decoding in the Python Driver C extension
+CVE-2026-136170|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Assimp through 6.0.6 Use-After-Free via OpenGEX Importer State Reuse
 CVE-2026-136171|Moderate|5.3|CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:L/I:N/A:H|not stated|Unknown|Unknown|Assimp through 6.0.6 Use-After-Free via BVH Loader Node List
+CVE-2026-136172|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Assimp through 6.0.6 Heap Out-of-Bounds Write via NaN Data in OBJ Exporter
 CVE-2026-136197|Moderate|6.1|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:H|not stated|Unknown|Unknown|Assimp through 6.0.6 Out-of-Bounds Read via glTF::Image::Read KHR_binary_glTF bufferView
 CVE-2026-136199|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|libical before 4.0.7 Denial of Service via icalparser_clean() Nesting Level
 CVE-2026-136411|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|BusyBox through 1.38.0 tftpd Absolute Path Traversal via networking/tftp.c
@@ -183,6 +213,8 @@ CVE-2026-137079|Moderate|6.1|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:H|not st
 CVE-2026-137081|Low|3.3|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|libFLAC 1.5.0 Memory Leak via FLAC__stream_encoder_finish
 CVE-2026-137082|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|GNOME libxml2 through 2.15.4 NULL Pointer Dereference in xmlParseStartTag2()
 CVE-2026-137083|Moderate|5.3|CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:L/I:N/A:H|not stated|Unknown|Unknown|OpenCV 3.0.0 through 4.14.0 and 5.0.0 through 5.1.0 MJPEG Encoder Out-of-Bounds Read
+CVE-2026-137092|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Assimp before 6.0.6 Out-of-Bounds Write via MD5 Importer MakeDataUnique
+CVE-2026-137093|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Assimp before 6.0.6 Out-of-Bounds Write via MD5 Importer LoadMD5MeshFile
 CVE-2026-137197|Important|8.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|cross-spawn: Command injection on Windows when the command is not a plain program name or path
 CVE-2026-137198|Important|not stated|none published|not stated|Unknown|Unknown|cross-spawn: Argument injection on Windows via backslashes before a double quote
 CVE-2026-137199|Critical|not stated|none published|not stated|Unknown|Unknown|cross-spawn: Command injection on Windows when spawning batch files
@@ -208,7 +240,9 @@ CVE-2026-138277|Low|4.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:L/I:L/A:N|not stated|
 CVE-2026-138301|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Assimp through 6.0.6 Integer Overflow via OgreBinarySerializer::ReadGeometryVertexBuffer
 CVE-2026-138374|Important|7.5|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|AsyncSSH 2.7.0 before 2.24.2 Argument Injection via ProxyCommand Token Substitution
 CVE-2026-138375|Low|3.1|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|AsyncSSH 2.20.0 before 2.24.2 Environment Variable Disclosure via Config Token Expansion
+CVE-2026-138376|Important|5.9|CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|AsyncSSH 1.13.1 before 2.24.2 Improper Authentication via Host-Based Auth Key Carry-Over
 CVE-2026-138377|Important|6.8|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|AsyncSSH 1.13.1 before 2.24.2 Improper Certificate Validation via known_client_hosts
+CVE-2026-138382|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Assimp 5.3.0 through 6.0.6 Use-After-Free and Double Free via IRR Importer
 CVE-2026-138404|Moderate|6.3|CVSS:3.1/AV:L/AC:H/PR:L/UI:R/S:U/C:H/I:H/A:L|not stated|Unknown|Unknown|Another local user can read the driver's log files or make it write into the victim's own files (incomplete fix for CVE-2026-120066)
 CVE-2026-138405|Moderate|5.0|CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Debug log records the database password under several spellings of the keyword, and the length of masked passwords
 CVE-2026-138406|Important|7.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Another local user's pgenlist.dll runs in the application
@@ -316,37 +350,3 @@ CVE-2026-139308|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not st
 CVE-2026-139310|Moderate|6.4|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|bpf: Hold the socket in the sk_storage map iterator
 CVE-2026-139311|Moderate|6.4|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|bpf: Link the first element after its storage is published
 CVE-2026-139318|Moderate|6.3|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:H|not stated|Unknown|Unknown|bpf: Read the probe of a perf event under event_mutex
-CVE-2026-139320|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|bpf: Look at all 64 bits of a BPF_JSET mask on 32-bit
-CVE-2026-139321|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|bpf: Forbid sleeping in bpf_find_vma() callbacks
-CVE-2026-139322|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|bpf: Reject sleepable programs for task_vma iterator
-CVE-2026-139323|Moderate|6.4|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|bpf: Don't hand out a linked element as extra element
-CVE-2026-139325|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|bpf: Forbid sleeping in hash map for_each callbacks
-CVE-2026-139326|Important|8.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|bpf: Use the frame mem type in devmap egress XDP
-CVE-2026-139332|Low|1.9|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|bpf: Claim the per-CPU send_signal irq_work before filling it
-CVE-2026-139333|Low|2.5|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|btrfs: update the inode item when removing a free space inode
-CVE-2026-139334|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|btrfs: drop the extent maps of the written part of a failed ordered extent
-CVE-2026-139342|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|net: use the full socket in sk_mc_loop()
-CVE-2026-139347|Low|3.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:L/A:L|not stated|Unknown|Unknown|ublk: use global index for reported zones
-CVE-2026-139353|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|ASoC: rt5645: Shut down the button timer on removal
-CVE-2026-139355|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|RDMA/rxe: Hold netdev reference for transmit skbs
-CVE-2026-139360|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|spi: omap2-mcspi: handle DMA setup failures
-CVE-2026-139361|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|ALSA: pcm: Add refcount for races between drain and unlink
-CVE-2026-139364|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|irqchip/mst-intc: Validate the DT interrupt range
-CVE-2026-139365|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|irqchip/gic-v3-its: Clear vpt_page after freeing the pending table
-CVE-2026-139383|Moderate|5.3|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:H|not stated|Unknown|Unknown|platform/x86: hp-bioscfg: validate SPM state returned by firmware
-CVE-2026-139399|Low|3.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|ASoC: amd: ps: Fix acp63_sdw_dma_close() being skipped on rollback
-CVE-2026-139400|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|nvme: pass partition flags to passthrough checks
-CVE-2026-139402|Low|3.9|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:L/I:N/A:L|not stated|Unknown|Unknown|hisi_acc_vfio_pci: reject live migration on 64KB page with QM_HW_V3 hardware
-CVE-2026-139403|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|hisi_acc_vfio_pci: fix NULL dereference in reset_prepare on PF passthrough
-CVE-2026-139414|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|RDMA/efa: Fix race between admin command timeout and completion
-CVE-2026-139416|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|ALSA: rawmidi: Drain input work before freeing the runtime
-CVE-2026-139417|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|platform/x86/amd/pmc: clear devm-managed pointers on remove to prevent stale reuse
-CVE-2026-139420|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|ALSA: hda: intel: Don't free card in the probe work
-CVE-2026-139422|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|wifi: ath12k: avoid IDR mutation during vif mgmt TX cleanup
-CVE-2026-139423|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|wifi: ath12k: avoid IDR mutation during pending mgmt TX cleanup
-CVE-2026-139433|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|btrfs: roll back sprout setup after device add failure
-CVE-2026-139438|Important|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|block: use iomap_dirty_folio for block devices
-CVE-2026-139442|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|ALSA: control_led: Fix deadlock between sysfs writes and card disconnect
-CVE-2026-139448|Low|3.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|RDMA/core: Clear driver_udata before destroying objects in rdma_core
-CVE-2026-139449|Moderate|6.5|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|RDMA/rtrs-clt: Fix recv repost to satisfy ib_drain_rq
-CVE-2026-139452|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|ALSA: hda: Disable unsol event handling at error and shutdown paths
