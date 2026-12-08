@@ -1,5 +1,8 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-07T16:23:46Z | part 2 of 2 | 144 of 494 CVEs | CVE-2026-143232 to CVE-2026-46675
+# Microsoft MSRC 2026-Dec | fetched 2026-12-08T07:55:01Z | part 2 of 2 | 148 of 498 CVEs | CVE-2026-143228 to CVE-2026-46675
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-143228|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|i40e: xsk: fix multi-buffer XDP_PASS skb construction
+CVE-2026-143230|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|ice: xsk: do not free in-flight frags on XDP_TX completion
+CVE-2026-143231|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|ice: xsk: fix leaking Rx buffers in multi-buffer path
 CVE-2026-143232|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|i40e: xsk: fix xsk_buff_add_frag() error handling in Rx
 CVE-2026-143233|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|xsk: fix list corruption in xsk_buff_add_frag()
 CVE-2026-143234|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|net: skbuff: preserve fclone lifetime when freeing stolen heads
@@ -142,5 +145,6 @@ CVE-2026-144340|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not st
 CVE-2026-144383|Low|3.6|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L|not stated|Unknown|Unknown|filelock: Failed async release can unlock under a later holder
 CVE-2026-144574|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|geopy through 2.5.0 ReDoS via Point.from_string POINT_PATTERN
 CVE-2026-144603|Important|7.6|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:H|not stated|Unknown|Unknown|PostGIS before 3.7.0 Integer Overflow via rt_raster_generate_new_band
+CVE-2026-145693|Critical|9.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N/E:F/RL:O/RC:C|Spoofing|Yes|No|Microsoft Exchange Server Spoofing Vulnerability
 CVE-2026-15268|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Libvirt: local privilege escalation via nested ext uri
 CVE-2026-46675|not stated|not stated|none published|not stated|Unknown|Unknown|

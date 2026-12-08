@@ -1,4 +1,4 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-07T16:23:46Z | part 1 of 2 | 350 of 494 CVEs | CVE-2026-103657 to CVE-2026-143231
+# Microsoft MSRC 2026-Dec | fetched 2026-12-08T07:55:01Z | part 1 of 2 | 350 of 498 CVEs | CVE-2026-103657 to CVE-2026-143227
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
 CVE-2026-103657|Important|8.2|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:N/E:U|not stated|Unknown|Unknown|Openshift-cloud-provider-kubevirt: tenant service annotations and externalips propagated unfiltered to infra-cluster loadbalancer service
 CVE-2026-115423|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Freeipa: ipa: freeipa: unrestricted secret-attribute search grant permits authenticated value reconstruction
@@ -14,6 +14,7 @@ CVE-2026-116462|Moderate|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N/E:U|no
 CVE-2026-118469|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|389-ds-base: 389-ds-base: vlv byindex request with negative beforecount triggers integer underflow and oversized memory allocation
 CVE-2026-118472|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|389-ds-base: 389-ds-base: vlv byvalue request with incompatible sort ordering rule triggers null pointer dereference
 CVE-2026-118474|Moderate|4.3|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|389-ds-base: 389-ds-base: simple paged results control estimate discloses access-controlled and out-of-scope entry counts
+CVE-2026-118743|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Microsoft Copilot Elevation of Privilege Vulnerability
 CVE-2026-119101|Important|7.9|CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:N|not stated|Unknown|Unknown|Runc: github.com/opencontainers/runc: runc: criu external mount key delimiter injection via symlink allows host path bind-mount on restore
 CVE-2026-119150|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Uncontrolled Recursion in Elasticsearch Leading to Denial of Service
 CVE-2026-119584|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|389-ds-base: 389-ds-base: memory leaks in get_substring_filter() substring-filter parsing lead to unauthenticated remote denial of service
@@ -30,8 +31,10 @@ CVE-2026-126500|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:H/A:L|not st
 CVE-2026-127929|Moderate|2.7|CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Information leakage in admin changelist via reverse relations
 CVE-2026-132092|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Potential SQL injection in range and in lookups
 CVE-2026-132809|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|Heap buffer overflow in OGRGeometry.wkb
+CVE-2026-133300|Critical|10.0|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Azure Center for SAP Solutions Remote Code Execution Vulnerability
 CVE-2026-135111|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Samba: samba4: smbd listener counts a failed fork as a child and exhausts max smbd processes
 CVE-2026-135901|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:L|not stated|Unknown|Unknown|Shadow-utils: shadow-utils: newgidmap and newuidmap improperly validate file descriptor location, allowing local file corruption via bind mount
+CVE-2026-139934|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C|Elevation of Privilege|Yes|No|Azure API Management Elevation of Privilege Vulnerability
 CVE-2026-140038|Moderate|5.1|CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:L|not stated|Unknown|Unknown|Binutils: gprofng uses predictable /tmp directory with unchecked mkdir() enabling symlink-based file clobber
 CVE-2026-140063|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Glib2: authenticated dos via pre-emptive 128mib read-buffer allocation in gdbusworker
 CVE-2026-140118|Important|not stated|none published|not stated|Unknown|Unknown|node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable OOM DoS
@@ -347,6 +350,3 @@ CVE-2026-143220|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|n
 CVE-2026-143222|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|af_unix: Remove gc_in_progress check in unix_peek_fpl().
 CVE-2026-143223|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|af_unix: Convert unsigned long to u64 for GC.
 CVE-2026-143227|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|ice: xsk: free stashed Rx frame when cleaning the ring
-CVE-2026-143228|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|i40e: xsk: fix multi-buffer XDP_PASS skb construction
-CVE-2026-143230|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|ice: xsk: do not free in-flight frags on XDP_TX completion
-CVE-2026-143231|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|ice: xsk: fix leaking Rx buffers in multi-buffer path

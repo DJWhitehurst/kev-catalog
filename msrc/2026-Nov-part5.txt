@@ -1,4 +1,4 @@
-# Microsoft MSRC 2026-Nov | fetched 2026-12-07T16:23:46Z | part 5 of 9 | 350 of 3101 CVEs | CVE-2026-124297 to CVE-2026-130942
+# Microsoft MSRC 2026-Nov | fetched 2026-12-08T07:55:01Z | part 5 of 9 | 350 of 3101 CVEs | CVE-2026-124297 to CVE-2026-130942
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
 CVE-2026-124297|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Net::Server::Proto::SSLEAY versions through 2.018 for Perl skip client certificate verification by silently ignoring the verify mode, CA and cipher list options
 CVE-2026-124298|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Net::Server versions through 2.018 for Perl keep root's group privileges after the privilege drop when user is set without group
