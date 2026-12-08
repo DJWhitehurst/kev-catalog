@@ -1,5 +1,81 @@
-# Microsoft MSRC 2026-Nov | fetched 2026-12-08T07:55:01Z | part 9 of 9 | 301 of 3101 CVEs | CVE-2026-99454 to CVE-2026-99995
+# Microsoft MSRC 2026-Nov | fetched 2026-12-08T15:59:36Z | part 9 of 10 | 350 of 3211 CVEs | CVE-2026-99347 to CVE-2026-99809
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-99347|Moderate|6.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:H/E:U|not stated|Unknown|Unknown|ALSA: x86: hdmi: fix chmap array missing terminator entry
+CVE-2026-99348|Low|2.5|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L/E:U|not stated|Unknown|Unknown|afs: Fix afs to abort the rxrpc call on send error
+CVE-2026-99349|Low|2.5|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L/E:U|not stated|Unknown|Unknown|rxrpc: Fix lack of short-send handling in rxrpc_kernel_send_data()
+CVE-2026-99350|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|rxrpc: Fix update of call->tx_pending without holding lock
+CVE-2026-99351|Low|3.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L/E:U|not stated|Unknown|Unknown|sunrpc: treat empty auth.unix.gid replies as negative entries
+CVE-2026-99352|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|SUNRPC: trace an accepted transport before publishing it
+CVE-2026-99353|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|SUNRPC: Reject a socket that already has an svc_sock attached
+CVE-2026-99354|Low|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|sunrpc: pin gss module across auth_domain RCU free
+CVE-2026-99355|Important|8.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|SUNRPC: fix oversized GSS proxy token copy
+CVE-2026-99356|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|SUNRPC: Do not credit control-record octets to the RPC stream
+CVE-2026-99357|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|SUNRPC: Copy the deferred RPC Call from the head buffer
+CVE-2026-99358|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N/E:U|not stated|Unknown|Unknown|nfsd: zero NFSv4 COMPOUND tag padding
+CVE-2026-99360|Low|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|NFSD: Set nn->cld_net before registering the cld pipe
+CVE-2026-99361|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|nfsd: propagate SETXATTR value decode errors
+CVE-2026-99362|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|nfsd: preflight SEQUENCE replies before accepting a slot
+CVE-2026-99363|Moderate|6.8|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:N/E:U|not stated|Unknown|Unknown|NFSD: Map flex file layout IDs through the request's user namespace
+CVE-2026-99365|Low|2.3|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:L/E:U|not stated|Unknown|Unknown|nfsd: Fix id-to-name cache entry leak in idtoname_parse()
+CVE-2026-99366|Moderate|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|nfsd: don't modify a session slot when replaying its cached reply
+CVE-2026-99367|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|NFSD: Don't complete a cld upcall the daemon has not read
+CVE-2026-99368|Moderate|4.3|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L/E:U|not stated|Unknown|Unknown|NFSD: Do not send CB_RECALL_ANY to NFSv4.0 clients
+CVE-2026-99369|Moderate|4.3|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L/E:U|not stated|Unknown|Unknown|NFSD: Destroy a recalled delegation the client does not hold
+CVE-2026-99370|Moderate|5.4|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N/E:U|not stated|Unknown|Unknown|NFSD: copy SETXATTR data from all XDR buffer segments
+CVE-2026-99371|Moderate|4.3|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N/E:U|not stated|Unknown|Unknown|nfsd: clear XDR padding in GETXATTR replies
+CVE-2026-99373|not stated|not stated|none published|not stated|Unknown|Unknown|NFS/localio: detect a short read or write before the iterator has moved
+CVE-2026-99375|Low|2.5|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N/E:U|not stated|Unknown|Unknown|NFSv4/flexfiles: fail I/O to the data server once a lock is lost
+CVE-2026-99376|Low|3.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L/E:U|not stated|Unknown|Unknown|NFSv4/pnfs: Free the netid when draining a data-server address list
+CVE-2026-99377|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|NFSv4/pnfs: bound the CB_NOTIFY_DEVICEID array count before allocating
+CVE-2026-99378|Low|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|pnfs/blocklayout: Complete a device upcall when the pipe is closed
+CVE-2026-99379|Moderate|7.3|CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:N/A:H|not stated|Unknown|Unknown|smb: client: validate SMB1 EA list bounds before parsing
+CVE-2026-99380|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|smb: client: validate NT transaction response layout and offsets
+CVE-2026-99381|Low|3.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:N/A:N/E:U|not stated|Unknown|Unknown|smb: client: reject short or out-of-range FIND response parameters
+CVE-2026-99382|Low|3.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:N/A:N/E:U|not stated|Unknown|Unknown|smb: client: reject FIND data areas that run past the received response
+CVE-2026-99383|Moderate|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|smb: client: reclaim credits for decrypted reads with no matching mid
+CVE-2026-99384|Moderate|6.5|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:H/E:U|not stated|Unknown|Unknown|smb: client: fix OOB read of the resume name sent in TRANS2_FIND_NEXT2
+CVE-2026-99385|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|smb: client: fix buffer overflow in SMB2_tcon()
+CVE-2026-99386|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|smb: client: don't resurrect an exiting tcon from cached dir workers
+CVE-2026-99387|Moderate|7.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:H/E:U|not stated|Unknown|Unknown|smb: client: bound POSIX lock data area by response length
+CVE-2026-99388|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|smb: smbdirect: fix buffer length underflow in RDMA transfers
+CVE-2026-99389|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|smb: server: size directory name conversion buffer correctly
+CVE-2026-99395|Moderate|6.7|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|xfs: bound inode fork length against the fork size during log recovery
+CVE-2026-99396|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|xfs: bound da-node entry count against the correct geometry
+CVE-2026-99399|Moderate|6.7|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|xfs: reject remote xattr entries with an out-of-range value length
+CVE-2026-99400|Moderate|6.7|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|xfs: reject out-of-range attribute value lengths in xfs_attr_copy_value
+CVE-2026-99403|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|xfs: mark overfull dabtree node blocks as corrupt
+CVE-2026-99404|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|xfs: check fork type against dabtree block magic number
+CVE-2026-99413|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|xfs: fix buffer overruns in xfs_ioc_attr_list
+CVE-2026-99414|Low|3.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L/E:U|not stated|Unknown|Unknown|ovl: skip copy up of empty security.capability
+CVE-2026-99415|Low|2.5|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L/E:U|not stated|Unknown|Unknown|ovl: set the revalidate flags after d_instantiate()
+CVE-2026-99416|Moderate|5.0|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:L/A:L/E:U|not stated|Unknown|Unknown|ovl: read the nlink xattr of every indexed non-dir
+CVE-2026-99417|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U|not stated|Unknown|Unknown|ovl: fix a torn path in ovl_get_redirect()
+CVE-2026-99418|Low|3.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N/E:U|not stated|Unknown|Unknown|ovl: do not copy up an xattr value that was never read
+CVE-2026-99419|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|ovl: do not copy up a dentry that was removed
+CVE-2026-99420|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|ovl: check that the parents of volatile/dirty are dirs
+CVE-2026-99422|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|ovl: use the pinned upper dir in ovl_fix_origin()
+CVE-2026-99423|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|ovl: take a snapshot of the name for copy up
+CVE-2026-99424|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|ovl: set OVL_WHITEOUTS before publishing the upper dir
+CVE-2026-99425|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|ovl: hold a reference on the parent in readdir
+CVE-2026-99426|Low|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|smb: client: hold server info until cifsd exits
+CVE-2026-99427|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:N/A:H/E:U|not stated|Unknown|Unknown|smb: client: fix OOB last_entry pointer from unbounded LastNameOffset
+CVE-2026-99428|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|ocfs2: snapshot dentry names in file and setattr traces
+CVE-2026-99429|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|ocfs2: pin refcount trees before dropping the lookup lock
+CVE-2026-99430|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|ocfs2: fix chunk number of the first chunk in a local quota file
+CVE-2026-99431|Low|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|ocfs2: cancel quota sync work before freeing quota info
+CVE-2026-99432|Low|4.2|CVSS:3.1/AV:A/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|ocfs2/dlm: hold the lookup reference across convert AST enqueue
+CVE-2026-99433|Moderate|4.4|CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|ocfs2/dlm: hold a lock reference across grant AST enqueue
+CVE-2026-99434|Low|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|ocfs2/heartbeat: unlink live slots when their node is missing
+CVE-2026-99438|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|media: rc: mce_kbd: Fix inconsistent locking of keylock
+CVE-2026-99441|Important|8.8|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|nvmet-auth: serialize access to DH-HMAC-CHAP state to fix UAF
+CVE-2026-99443|not stated|not stated|none published|not stated|Unknown|Unknown|pps: generators: don't use the driver's info after unregister
+CVE-2026-99444|Low|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|power: supply: sbs-battery: disable polling before supply teardown
+CVE-2026-99446|Low|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|phy: core: Fix race-condition between _of_phy_get() and try_module_get()
+CVE-2026-99448|Moderate|6.7|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|ufs: use u64 for directory size in ufs_last_byte
+CVE-2026-99449|Low|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|usb: gadget: fix refcount underflow in gadgetfs_bind() error path
+CVE-2026-99451|Moderate|6.5|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|wifi: mt76: mt7996: unlink TWT flow if the MCU rejects the agreement
+CVE-2026-99452|Low|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|wifi: ath9k: delete channel-context timers on deinit
+CVE-2026-99453|Low|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|xen-blkfront: unbind irq before tearing down ring and shadow requests
 CVE-2026-99454|Important|8.8|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|staging: rtl8723bs: fix protected RX frame validation in decrypt path
 CVE-2026-99455|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|serial: core: shut down initialized port on removal
 CVE-2026-99456|Low|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|scsi: dc395x: sync the waiting_timer before freeing the host
@@ -274,30 +350,3 @@ CVE-2026-99799|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not
 CVE-2026-99804|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|io_uring/io-wq: save worker type before dropping its reference
 CVE-2026-99805|Important|8.4|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:H|not stated|Unknown|Unknown|net: limit priority VLAN untag depth
 CVE-2026-99809|Low|2.5|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|vfio/platform: prevent read-only region mappings from becoming writable
-CVE-2026-99810|Low|2.5|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|vfio/fsl-mc: prevent read-only region mappings from becoming writable
-CVE-2026-99811|Low|2.5|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|vfio/cdx: prevent read-only region mappings from becoming writable
-CVE-2026-99818|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N/E:U|not stated|Unknown|Unknown|fs/ntfs3: do not mark frame pages uptodate on read error
-CVE-2026-99821|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|ceph: fix off-by-one NUL termination in decode_encrypted_symlink()
-CVE-2026-99823|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|x86/bugs: Mitigate TSA on AMD Zen5
-CVE-2026-99831|Low|2.3|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|apparmor: fix profile leak when a policy load fails
-CVE-2026-99836|Moderate|6.0|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|apparmor: check accept index + 1 is in bounds
-CVE-2026-99860|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|inet: frags: prevent acceptance of partially authenticated reassembly
-CVE-2026-99873|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|drm/amdkfd: tear down KFD processes before early fini_sw on disconnect
-CVE-2026-99874|Moderate|6.3|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|drm/amdkfd: Validate the control stack of a restored queue
-CVE-2026-99877|Low|2.5|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|LoongArch: Only send SIGTRAP signal if necessary in do_watch()
-CVE-2026-99881|Moderate|6.1|CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|ALSA: ua101: Bound packet copies by the PCM buffer size
-CVE-2026-99892|Important|8.2|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:H|not stated|Unknown|Unknown|ceph: validate fscrypt auth blob length
-CVE-2026-99904|Critical|9.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|ceph: fix longname buffer overflow in ceph_fname_to_usr()
-CVE-2026-99908|Low|2.5|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|tick/nohz: Reevaluate the tick for kicks flushed outside hardirq
-CVE-2026-99910|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|mm: multi-gen LRU: fix NULL lruvec->pgdat deref with memcg disabled on cmdline
-CVE-2026-99928|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|mm/hugetlb: don't clear the resv_map of a VMA whose lock is held
-CVE-2026-99932|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|scsi: ufs: core: Remove completed-without-interrupt path in ufshcd_abort()
-CVE-2026-99934|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|scsi: sd: Mark the disk dead if runtime resume fails in sd_remove()
-CVE-2026-99937|Moderate|6.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:H|not stated|Unknown|Unknown|scsi: ufs: bsg: Validate request_len before accessing request
-CVE-2026-99939|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|scsi: ufs: bsg: Complete the job on error
-CVE-2026-99953|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|exportfs: Release the get_name() directory file synchronously
-CVE-2026-99964|Moderate|6.0|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|ocfs2: use the stored hash when checking xattr bucket collision
-CVE-2026-99973|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|PCI: qcom-ep: Deinitialize endpoint on remove
-CVE-2026-99975|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|fbcon: Include font geometry in the rotated font cache
-CVE-2026-99983|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|drm/amdgpu/gmc9: add extra type-2 TLB flush for gfx942/gfx950
-CVE-2026-99995|Moderate|5.7|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|ntfs: add a runlist merge that leaves the source runlist to the caller
