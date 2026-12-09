@@ -1,11 +1,38 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-09T07:13:08Z | part 5 of 7 | 350 of 2291 CVEs | CVE-2026-141902 to CVE-2026-143256
+# Microsoft MSRC 2026-Dec | fetched 2026-12-09T18:29:50Z | part 5 of 7 | 350 of 2337 CVEs | CVE-2026-141876 to CVE-2026-143210
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-141876|Moderate|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141876: Type confusion in V8.
+CVE-2026-141877|Critical|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141877: Integer overflow in Skia.
+CVE-2026-141878|Low|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141878: Incomplete cleanup in Build.
+CVE-2026-141879|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141879: Use after free in GarbageCollection.
+CVE-2026-141880|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141880: Uninitialized resource in Skia.
+CVE-2026-141881|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141881: Use after free in Animation.
+CVE-2026-141882|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141882: Use after free in Input.
+CVE-2026-141883|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141883: Use after free in Extensions.
+CVE-2026-141884|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141884: Use after free in FedCM.
+CVE-2026-141885|Critical|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141885: Buffer overflow in ANGLE.
+CVE-2026-141886|Moderate|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141886: Type confusion in V8.
+CVE-2026-141888|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141888: Use after free in ServiceWorker.
+CVE-2026-141889|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141889: Use after free in Plugins.
+CVE-2026-141890|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141890: Integer overflow in GPU.
+CVE-2026-141891|Moderate|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141891: Information leak in Input.
+CVE-2026-141892|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141892: Uninitialized resource in ANGLE.
+CVE-2026-141893|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141893: Race condition in Dawn.
+CVE-2026-141894|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141894: Missing authorization in Workers.
+CVE-2026-141895|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141895: Code injection in V8.
+CVE-2026-141896|Critical|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141896: Use after free in Fonts.
+CVE-2026-141897|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141897: Use after free in Encrypted.
+CVE-2026-141898|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141898: Use after free in FileSystem.
+CVE-2026-141899|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141899: Buffer overflow in Autofill.
+CVE-2026-141900|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141900: Out of bounds read in Network.
+CVE-2026-141901|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141901: Improper state validation in V8.
 CVE-2026-141902|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141902: Use after free in V8.
 CVE-2026-141903|Critical|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141903: Use after free in Layout.
 CVE-2026-141904|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141904: Improper input validation in Navigation.
 CVE-2026-141905|Moderate|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141905: Concurrent execution using shared resource with improper synchronization in V8.
 CVE-2026-141906|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141906: Out of bounds read in FileSystem.
 CVE-2026-141907|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141907: Out of bounds read in Internationalization.
+CVE-2026-141996|Important|7.4|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|undici vulnerable to TLS certificate validation bypass via servername reused on cross-origin redirects
+CVE-2026-141997|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|undici vulnerable to Denial of Service via reachable assertion in the HTTP/1.1 response parser
 CVE-2026-142099|Moderate|4.0|CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:L|not stated|Unknown|Unknown|FreeRDP before 3.34.0 Use-After-Free via RDPDR Drive Hotplug Teardown
 CVE-2026-142105|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|Python-jwcrypto: unbounded key generation from untrusted jwe epk headers and jwk set entries
 CVE-2026-142189|Moderate|6.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N|not stated|Unknown|Unknown|http-server through 14.1.1 Open Redirect via Directory Trailing-Slash Redirect
@@ -323,30 +350,3 @@ CVE-2026-143206|Moderate|6.3|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:H/A:H/E:U|no
 CVE-2026-143207|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|net/mlx5e: Block E-Switch mode changes during IPsec policy creation
 CVE-2026-143208|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|net/mlx5e: Fix ipsec core device access during profile changes
 CVE-2026-143210|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|net: skbuff: uncharge trimmed zerocopy frags on error
-CVE-2026-143211|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|ptp: kvm: x86: Leak clock_pair page if changing its encryption fails
-CVE-2026-143212|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|net/mlx5: macsec: Don't remove fs_id when adding a rule fails
-CVE-2026-143214|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|net: mana: fix XDP_REDIRECT of pre-allocated RX buffers
-CVE-2026-143216|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|wifi: mac80211: mesh: don't linearize SKBs unnecessarily
-CVE-2026-143217|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|ipvlan: make outbound skb headers writable
-CVE-2026-143218|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|net: require a full socket in sock_confirm_neigh()
-CVE-2026-143219|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|net: protect negative destination advice with RCU
-CVE-2026-143220|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|net/mlx5: Use only loaded devices for PTP clock operations
-CVE-2026-143222|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|af_unix: Remove gc_in_progress check in unix_peek_fpl().
-CVE-2026-143223|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|af_unix: Convert unsigned long to u64 for GC.
-CVE-2026-143227|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|ice: xsk: free stashed Rx frame when cleaning the ring
-CVE-2026-143228|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|i40e: xsk: fix multi-buffer XDP_PASS skb construction
-CVE-2026-143230|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|ice: xsk: do not free in-flight frags on XDP_TX completion
-CVE-2026-143231|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|ice: xsk: fix leaking Rx buffers in multi-buffer path
-CVE-2026-143232|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|i40e: xsk: fix xsk_buff_add_frag() error handling in Rx
-CVE-2026-143233|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|xsk: fix list corruption in xsk_buff_add_frag()
-CVE-2026-143234|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|net: skbuff: preserve fclone lifetime when freeing stolen heads
-CVE-2026-143235|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|ublk: publish a new device by its id only once it is set up
-CVE-2026-143240|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|tcp: rate limit receive queue collapsing
-CVE-2026-143241|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|btrfs: zoned: don't wait for ordered extents in do_zone_finish()
-CVE-2026-143242|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|btrfs: zoned: fix possible UAF in wait_eb_writebacks()
-CVE-2026-143243|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|btrfs: zoned: only change active zone counter on successful (de)activation
-CVE-2026-143246|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|gpiolib: fix GPIO descriptor leak in gpiod_get_array()
-CVE-2026-143252|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|tracing/probes: bound symstr stores to reserved length
-CVE-2026-143253|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|ipv6: Check the Home Address option again before its address is used
-CVE-2026-143254|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|calipso: do not charge request socket options to the listener
-CVE-2026-143256|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|net/mlx5e: IPoIB, Fix QPN lookup race

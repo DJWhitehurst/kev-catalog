@@ -1,5 +1,34 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-09T07:13:08Z | part 7 of 7 | 191 of 2291 CVEs | CVE-2026-144255 to CVE-2026-96240
+# Microsoft MSRC 2026-Dec | fetched 2026-12-09T18:29:50Z | part 7 of 7 | 237 of 2337 CVEs | CVE-2026-143770 to CVE-2026-96240
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-143770|Important|8.1|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Bluetooth: L2CAP: Don't use uninitialized EFS in l2cap_parse_conf_rsp()
+CVE-2026-143771|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Bluetooth: mgmt: Reject zero multi advertising rotation duration
+CVE-2026-143772|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|s390/cert_store: Do not search the process keyrings for the cert_store keyring
+CVE-2026-143773|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|s390/cert_store: Fix error handling of get_user_session_keyring()
+CVE-2026-143774|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|s390/cert_store: Fix potential use-after-free caused by find_cs_keyring()
+CVE-2026-143775|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|s390/cert_store: Fix potential use-after-free in invalidate_keyring_keys()
+CVE-2026-143776|Important|7.5|CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Bluetooth: SMP: Don't create the BR/EDR channel while unregistered
+CVE-2026-143777|Important|7.5|CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Bluetooth: SMP: Serialize link key updates from smp_notify_keys()
+CVE-2026-143778|Important|7.5|CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Bluetooth: hci_sync: Hold hdev->lock in hci_schedule_adv_instance_sync()
+CVE-2026-143779|Important|7.5|CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Bluetooth: hci_sync: Lock the lookup in hci_disable_ext_adv_instance_sync()
+CVE-2026-143780|Moderate|6.4|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Bluetooth: hci_core: Take req_sync lock in hci_power_on()
+CVE-2026-143781|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Bluetooth: mgmt: Fix read_index_list() buffer overflow
+CVE-2026-143785|Moderate|6.4|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|scsi: ch: Remove the minor from ch_index_idr after device_destroy()
+CVE-2026-143786|Important|7.5|CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|scsi: lpfc: Fix race conditions in ELS retry handling
+CVE-2026-144234|Moderate|6.8|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|RabbitMQ Server 4.4.0 CSRF in Management API via text/plain Requests
+CVE-2026-144235|Low|3.1|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|RabbitMQ Server from 4.4.0 before 4.4.1 Topic Authorization Bypass via Dead Letter Exchange
+CVE-2026-144236|Moderate|4.3|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|RabbitMQ Server 4.4.0 before 4.4.1 AMQP 1.0 Denial of Service via Modified Outcome
+CVE-2026-144237|Important|7.1|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:L/I:H/A:N|not stated|Unknown|Unknown|RabbitMQ Server 4.4.0 LDAP Backend Authorization Bypass via Unescaped Regex Variables
+CVE-2026-144239|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|RabbitMQ Server 4.3.0 before 4.3.7 Memory DoS via Incomplete AMQP 0-9-1 Messages
+CVE-2026-144240|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|RabbitMQ amqp10_client 4.3.0 before 4.3.7 SASL Credential Exposure in Crash Dumps
+CVE-2026-144246|Moderate|7.7|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:N/I:N/A:H|not stated|Unknown|Unknown|RabbitMQ from 4.3.0 before 4.3.7 Denial of Service via AMQP Message Conversion
+CVE-2026-144247|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|RabbitMQ Server 4.3.0 before 4.3.7 LDAP Log Amplification via Format String
+CVE-2026-144248|Moderate|6.3|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:N/A:N|not stated|Unknown|Unknown|RabbitMQ Server 4.3.0 before 4.3.6 STOMP Insufficient Session Expiration
+CVE-2026-144249|Low|3.1|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|RabbitMQ Server 4.3.0 before 4.3.6 Vhost and Stream Enumeration via Stream Publisher API
+CVE-2026-144250|Low|3.1|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|RabbitMQ Server 4.3.0 before 4.3.6 Vhost Existence Disclosure via Stream Consumers Endpoint
+CVE-2026-144251|Moderate|5.3|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|RabbitMQ Server 4.3.0 before 4.3.6 MQTT Retained Message Store Memory Exhaustion
+CVE-2026-144252|Moderate|6.3|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:N/A:N|not stated|Unknown|Unknown|RabbitMQ Server 3.13.0 before 3.13.19 Shovel Credential Disclosure via Management API
+CVE-2026-144253|Important|7.5|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|RabbitMQ before 3.13.19 Policymaker RCE via federation-management nonmember RPC
+CVE-2026-144254|Moderate|6.6|CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|RabbitMQ 3.13.0 before 3.13.19 Authenticated Administrator RCE via Erlang Distribution Reflection
 CVE-2026-144255|Low|3.1|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|RabbitMQ before 4.2.10 Denial of Service via consistent-hash exchange DLX
 CVE-2026-144292|Important|not stated|none published|not stated|Unknown|Unknown|DOMPurify SAFE_FOR_TEMPLATES bypass: nested <form> makes a template expression reassemble when sanitized output is reparsed
 CVE-2026-144293|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|websocket-driver: Excessive memory use caused by draft-75/76 buffering
@@ -43,10 +72,15 @@ CVE-2026-144603|Important|7.6|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:H|not s
 CVE-2026-144604|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|PostGIS through 3.7.0 Out-of-Bounds Read via ST_Reclass Range Parsing
 CVE-2026-144605|Moderate|4.3|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|PostGIS through 3.7.0 Out-of-Bounds Read via rtpg_chartrim in ST_Reclass
 CVE-2026-144666|Moderate|5.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|AsyncSSH before 2.24.2 Arbitrary File Write via SCP Client Download
+CVE-2026-145026|Important|7.1|CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Wasmtime before 36.0.22 WASI Filesystem Sandbox Escape on Windows via Drive-Prefixed Path
 CVE-2026-145156|Moderate|4.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:L/I:L/A:N|not stated|Unknown|Unknown|sanitize-html 2.17.7 before 2.18.2 XSS via SMIL attributeName Extra-Colon Bypass
 CVE-2026-145158|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|domutils 1.5.0 before 4.1.0 Denial of Service via compareDocumentPosition()
+CVE-2026-145165|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|domutils 1.3.0 before 4.1.0 Denial of Service via removeSubsets() Inefficient Algorithm
 CVE-2026-145166|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|domutils 1.0.0 before 4.1.0 Stack Overflow via Uncontrolled Recursion in findOne()
+CVE-2026-145176|Important|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|quinn-proto 0.11.0 before 0.11.18 Denial of Service via min_ack_delay Transport Parameter
 CVE-2026-145181|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|quinn-udp before 0.5.16 and 0.6.x before 0.6.3 Infinite Loop via Truncated UDP Datagram
+CVE-2026-145193|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|Mozilla Bleach through 6.4.0 ReDoS via linkify() URL_RE
+CVE-2026-145194|Low|4.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:L/I:L/A:N|not stated|Unknown|Unknown|Mozilla Bleach through 6.4.0 URI Scheme Sanitization Bypass via Object Data Attribute
 CVE-2026-145261|Important|7.5|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Windows Storage Port Driver Remote Code Execution Vulnerability
 CVE-2026-145262|Important|2.1|CVSS:3.1/AV:P/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Windows Point of Service Information Disclosure Vulnerability
 CVE-2026-145263|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows USB Driver Elevation of Privilege Vulnerability
@@ -120,10 +154,16 @@ CVE-2026-145339|Important|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U/R
 CVE-2026-145340|Important|3.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Visual Studio Information Disclosure Vulnerability
 CVE-2026-145341|Important|3.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Visual Studio Information Disclosure Vulnerability
 CVE-2026-145342|Important|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Visual Studio Information Disclosure Vulnerability
+CVE-2026-145353|Moderate|5.3|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:H|not stated|Unknown|Unknown|Avahi through 0.9-rc5 Origin Validation Error via libavahi-client D-Bus Signals
+CVE-2026-145354|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Avahi through 0.9-rc5 Resource Exhaustion via EntryGroup.AddService AVAHI_PUBLISH_UPDATE
 CVE-2026-145361|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|libid3tag through 0.16.4 Integer Overflow via id3_parse_latin1
+CVE-2026-145489|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|tar-fs before 2.1.6 and 3.x before 3.1.4 Symlink Validation Bypass via Nested Symlinks
+CVE-2026-145492|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|form-data through 4.0.6 CRLF Injection via options.contentType and options.header
+CVE-2026-145539|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|Rpm-ostree: rpm-ostree: incorrect authorization check for local file override package installs
 CVE-2026-145573|Low|3.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|UltraJSON 4.2.0 before 6.0.0 Memory Leak via ujson.dumps() default Handler
 CVE-2026-145576|Moderate|3.3|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|SQLite 3.23.0 before 3.53.2 Heap Buffer Over-Read via zipfile Extension
 CVE-2026-145577|Low|2.5|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|SQLite before 3.54.0 Authorizer Bypass via INSERT INTO SELECT Transfer Optimization
+CVE-2026-145663|Moderate|3.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|RabbitMQ Server 3.13.0 before 3.13.19 STOMP Pre-Authentication Frame Size Limit Bypass
 CVE-2026-145691|Important|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Visual Studio Information Disclosure Vulnerability
 CVE-2026-145692|Important|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Visual Studio Information Disclosure Vulnerability
 CVE-2026-145693|Critical|9.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N/E:F/RL:O/RC:C|Spoofing|Yes|No|Microsoft Exchange Server Spoofing Vulnerability
@@ -159,9 +199,14 @@ CVE-2026-145918|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not s
 CVE-2026-145919|Important|8.1|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Bluetooth: L2CAP: Only accept LE responses to outstanding requests
 CVE-2026-145921|Moderate|6.4|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|gve: Fix race between stats query and queue reconfig
 CVE-2026-145922|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|mm/page_alloc: retry allocations that raced with a zonelist rebuild
+CVE-2026-146825|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|GNU libcdio 0.93 through 2.4.0 NULL Pointer Dereference via udf_ff_traverse()
+CVE-2026-146832|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|DjVuLibre through 3.5.30.1 Infinite Loop via GURL::beautify_path
+CVE-2026-147322|Moderate|6.4|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:L/A:H|not stated|Unknown|Unknown|Pango 1.49.1 before 1.58.3 Out-of-Bounds Write via Break Attributes Outside the Text Range
+CVE-2026-147323|Moderate|6.4|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:L/A:H|not stated|Unknown|Unknown|Pango 1.49.3 before 1.58.3 Stack Buffer Overflow via Letter-Spacing Attributes During Shaping
 CVE-2026-15268|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Libvirt: local privilege escalation via nested ext uri
 CVE-2026-16789|Important|not stated|none published|not stated|Unknown|Unknown|Calico CNI pod annotations allow releasing and taking over other workloads' IP addresses
 CVE-2026-20961|Important|7.2|CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|Yes|Microsoft Entra Connect Elevation of Privilege Vulnerability
+CVE-2026-43954|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Cracklib: stack-based buffer overflow in cracklib mangle() function allows local privilege escalation via oversized user or gecos strings
 CVE-2026-44816|Important|9.9|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Microsoft Identity Manager (MIM) Elevation of Privilege Vulnerability
 CVE-2026-45477|Critical|7.2|CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Microsoft Identity manager (MIM) Remote Code Execution Vulnerability
 CVE-2026-45493|Important|9.9|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Microsoft Identity manager (MIM) Remote Code Execution Vulnerability
@@ -187,6 +232,7 @@ CVE-2026-85937|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL
 CVE-2026-85944|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Maps Elevation of Privilege Vulnerability
 CVE-2026-87703|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Maps Elevation of Privilege Vulnerability
 CVE-2026-88108|Important|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H/E:U/RL:O/RC:C|Denial of Service|No|No|Windows Message Queuing Denial of Service Vulnerability
+CVE-2026-92728|Important|8.1|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|Grub2: heap out-of-bounds write in grub2 dns response parsing due to reparse accumulation in recv_hook
 CVE-2026-95967|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Installer Elevation of Privilege Vulnerability
 CVE-2026-96170|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Microsoft Graphics Component Elevation of Privilege Vulnerability
 CVE-2026-96221|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Assigned Access Elevation of Privilege Vulnerability
