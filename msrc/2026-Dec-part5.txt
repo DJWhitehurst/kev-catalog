@@ -1,5 +1,26 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-09T18:29:50Z | part 5 of 7 | 350 of 2337 CVEs | CVE-2026-141876 to CVE-2026-143210
+# Microsoft MSRC 2026-Dec | fetched 2026-12-10T10:52:23Z | part 5 of 7 | 350 of 2382 CVEs | CVE-2026-141853 to CVE-2026-143183
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-141853|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141853: Uninitialized resource in Dawn.
+CVE-2026-141854|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141854: Incorrect authorization in V8.
+CVE-2026-141855|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141855: Integer overflow in WebAudio.
+CVE-2026-141857|Critical|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141857: Use after free in Web Authentication (Passkeys & Security Keys).
+CVE-2026-141859|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141859: Use after free in FedCM.
+CVE-2026-141860|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141860: Use after free in DOM.
+CVE-2026-141861|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141861: Use after free in Browser.
+CVE-2026-141862|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141862: Type confusion in V8.
+CVE-2026-141863|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141863: Concurrent execution using shared resource with improper synchronization in CSS.
+CVE-2026-141864|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141864: Origin validation error in Media.
+CVE-2026-141865|Moderate|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141865: Out of bounds write in V8.
+CVE-2026-141866|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141866: Security issue in V8.
+CVE-2026-141867|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141867: Type confusion in Turbolev.
+CVE-2026-141868|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141868: Use after free in History.
+CVE-2026-141869|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141869: Use after free in Ozone.
+CVE-2026-141870|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141870: Use after free in Cast.
+CVE-2026-141871|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141871: Uninitialized resource in Skia.
+CVE-2026-141872|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141872: Buffer overflow in V8.
+CVE-2026-141873|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141873: Use after free in Blink.
+CVE-2026-141874|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141874: Use after free in Views.
+CVE-2026-141875|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141875: Use after free in Layout.
 CVE-2026-141876|Moderate|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141876: Type confusion in V8.
 CVE-2026-141877|Critical|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141877: Integer overflow in Skia.
 CVE-2026-141878|Low|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141878: Incomplete cleanup in Build.
@@ -329,24 +350,3 @@ CVE-2026-143179|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|no
 CVE-2026-143180|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|ALSA: usb-audio: Drop capture packets with bogus actual_length
 CVE-2026-143182|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N/E:U|not stated|Unknown|Unknown|KEYS: Verify the key identity in __key_unlink_begin
 CVE-2026-143183|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|KEYS: Reject descriptions larger than KEY_MAX_DESC_SIZE
-CVE-2026-143184|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|tracing/eprobe: Install the trigger for every instance that enables the eprobe
-CVE-2026-143185|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|Xen/gnttab: improve error handling in gnttab_dma_{alloc,free}_pages()
-CVE-2026-143186|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|nsh: limit recursion in nsh_gso_segment()
-CVE-2026-143187|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|tls: Consume empty data records in tls_sw_splice_read()
-CVE-2026-143188|Moderate|6.2|CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|tls: Break the connection after a burst of empty data records
-CVE-2026-143189|Moderate|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|net/mlx5e: IPsec, don't match upper proto selectors in crypto offload TX
-CVE-2026-143190|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H/E:U|not stated|Unknown|Unknown|net: usb: cdc_ncm: don't underflow the NDP room check
-CVE-2026-143191|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|tcp: Pass req->rsk_listener to inet_csk_reqsk_queue_drop() in tcp_check_req().
-CVE-2026-143195|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|igmp: use the joined device when leaving a multicast group
-CVE-2026-143197|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|tun: disallow setting IEEE 802.15.4 and 6LoWPAN link types via TUNSETLINK
-CVE-2026-143198|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|net: ena: Keep the RX buffer mapped if skb allocation fails
-CVE-2026-143199|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N/E:U|not stated|Unknown|Unknown|tcp: Drop any segments if DEFER_CONNECT is set.
-CVE-2026-143201|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|net: gro: compare skb->protocol in gro_list_prepare()
-CVE-2026-143202|Moderate|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|udp: do not use a cross-family sk_rx_dst in early demux
-CVE-2026-143203|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|tcp: do not resurrect a former listener with SO_ATTACH_REUSEPORT_[CE]BPF
-CVE-2026-143204|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|tcp: Do not allow buggy transitions between ehash and lhash2.
-CVE-2026-143205|Moderate|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|fou: gue: check IP version of held packets for direct IP encapsulation
-CVE-2026-143206|Moderate|6.3|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:H/A:H/E:U|not stated|Unknown|Unknown|net/mlx5e: Block E-Switch mode changes during IPsec state creation
-CVE-2026-143207|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|net/mlx5e: Block E-Switch mode changes during IPsec policy creation
-CVE-2026-143208|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|net/mlx5e: Fix ipsec core device access during profile changes
-CVE-2026-143210|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|net: skbuff: uncharge trimmed zerocopy frags on error
