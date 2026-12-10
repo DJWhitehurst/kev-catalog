@@ -1,5 +1,6 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-10T10:52:23Z | part 4 of 7 | 350 of 2382 CVEs | CVE-2026-135349 to CVE-2026-141852
+# Microsoft MSRC 2026-Dec | fetched 2026-12-10T20:18:41Z | part 4 of 7 | 350 of 2384 CVEs | CVE-2026-135347 to CVE-2026-141851
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-135347|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Windows PowerShell Remote Code Execution Vulnerability
 CVE-2026-135349|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Server Service Elevation of Privilege Vulnerability
 CVE-2026-135350|Important|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Windows Remote Access Connection Manager Information Disclosure Vulnerability
 CVE-2026-135351|Important|7.5|CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Universal Plug and Play (upnp.dll) Remote Code Execution Vulnerability
@@ -349,4 +350,3 @@ CVE-2026-141848|Important|not stated|none published|not stated|Unknown|Unknown|C
 CVE-2026-141849|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141849: Uninitialized resource in GPU.
 CVE-2026-141850|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141850: Use after free in V8.
 CVE-2026-141851|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141851: Information leak in Core.
-CVE-2026-141852|Moderate|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141852: Integer overflow in V8.

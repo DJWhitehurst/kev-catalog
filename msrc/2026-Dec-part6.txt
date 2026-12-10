@@ -1,5 +1,6 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-10T10:52:23Z | part 6 of 7 | 350 of 2382 CVEs | CVE-2026-143184 to CVE-2026-143738
+# Microsoft MSRC 2026-Dec | fetched 2026-12-10T20:18:41Z | part 6 of 7 | 350 of 2384 CVEs | CVE-2026-143183 to CVE-2026-143737
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-143183|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|KEYS: Reject descriptions larger than KEY_MAX_DESC_SIZE
 CVE-2026-143184|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|tracing/eprobe: Install the trigger for every instance that enables the eprobe
 CVE-2026-143185|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|Xen/gnttab: improve error handling in gnttab_dma_{alloc,free}_pages()
 CVE-2026-143186|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|nsh: limit recursion in nsh_gso_segment()
@@ -349,4 +350,3 @@ CVE-2026-143733|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N|not st
 CVE-2026-143734|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|tun: complete the zerocopy buffer of packets consumed by XDP
 CVE-2026-143736|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|net: do not run out of frags in alloc_skb_with_frags()
 CVE-2026-143737|Low|3.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|net: qrtr: ns: keep notifying local servers after a failed send
-CVE-2026-143738|Moderate|6.4|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|scsi: ufs-mediatek: Use devm_regulator_get() for the va09 regulator

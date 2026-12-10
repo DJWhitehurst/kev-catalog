@@ -1,5 +1,6 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-10T10:52:23Z | part 5 of 7 | 350 of 2382 CVEs | CVE-2026-141853 to CVE-2026-143183
+# Microsoft MSRC 2026-Dec | fetched 2026-12-10T20:18:41Z | part 5 of 7 | 350 of 2384 CVEs | CVE-2026-141852 to CVE-2026-143182
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-141852|Moderate|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141852: Integer overflow in V8.
 CVE-2026-141853|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141853: Uninitialized resource in Dawn.
 CVE-2026-141854|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141854: Incorrect authorization in V8.
 CVE-2026-141855|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141855: Integer overflow in WebAudio.
@@ -130,7 +131,7 @@ CVE-2026-142744|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/R
 CVE-2026-142745|Important|5.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:N/A:H/E:U/RL:O/RC:C|Denial of Service|No|No|Windows SMB Client Denial of Service Vulnerability
 CVE-2026-142746|Important|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Windows Universal Plug and Play (UPnP) Device Host Information Disclosure Vulnerability
 CVE-2026-142747|Critical|8.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Windows DNS Remote Code Execution Vulnerability
-CVE-2026-142748|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|.NET Framework Remote Code Execution Vulnerability
+CVE-2026-142748|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C|Remote Code Execution|Yes|No|.NET Framework Remote Code Execution Vulnerability
 CVE-2026-142749|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Visual Studio Elevation of Privilege Vulnerability
 CVE-2026-142750|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Visual Studio Elevation of Privilege Vulnerability
 CVE-2026-142751|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Visual Studio Elevation of Privilege Vulnerability
@@ -349,4 +350,3 @@ CVE-2026-143178|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|no
 CVE-2026-143179|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|mmc: omap: synchronize clock timer before disabling fclk
 CVE-2026-143180|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|ALSA: usb-audio: Drop capture packets with bogus actual_length
 CVE-2026-143182|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N/E:U|not stated|Unknown|Unknown|KEYS: Verify the key identity in __key_unlink_begin
-CVE-2026-143183|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|KEYS: Reject descriptions larger than KEY_MAX_DESC_SIZE
