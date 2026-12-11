@@ -1,5 +1,7 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-10T20:18:41Z | part 1 of 7 | 350 of 2384 CVEs | CVE-2026-103566 to CVE-2026-124085
+# Microsoft MSRC 2026-Dec | fetched 2026-12-11T11:49:10Z | part 1 of 8 | 350 of 2520 CVEs | ADV260002 to CVE-2026-123397
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+ADV260002|None|not stated|none published|Defense in Depth|Unknown|Unknown|Microsoft guidance on email spoofing through Exchange Online inbound connector configurations
+CVE-2026-101291|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Qemu-kvm: websocket server input can grow rawinput without bound, enabling remote dos under backpressure
 CVE-2026-103566|Important|8.2|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Hyper-V Elevation of Privilege Vulnerability
 CVE-2026-103657|Important|8.2|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:N/E:U|not stated|Unknown|Unknown|Openshift-cloud-provider-kubevirt: tenant service annotations and externalips propagated unfiltered to infra-cluster loadbalancer service
 CVE-2026-105019|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Microsoft Windows Codecs Library Information Disclosure Vulnerability
@@ -8,24 +10,29 @@ CVE-2026-105550|Important|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U/R
 CVE-2026-105555|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Maps Elevation of Privilege Vulnerability
 CVE-2026-105576|Important|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Windows CNG Key Isolation Service Information Disclosure Vulnerability
 CVE-2026-105730|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Subsystem for Linux Elevation of Privilege Vulnerability
+CVE-2026-10728|Critical|not stated|none published|not stated|Unknown|Unknown|Incorrect Validation of X.509 Certificates in Mbed TLS
 CVE-2026-109458|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Parental Controls Elevation of Privilege Vulnerability
 CVE-2026-109470|Important|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Remote Desktop Client Remote Code Execution Vulnerability
 CVE-2026-110783|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|SIPGO: Unauthenticated remote DoS: ackSend dereferences a nil Call-ID header on an ACK for a completed INVITE transaction
 CVE-2026-111361|Low|3.9|CVSS:3.1/AV:N/AC:H/PR:H/UI:R/S:U/C:L/I:L/A:L|not stated|Unknown|Unknown|Container-libs: digest and signature validation bypass
+CVE-2026-113747|Moderate|5.9|CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:H|not stated|Unknown|Unknown|Grub2: use-after-free write in grub2 ipv4 fragment reassembly due to dangling predecessor pointer after free_old_fragments()
 CVE-2026-115423|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Freeipa: ipa: freeipa: unrestricted secret-attribute search grant permits authenticated value reconstruction
 CVE-2026-115488|Moderate|9.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N/E:U|not stated|Unknown|Unknown|TLS 1.2 renegotiation can disclose memory during output buffer resize
 CVE-2026-115489|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N/E:U|not stated|Unknown|Unknown|Non-null-terminated output from `mbedtls_x509_dn_gets()`
 CVE-2026-115490|Important|9.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N/E:U|not stated|Unknown|Unknown|TLS client completes a TLS 1.3 handshake without secret keying material
+CVE-2026-115491|Moderate|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N/E:U|not stated|Unknown|Unknown|TLS 1.3 session ticket rejection resource leak
 CVE-2026-115492|Moderate|5.1|CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|AES timing side channel through flash reads to ROM table
 CVE-2026-115493|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Spectre-PHT bypass of hardware AES and GCM
 CVE-2026-115520|Important|7.9|CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:N|not stated|Unknown|Unknown|Github.com/containers/crun: crun: container image can bypass the read-only rootfs remount via a volume over /proc/1
 CVE-2026-115838|Moderate|5.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|Sequoia-openpgp: sequoia-openpgp: ed25519 identity and other low-order public keys are accepted for signature verification
 CVE-2026-115868|Moderate|6.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N|not stated|Unknown|Unknown|Potential cross-site scripting vulnerability in truncatechars_html
+CVE-2026-115872|Moderate|4.9|CVSS:3.1/AV:P/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:H|not stated|Unknown|Unknown|Grub2: grub2: heap out-of-bounds in luks1 af split-key decrypt when keysize*stripes is not sector-aligned
 CVE-2026-116375|Important|9.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N/E:U|not stated|Unknown|Unknown|TLS 1.3 HRR can bypass SNI-based client authentication
 CVE-2026-116462|Moderate|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N/E:U|not stated|Unknown|Unknown|Strict name matching in certificate revocation
 CVE-2026-116709|Critical|7.5|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Windows Hyper-V Remote Code Execution Vulnerability
 CVE-2026-116711|Critical|8.2|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Windows Hyper-V Remote Code Execution Vulnerability
 CVE-2026-116713|Critical|7.2|CVSS:3.1/AV:L/AC:H/PR:H/UI:R/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Hyper-V Elevation of Privilege Vulnerability
+CVE-2026-116963|Important|not stated|none published|not stated|Unknown|Unknown|SFTP Root Confinement Bypass via Symlinked Path Components
 CVE-2026-118121|Critical|7.5|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Hyper-V Elevation of Privilege Vulnerability
 CVE-2026-118155|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Microsoft Exchange Server Elevation of Privilege Vulnerability
 CVE-2026-118158|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Microsoft Exchange Server Remote Code Execution Vulnerability
@@ -53,6 +60,7 @@ CVE-2026-121476|Low|3.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:N/I:L/A:N|not stated|
 CVE-2026-121477|Low|3.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:L/I:N/A:N|not stated|Unknown|Unknown|Openpgp-cert-d: following symbolic links when reading certificates enables information disclosure
 CVE-2026-121666|Important|8.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Azure CycleCloud Elevation of Privilege Vulnerability
 CVE-2026-121847|Important|7.2|CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|389-ds-base: 389-ds-base: replication session grants unauthorized cn=config access
+CVE-2026-122155|Important|not stated|none published|not stated|Unknown|Unknown|cloud-init: Administrator password disclosure in instance data on OpenStack config drive instances
 CVE-2026-122185|Important|not stated|none published|Spoofing|No|No|Microsoft QUIC Spoofing Vulnerability
 CVE-2026-122187|Important|7.4|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N/E:U/RL:O/RC:C|Spoofing|No|No|Microsoft QUIC Spoofing Vulnerability
 CVE-2026-122195|Important|7.2|CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Microsoft Dynamics 365 On-Premises Remote Code Execution Vulnerability
@@ -342,11 +350,3 @@ CVE-2026-122975|Important|8.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/R
 CVE-2026-122978|Important|7.2|CVSS:3.1/AV:L/AC:H/PR:H/UI:R/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Hyper-V Elevation of Privilege Vulnerability
 CVE-2026-122981|Important|7.5|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Microsoft Office SharePoint Remote Code Execution Vulnerability
 CVE-2026-123397|Important|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Windows User Profile Service Information Disclosure Vulnerability
-CVE-2026-123399|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Diagnostic Policy Service Elevation of Privilege Vulnerability
-CVE-2026-123873|not stated|3.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Node.js is vulnerable to a Permission Model bypass via v8.setHeapSnapshotNearHeapLimit() writing heap snapshots outside --allow-fs-write
-CVE-2026-124080|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Windows SNMP Service Remote Code Execution Vulnerability
-CVE-2026-124081|Important|7.2|CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Windows DHCP Server Remote Code Execution Vulnerability
-CVE-2026-124082|Important|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Windows Device Query Broker Information Disclosure Vulnerability
-CVE-2026-124083|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Network Connection Broker Elevation of Privilege Vulnerability
-CVE-2026-124084|Important|5.6|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Windows Named Pipe File System Information Disclosure Vulnerability
-CVE-2026-124085|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Windows SNMP Service Remote Code Execution Vulnerability

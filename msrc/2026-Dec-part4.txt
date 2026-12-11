@@ -1,5 +1,23 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-10T20:18:41Z | part 4 of 7 | 350 of 2384 CVEs | CVE-2026-135347 to CVE-2026-141851
+# Microsoft MSRC 2026-Dec | fetched 2026-12-11T11:49:10Z | part 4 of 8 | 350 of 2520 CVEs | CVE-2026-135324 to CVE-2026-141824
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-135324|Important|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Windows SMB Client Information Disclosure Vulnerability
+CVE-2026-135325|Important|5.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Windows SMB Client Information Disclosure Vulnerability
+CVE-2026-135326|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Device Association Service Elevation of Privilege Vulnerability
+CVE-2026-135327|Critical|7.8|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Hyper-V Elevation of Privilege Vulnerability
+CVE-2026-135332|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Microsoft Defender Remote Code Execution Vulnerability
+CVE-2026-135333|Important|6.3|CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:L/I:H/A:N/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Microsoft Office SharePoint Elevation of Privilege Vulnerability
+CVE-2026-135334|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Microsoft Office Excel Information Disclosure Vulnerability
+CVE-2026-135335|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Microsoft Office Excel Information Disclosure Vulnerability
+CVE-2026-135336|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Microsoft Office Excel Remote Code Execution Vulnerability
+CVE-2026-135337|Important|4.9|CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Microsoft Office SharePoint Information Disclosure Vulnerability
+CVE-2026-135338|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Microsoft Office PowerPoint Remote Code Execution Vulnerability
+CVE-2026-135339|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Microsoft Office Word Information Disclosure Vulnerability
+CVE-2026-135340|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Microsoft Office Word Information Disclosure Vulnerability
+CVE-2026-135341|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Microsoft Office Word Information Disclosure Vulnerability
+CVE-2026-135342|Important|7.5|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Microsoft Office Outlook Remote Code Execution Vulnerability
+CVE-2026-135343|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Microsoft Office Word Information Disclosure Vulnerability
+CVE-2026-135344|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Microsoft Office Excel Remote Code Execution Vulnerability
+CVE-2026-135346|Important|6.6|CVSS:3.1/AV:P/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Storport Miniport Driver Elevation of Privilege Vulnerability
 CVE-2026-135347|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Windows PowerShell Remote Code Execution Vulnerability
 CVE-2026-135349|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Server Service Elevation of Privilege Vulnerability
 CVE-2026-135350|Important|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Windows Remote Access Connection Manager Information Disclosure Vulnerability
@@ -10,6 +28,7 @@ CVE-2026-135354|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/R
 CVE-2026-135901|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:L|not stated|Unknown|Unknown|Shadow-utils: shadow-utils: newgidmap and newuidmap improperly validate file descriptor location, allowing local file corruption via bind mount
 CVE-2026-136252|Low|not stated|none published|not stated|Unknown|Unknown|RabbitMQ MQTT 5: Receive Maximum zero disables delivery credit
 CVE-2026-136270|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Privilege escalation in AT_SECURE programs using OUTPUT_CHARSET environment variable
+CVE-2026-136524|Important|8.2|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Grub2: grub2: incomplete doubly-linked list repair in read_command_list() leaves stale prev after dyncmd removal
 CVE-2026-136557|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows EAPHost Service Elevation of Privilege Vulnerability
 CVE-2026-136558|Important|9.9|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:O/RC:C|Elevation of Privilege|No|No|Microsoft Azure Kubernetes Service Elevation of Privilege Vulnerability
 CVE-2026-136561|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Microsoft Office SharePoint Remote Code Execution Vulnerability
@@ -35,7 +54,7 @@ CVE-2026-136580|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:U/R
 CVE-2026-136581|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U/RL:O/RC:C|Denial of Service|No|No|ASP.NET Core Denial of Service Vulnerability
 CVE-2026-136582|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Installer Elevation of Privilege Vulnerability
 CVE-2026-137016|Important|not stated|none published|not stated|Unknown|Unknown|RabbitMQ Web STOMP: compressed pre-authentication messages exhaust broker memory
-CVE-2026-137154|not stated|5.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Possible denial of service with tcp-connection-limit
+CVE-2026-137154|Moderate|5.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Possible denial of service with tcp-connection-limit
 CVE-2026-137193|Low|3.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|protobufjs: Malformed protobuf input can be decoded across field and message boundaries
 CVE-2026-137194|Moderate|not stated|none published|not stated|Unknown|Unknown|protobufjs: Unbounded recursion in Any.fromObject conversion
 CVE-2026-137204|Important|5.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Windows Message Queuing Information Disclosure Vulnerability
@@ -62,9 +81,11 @@ CVE-2026-137227|Important|7.5|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/R
 CVE-2026-137228|Important|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N/E:U/RL:O/RC:C|Tampering|No|No|Windows Remote Access Connection Manager Tampering Vulnerability
 CVE-2026-137229|Important|6.6|CVSS:3.1/AV:P/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Enhanced Storage Elevation of Privilege Vulnerability
 CVE-2026-137818|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|Corosync-qdevice: pre-authentication memory leaks, double free and heap over-read in message parsing
+CVE-2026-137827|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Apache HTTP Server: mod_http2 RCE via host name lookups
 CVE-2026-137980|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|undici vulnerable to Denial of Service via unbounded cache memory from tiny response chunks
 CVE-2026-137987|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|undici vulnerable to Denial of Service via unbounded HTTP/2 reconnection of held requests
 CVE-2026-138296|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|7-Zip before 21.02 and p7zip Heap Overflow via SquashFS CHandler::ReadBlock
+CVE-2026-138620|Important|8.2|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Grub2: grub2: theme-controlled viewport integer wrap allows out-of-bounds framebuffer writes via gfxmenu
 CVE-2026-139823|Moderate|4.8|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N/E:U|not stated|Unknown|Unknown|undici vulnerable to cache poisoning and cross-host disclosure via a mismatched Host header
 CVE-2026-139829|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|undici vulnerable to Denial of Service via unhandled exception in stream() on request body errors
 CVE-2026-139839|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N/E:U|not stated|Unknown|Unknown|undici vulnerable to cross-user cache disclosure via Vary added on background 304 revalidation
@@ -87,6 +108,7 @@ CVE-2026-139929|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/R
 CVE-2026-139930|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Security Feature Bypass|No|No|Visual Studio Code Security Feature Bypass Vulnerability
 CVE-2026-139931|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Visual Studio Code Remote Code Execution Vulnerability
 CVE-2026-139932|Important|8.2|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:L/A:N/E:U/RL:O/RC:C|Security Feature Bypass|No|No|Visual Studio Code Security Feature Bypass Vulnerability
+CVE-2026-139933|Critical|9.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N/E:U/RL:O/RC:C|Spoofing|No|No|Microsoft Teams SDK Spoofing Vulnerability
 CVE-2026-139934|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C|Elevation of Privilege|Yes|No|Azure API Management Elevation of Privilege Vulnerability
 CVE-2026-139947|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|7-Zip before 21.02 and p7zip Heap Buffer Overflow via Qcow Handler CHandler::Read
 CVE-2026-139948|Moderate|6.1|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:H|not stated|Unknown|Unknown|7-Zip before 24.05 and p7zip Heap Buffer Under-Read in DMG Handler
@@ -132,11 +154,13 @@ CVE-2026-140378|Moderate|3.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L|not st
 CVE-2026-140391|Moderate|6.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N|not stated|Unknown|Unknown|DOMPurify before 3.4.18 SAFE_FOR_TEMPLATES Bypass Leading to XSS
 CVE-2026-140392|Low|3.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|actix-http before 3.21.3 HTTP Request Smuggling via Quoted Chunk Extension
 CVE-2026-140393|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|actix-http before 3.21.2 Denial of Service via HTTP/1 Keep-Alive Connection Exhaustion
+CVE-2026-141133|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|NGINX ngx_http_core_module vulnerability
 CVE-2026-141137|Important|not stated|none published|not stated|Unknown|Unknown|hex_core runs commands from the device authorization verification URL when opening the browser on Windows
 CVE-2026-141150|Moderate|5.3|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Elasticsearch Point-in-Time Authorization Bypass
 CVE-2026-141180|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Libmodulemd: libmodulemd: double free when parsing crafted module metadata
 CVE-2026-141265|Important|not stated|none published|not stated|Unknown|Unknown|hex_core sends the Hex.pm OAuth token to the API of any configured repository
 CVE-2026-141400|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|css-what: Deeply nested selectors overflow the parser call stack
+CVE-2026-141404|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Apache HTTP Server: mod_http2 assertion in stream setup
 CVE-2026-141524|Low|3.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|Addressable::Template#match and #extract take variable names from the URI, so a URI can add or reassign variables
 CVE-2026-141525|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Addressable: Regular Expression Denial of Service in Addressable templates on MRI Ruby 3.2 and TruffleRuby
 CVE-2026-141526|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Addressable: Regular Expression Denial of Service in Addressable templates with exploded variables next to other variables
@@ -326,27 +350,3 @@ CVE-2026-141820|Moderate|not stated|none published|not stated|Unknown|Unknown|Ch
 CVE-2026-141821|Moderate|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141821: Race condition in V8.
 CVE-2026-141822|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141822: Out of bounds read in Cache.
 CVE-2026-141824|Low|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141824: Uninitialized resource in V8.
-CVE-2026-141825|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141825: Out of bounds write in Tint.
-CVE-2026-141826|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141826: Race condition in Actor.
-CVE-2026-141827|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141827: Uninitialized resource in Viz.
-CVE-2026-141828|Moderate|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141828: Out of bounds read in V8.
-CVE-2026-141829|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141829: Use after free in Compositing.
-CVE-2026-141830|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141830: Use after free in Payments.
-CVE-2026-141831|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141831: Type confusion in Accessibility.
-CVE-2026-141832|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141832: Uninitialized resource in Paint.
-CVE-2026-141833|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141833: Uninitialized resource in ANGLE.
-CVE-2026-141834|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141834: Buffer overflow in Skia.
-CVE-2026-141835|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141835: Buffer overflow in Skia.
-CVE-2026-141836|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141836: Use after free in Object.
-CVE-2026-141837|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141837: Use after free in PictureInPicture.
-CVE-2026-141838|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141838: Type confusion in Sources.
-CVE-2026-141839|Critical|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141839: Use after free in IndexedDB.
-CVE-2026-141840|Critical|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141840: Use after free in Auth.
-CVE-2026-141843|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141843: Use after free in PDF.
-CVE-2026-141845|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141845: Race condition in Editing.
-CVE-2026-141846|Moderate|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141846: Use after free in V8.
-CVE-2026-141847|Critical|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141847: Use after free in Skia.
-CVE-2026-141848|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141848: Use after free in WebXR.
-CVE-2026-141849|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141849: Uninitialized resource in GPU.
-CVE-2026-141850|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141850: Use after free in V8.
-CVE-2026-141851|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141851: Information leak in Core.
