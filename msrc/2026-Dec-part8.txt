@@ -1,5 +1,6 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-11T11:49:10Z | part 8 of 8 | 70 of 2520 CVEs | CVE-2026-145917 to CVE-2026-96240
+# Microsoft MSRC 2026-Dec | fetched 2026-12-11T21:29:06Z | part 8 of 8 | 71 of 2521 CVEs | CVE-2026-145914 to CVE-2026-96240
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-145914|Moderate|6.4|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|kprobes: Switch ftrace ops when adding probe with post_handler
 CVE-2026-145917|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|ksmbd: refuse to read a handle that is not open for reading
 CVE-2026-145918|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|ksmbd: pin parent dentries in SMB2 CREATE ACL path
 CVE-2026-145919|Important|8.1|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Bluetooth: L2CAP: Only accept LE responses to outstanding requests

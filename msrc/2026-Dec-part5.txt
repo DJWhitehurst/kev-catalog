@@ -1,5 +1,6 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-11T11:49:10Z | part 5 of 8 | 350 of 2520 CVEs | CVE-2026-141825 to CVE-2026-143102
+# Microsoft MSRC 2026-Dec | fetched 2026-12-11T21:29:06Z | part 5 of 8 | 350 of 2521 CVEs | CVE-2026-141824 to CVE-2026-143101
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-141824|Low|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141824: Uninitialized resource in V8.
 CVE-2026-141825|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141825: Out of bounds write in Tint.
 CVE-2026-141826|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141826: Race condition in Actor.
 CVE-2026-141827|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141827: Uninitialized resource in Viz.
@@ -349,4 +350,3 @@ CVE-2026-143098|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|no
 CVE-2026-143099|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U|not stated|Unknown|Unknown|SUNRPC: Fix TCP-with-TLS transport class identification
 CVE-2026-143100|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H/E:U|not stated|Unknown|Unknown|software node: only let the owner release a managed node
 CVE-2026-143101|not stated|not stated|none published|not stated|Unknown|Unknown|arm64: suspend: Save GCS state over suspend
-CVE-2026-143102|not stated|not stated|none published|not stated|Unknown|Unknown|arm64: kexec_file: Do not use CMA for images with a non-zero text_offset
