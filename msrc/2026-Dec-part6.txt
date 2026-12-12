@@ -1,5 +1,12 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-11T21:29:06Z | part 6 of 8 | 350 of 2521 CVEs | CVE-2026-143102 to CVE-2026-143570
+# Microsoft MSRC 2026-Dec | fetched 2026-12-12T11:59:59Z | part 6 of 8 | 350 of 2556 CVEs | CVE-2026-143094 to CVE-2026-143557
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-143094|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H/E:U|not stated|Unknown|Unknown|spi: tegra210-quad: Unmap DMA buffers on transfer timeout
+CVE-2026-143095|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|spi: tegra210-quad: Track DMA mapping state
+CVE-2026-143097|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|tpm: flush timeout work outside buffer_mutex to avoid deadlock
+CVE-2026-143098|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|tpm: eventlog: check the payload size before reading tag events
+CVE-2026-143099|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U|not stated|Unknown|Unknown|SUNRPC: Fix TCP-with-TLS transport class identification
+CVE-2026-143100|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H/E:U|not stated|Unknown|Unknown|software node: only let the owner release a managed node
+CVE-2026-143101|not stated|not stated|none published|not stated|Unknown|Unknown|arm64: suspend: Save GCS state over suspend
 CVE-2026-143102|not stated|not stated|none published|not stated|Unknown|Unknown|arm64: kexec_file: Do not use CMA for images with a non-zero text_offset
 CVE-2026-143104|not stated|not stated|none published|not stated|Unknown|Unknown|arm64/gcs: Ignore attempts to change GCS mode during signal return
 CVE-2026-143106|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|fs/splice: clamp an over-reported write_iter result
@@ -343,10 +350,3 @@ CVE-2026-143553|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not s
 CVE-2026-143554|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|RDMA/siw: Fix use-after-free in siw_mem_id2obj()
 CVE-2026-143556|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|mm/mmu_gather: flush pending references early before the folio limit
 CVE-2026-143557|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|mm/gup: limit pagecache folio refcount when grabbing references
-CVE-2026-143558|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|mm: limit pagecache folio refcount when splicing into pipes
-CVE-2026-143559|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|mm: limit pagecache folio refcount when mapping pages
-CVE-2026-143560|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|mm/vma: undo userfaultfd unmap preparation when unmapping fails
-CVE-2026-143566|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|mm/memfd: handle GUP pins more reliably when write-sealing
-CVE-2026-143567|Moderate|6.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:L/A:N|not stated|Unknown|Unknown|mm/khugepaged: don't map folios that are not uptodate in MADV_COLLAPSE
-CVE-2026-143568|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|mm/filemap: stop fault-around when the walk steps back
-CVE-2026-143570|Low|3.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|KVM: PPC: Book3S HV: XICS: Update irq_type for cleanup to work

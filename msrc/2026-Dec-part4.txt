@@ -1,5 +1,9 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-11T21:29:06Z | part 4 of 8 | 350 of 2521 CVEs | CVE-2026-135323 to CVE-2026-141822
+# Microsoft MSRC 2026-Dec | fetched 2026-12-12T11:59:59Z | part 4 of 8 | 350 of 2556 CVEs | CVE-2026-135318 to CVE-2026-141815
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-135318|Important|5.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Windows SMB Client Information Disclosure Vulnerability
+CVE-2026-135319|Important|5.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Windows SMB Client Information Disclosure Vulnerability
+CVE-2026-135321|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows File Server Resource Management Service Elevation of Privilege Vulnerability
+CVE-2026-135322|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Routing and Remote Access Service (RRAS) Elevation of Privilege Vulnerability
 CVE-2026-135323|Important|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Windows SMB Client Information Disclosure Vulnerability
 CVE-2026-135324|Important|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Windows SMB Client Information Disclosure Vulnerability
 CVE-2026-135325|Important|5.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Windows SMB Client Information Disclosure Vulnerability
@@ -85,8 +89,11 @@ CVE-2026-137818|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not st
 CVE-2026-137827|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Apache HTTP Server: mod_http2 RCE via host name lookups
 CVE-2026-137980|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|undici vulnerable to Denial of Service via unbounded cache memory from tiny response chunks
 CVE-2026-137987|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|undici vulnerable to Denial of Service via unbounded HTTP/2 reconnection of held requests
+CVE-2026-138265|Important|7.2|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N|not stated|Unknown|Unknown|Impact For sites that allow users to supply untrusted user input, malicious use of an internal function (not part of the public API) could be used to run unintentional javascript (XSS).  Patches Fixed in vega-functions 6.2.1
 CVE-2026-138296|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|7-Zip before 21.02 and p7zip Heap Overflow via SquashFS CHandler::ReadBlock
 CVE-2026-138620|Important|8.2|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Grub2: grub2: theme-controlled viewport integer wrap allows out-of-bounds framebuffer writes via gfxmenu
+CVE-2026-138782|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Apache HTTP Server: mod_http2 method pseudo-header NULL pointer dereference
+CVE-2026-138785|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Apache HTTP Server: mod_http2 race condition in allocator
 CVE-2026-139823|Moderate|4.8|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N/E:U|not stated|Unknown|Unknown|undici vulnerable to cache poisoning and cross-host disclosure via a mismatched Host header
 CVE-2026-139829|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|undici vulnerable to Denial of Service via unhandled exception in stream() on request body errors
 CVE-2026-139839|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N/E:U|not stated|Unknown|Unknown|undici vulnerable to cross-user cache disclosure via Vary added on background 304 revalidation
@@ -343,10 +350,3 @@ CVE-2026-141812|Moderate|not stated|none published|not stated|Unknown|Unknown|Ch
 CVE-2026-141813|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141813: Type confusion in V8.
 CVE-2026-141814|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141814: Buffer overflow in V8.
 CVE-2026-141815|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141815: Out of bounds read in Compositing.
-CVE-2026-141816|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141816: Race condition in Loader.
-CVE-2026-141817|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141817: Use after free in Paint.
-CVE-2026-141818|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141818: Missing authorization in V8.
-CVE-2026-141819|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141819: Use after free in ServiceWorker.
-CVE-2026-141820|Moderate|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141820: Use after free in WebCodecs.
-CVE-2026-141821|Moderate|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141821: Race condition in V8.
-CVE-2026-141822|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141822: Out of bounds read in Cache.

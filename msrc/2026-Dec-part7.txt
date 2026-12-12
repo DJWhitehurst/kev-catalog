@@ -1,5 +1,12 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-11T21:29:06Z | part 7 of 8 | 350 of 2521 CVEs | CVE-2026-143571 to CVE-2026-145913
+# Microsoft MSRC 2026-Dec | fetched 2026-12-12T11:59:59Z | part 7 of 8 | 350 of 2556 CVEs | CVE-2026-143558 to CVE-2026-145798
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-143558|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|mm: limit pagecache folio refcount when splicing into pipes
+CVE-2026-143559|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|mm: limit pagecache folio refcount when mapping pages
+CVE-2026-143560|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|mm/vma: undo userfaultfd unmap preparation when unmapping fails
+CVE-2026-143566|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|mm/memfd: handle GUP pins more reliably when write-sealing
+CVE-2026-143567|Moderate|6.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:L/A:N|not stated|Unknown|Unknown|mm/khugepaged: don't map folios that are not uptodate in MADV_COLLAPSE
+CVE-2026-143568|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|mm/filemap: stop fault-around when the walk steps back
+CVE-2026-143570|Low|3.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|KVM: PPC: Book3S HV: XICS: Update irq_type for cleanup to work
 CVE-2026-143571|Low|3.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|KVM: PPC: Book3S HV: Take SRCU read lock around kvmppc_h_page_init() call
 CVE-2026-143572|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|KVM: PPC: Book3S HV: Ensure that calls to idr_alloc are synchronized
 CVE-2026-143573|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|KVM: PPC: Book3S HV: Disable preemption around host-side HPT lock users
@@ -223,9 +230,12 @@ CVE-2026-144383|Low|3.6|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L|not stated|
 CVE-2026-144405|Low|2.5|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|FileLock on Unix lets two processes hold one lock after another user removes the lock file
 CVE-2026-144574|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|geopy through 2.5.0 ReDoS via Point.from_string POINT_PATTERN
 CVE-2026-144603|Important|7.6|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:H|not stated|Unknown|Unknown|PostGIS before 3.7.0 Integer Overflow via rt_raster_generate_new_band
-CVE-2026-144604|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|PostGIS through 3.7.0 Out-of-Bounds Read via ST_Reclass Range Parsing
+CVE-2026-144604|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|PostGIS through 3.7.0 Out-of-Bounds Read via ST_Reclass Range Parsing
 CVE-2026-144605|Moderate|4.3|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|PostGIS through 3.7.0 Out-of-Bounds Read via rtpg_chartrim in ST_Reclass
 CVE-2026-144666|Moderate|5.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|AsyncSSH before 2.24.2 Arbitrary File Write via SCP Client Download
+CVE-2026-144963|Important|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Docutils before 0.23.1 TeX Injection via LaTeX Writer Image URIs
+CVE-2026-144965|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Docutils before 0.23.1 Local File Disclosure via Image Directives
+CVE-2026-144966|Moderate|6.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N|not stated|Unknown|Unknown|Docutils before 0.23.1 XSS via Unescaped Image Alt Text in HTML Writers
 CVE-2026-145026|Important|7.1|CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Wasmtime before 36.0.22 WASI Filesystem Sandbox Escape on Windows via Drive-Prefixed Path
 CVE-2026-145156|Moderate|4.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:L/I:L/A:N|not stated|Unknown|Unknown|sanitize-html 2.17.7 before 2.18.2 XSS via SMIL attributeName Extra-Colon Bypass
 CVE-2026-145158|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|domutils 1.5.0 before 4.1.0 Denial of Service via compareDocumentPosition()
@@ -340,13 +350,3 @@ CVE-2026-145712|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/R
 CVE-2026-145713|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Microsoft AutoUpdate (MAU) Elevation of Privilege Vulnerability
 CVE-2026-145754|Moderate|5.3|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:L|not stated|Unknown|Unknown|less before 713 mishandles escape sequences. less -R is intended to filter escape sequences so that only safe or allow-listed ones reach the terminal. However, nesting an unsafe sequence inside an allowed one allows bypassing the filter, causing the unsafe sequence to reach the terminal and take effect. Whether the escape sequence is then honored depends on the terminal used. NOTE: this issue exists because of a CVE-2022-46663 regression.
 CVE-2026-145798|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|DjVuLibre through 3.5.30.1 Uncontrolled Recursion via DjVuDocument::process_threqs
-CVE-2026-145799|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|DjVuLibre through 3.5.30.1 Infinite Loop via DjVuMessageLite::InsertArg
-CVE-2026-145817|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Setuptools through 84.2.1 Exclude Pattern Bypass via Unicode Normalization Mismatch
-CVE-2026-145902|Moderate|6.4|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|irqchip/gic-v4: Unwind what its_alloc_vcpu_irqs() allocated on failure
-CVE-2026-145903|Moderate|6.4|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|irqchip/gic-v4: Clear the domain and fwnode pointers after freeing them
-CVE-2026-145904|Moderate|6.4|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|memory: tegra: Shut down Tegra210 EMC timers before teardown
-CVE-2026-145905|Moderate|6.4|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|firmware: arm_scmi: Unregister notifier on enable failure
-CVE-2026-145908|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|w1: w1_therm: lock the list of slaves for the bulk read
-CVE-2026-145911|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|gpio: mvebu: fix sleeping-while-atomic in mvebu_gpio_level_irq_mask()
-CVE-2026-145912|Important|8.1|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|ksmbd: skip metadata-only opens in sharing checks
-CVE-2026-145913|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|pNFS: avoid repeatedly cancelling I/O for the same lseg

@@ -1,5 +1,12 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-11T21:29:06Z | part 5 of 8 | 350 of 2521 CVEs | CVE-2026-141824 to CVE-2026-143101
+# Microsoft MSRC 2026-Dec | fetched 2026-12-12T11:59:59Z | part 5 of 8 | 350 of 2556 CVEs | CVE-2026-141816 to CVE-2026-143093
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-141816|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141816: Race condition in Loader.
+CVE-2026-141817|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141817: Use after free in Paint.
+CVE-2026-141818|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141818: Missing authorization in V8.
+CVE-2026-141819|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141819: Use after free in ServiceWorker.
+CVE-2026-141820|Moderate|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141820: Use after free in WebCodecs.
+CVE-2026-141821|Moderate|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141821: Race condition in V8.
+CVE-2026-141822|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141822: Out of bounds read in Cache.
 CVE-2026-141824|Low|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141824: Uninitialized resource in V8.
 CVE-2026-141825|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141825: Out of bounds write in Tint.
 CVE-2026-141826|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141826: Race condition in Actor.
@@ -343,10 +350,3 @@ CVE-2026-143089|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|no
 CVE-2026-143090|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H|not stated|Unknown|Unknown|xen/pvcalls: unwind pvcalls_new_active_socket() step by step
 CVE-2026-143091|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|xen/privcmd: fix double free when an irqfd is shut down twice
 CVE-2026-143093|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|x86/mm: Ensure write visibility during LDT installation
-CVE-2026-143094|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H/E:U|not stated|Unknown|Unknown|spi: tegra210-quad: Unmap DMA buffers on transfer timeout
-CVE-2026-143095|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|spi: tegra210-quad: Track DMA mapping state
-CVE-2026-143097|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|tpm: flush timeout work outside buffer_mutex to avoid deadlock
-CVE-2026-143098|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|tpm: eventlog: check the payload size before reading tag events
-CVE-2026-143099|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U|not stated|Unknown|Unknown|SUNRPC: Fix TCP-with-TLS transport class identification
-CVE-2026-143100|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H/E:U|not stated|Unknown|Unknown|software node: only let the owner release a managed node
-CVE-2026-143101|not stated|not stated|none published|not stated|Unknown|Unknown|arm64: suspend: Save GCS state over suspend
