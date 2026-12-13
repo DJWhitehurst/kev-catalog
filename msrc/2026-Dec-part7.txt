@@ -1,4 +1,4 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-12T20:12:18Z | part 7 of 8 | 350 of 2556 CVEs | CVE-2026-143558 to CVE-2026-145798
+# Microsoft MSRC 2026-Dec | fetched 2026-12-13T09:48:32Z | part 7 of 8 | 350 of 2556 CVEs | CVE-2026-143558 to CVE-2026-145798
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
 CVE-2026-143558|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|mm: limit pagecache folio refcount when splicing into pipes
 CVE-2026-143559|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|mm: limit pagecache folio refcount when mapping pages
@@ -158,17 +158,17 @@ CVE-2026-143780|Moderate|6.4|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not st
 CVE-2026-143781|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Bluetooth: mgmt: Fix read_index_list() buffer overflow
 CVE-2026-143785|Moderate|6.4|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|scsi: ch: Remove the minor from ch_index_idr after device_destroy()
 CVE-2026-143786|Important|7.5|CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|scsi: lpfc: Fix race conditions in ELS retry handling
-CVE-2026-143884|not stated|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Node.js is vulnerable to HTTP/2 session and socket exhaustion via a peer protocol error after GOAWAY
-CVE-2026-143936|not stated|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Node.js is vulnerable to HTTP/2 memory exhaustion via inbound DATA that bypasses maxSessionMemory
-CVE-2026-143937|not stated|6.8|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Node.js is vulnerable to a TLS-PSK authentication bypass via session resumption across sockets sharing a SecureContext
-CVE-2026-143938|not stated|6.8|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Node.js is vulnerable to a per-host mTLS authorization bypass via an SNI context with an empty ca list falling back to the default CA
-CVE-2026-143940|not stated|6.8|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Node.js is vulnerable to a client certificate revocation bypass via a certificate-less SNI context that sets only crl
+CVE-2026-143884|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Node.js is vulnerable to HTTP/2 session and socket exhaustion via a peer protocol error after GOAWAY
+CVE-2026-143936|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Node.js is vulnerable to HTTP/2 memory exhaustion via inbound DATA that bypasses maxSessionMemory
+CVE-2026-143937|Moderate|6.8|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Node.js is vulnerable to a TLS-PSK authentication bypass via session resumption across sockets sharing a SecureContext
+CVE-2026-143938|Moderate|6.8|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Node.js is vulnerable to a per-host mTLS authorization bypass via an SNI context with an empty ca list falling back to the default CA
+CVE-2026-143940|Moderate|6.8|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Node.js is vulnerable to a client certificate revocation bypass via a certificate-less SNI context that sets only crl
 CVE-2026-143941|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Node.js is vulnerable to a use-after-free in HTTP/2 respondWithFD() via a stream reset during an in-flight file read
 CVE-2026-143942|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Node.js is vulnerable to mTLS client identity impersonation via TLS 1.2 renegotiation leaving socket.authorized set
 CVE-2026-143943|Moderate|7.4|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Node.js is vulnerable to TLS server identity spoofing via a bracketed IPv6 hostname matched against DNS SANs
-CVE-2026-143947|not stated|6.8|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Node.js is vulnerable to an mTLS authorization bypass via external TLS session cache resumption across SNI contexts
+CVE-2026-143947|Moderate|6.8|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Node.js is vulnerable to an mTLS authorization bypass via external TLS session cache resumption across SNI contexts
 CVE-2026-143948|Moderate|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Node.js is vulnerable to a denial of service via a PEM public key with encryption headers that makes crypto prompt for a pass phrase
-CVE-2026-143949|not stated|4.8|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N|not stated|Unknown|Unknown|Node.js is vulnerable to a net.Server blockList bypass via transferring the server to a Worker
+CVE-2026-143949|Moderate|4.8|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N|not stated|Unknown|Unknown|Node.js is vulnerable to a net.Server blockList bypass via transferring the server to a Worker
 CVE-2026-143951|Important|8.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Dbus: dbus: privilege escalation via forged replies in libdbus
 CVE-2026-144234|Moderate|6.8|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|RabbitMQ Server 4.4.0 CSRF in Management API via text/plain Requests
 CVE-2026-144235|Low|3.1|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|RabbitMQ Server from 4.4.0 before 4.4.1 Topic Authorization Bypass via Dead Letter Exchange
@@ -186,10 +186,10 @@ CVE-2026-144252|Moderate|6.3|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:N/A:N|not st
 CVE-2026-144253|Important|7.5|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|RabbitMQ before 3.13.19 Policymaker RCE via federation-management nonmember RPC
 CVE-2026-144254|Moderate|6.6|CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|RabbitMQ 3.13.0 before 3.13.19 Authenticated Administrator RCE via Erlang Distribution Reflection
 CVE-2026-144255|Low|3.1|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|RabbitMQ before 4.2.10 Denial of Service via consistent-hash exchange DLX
-CVE-2026-144275|not stated|6.2|CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Node.js is vulnerable to proxy credential disclosure via unparsable proxy URLs in ERR_PROXY_INVALID_CONFIG messages
-CVE-2026-144276|not stated|6.8|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:N/A:N|not stated|Unknown|Unknown|Node.js is vulnerable to a certificate pinning bypass via http.request() with an https.Agent reusing connections or TLS sessions
-CVE-2026-144277|not stated|6.3|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:N/A:N|not stated|Unknown|Unknown|Node.js is vulnerable to TLS hostname verification bypass via resuming a session from a connection that failed checkServerIdentity
-CVE-2026-144283|not stated|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|Node.js is vulnerable to an authorization bypass via HTTPS and HTTP/2 requests dispatched after socket.destroy() in a 'secureConnection' listener
+CVE-2026-144275|Moderate|6.2|CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Node.js is vulnerable to proxy credential disclosure via unparsable proxy URLs in ERR_PROXY_INVALID_CONFIG messages
+CVE-2026-144276|Moderate|6.8|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:N/A:N|not stated|Unknown|Unknown|Node.js is vulnerable to a certificate pinning bypass via http.request() with an https.Agent reusing connections or TLS sessions
+CVE-2026-144277|Moderate|6.3|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:N/A:N|not stated|Unknown|Unknown|Node.js is vulnerable to TLS hostname verification bypass via resuming a session from a connection that failed checkServerIdentity
+CVE-2026-144283|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|Node.js is vulnerable to an authorization bypass via HTTPS and HTTP/2 requests dispatched after socket.destroy() in a 'secureConnection' listener
 CVE-2026-144292|Important|not stated|none published|not stated|Unknown|Unknown|DOMPurify SAFE_FOR_TEMPLATES bypass: nested <form> makes a template expression reassemble when sanitized output is reparsed
 CVE-2026-144293|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|websocket-driver: Excessive memory use caused by draft-75/76 buffering
 CVE-2026-144294|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|websocket-driver: Memory exhaustion triggered by client continuing to send message data after the server sent a Close frame
