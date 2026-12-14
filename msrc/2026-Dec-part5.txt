@@ -1,4 +1,4 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-13T19:33:18Z | part 5 of 8 | 350 of 2556 CVEs | CVE-2026-141816 to CVE-2026-143093
+# Microsoft MSRC 2026-Dec | fetched 2026-12-14T10:16:22Z | part 5 of 8 | 350 of 2557 CVEs | CVE-2026-141816 to CVE-2026-143093
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
 CVE-2026-141816|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141816: Race condition in Loader.
 CVE-2026-141817|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141817: Use after free in Paint.
@@ -93,7 +93,7 @@ CVE-2026-142189|Moderate|6.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N|not st
 CVE-2026-142207|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|PyYAML through 6.0.4 CPU Denial of Service via Sexagesimal Integer Construction
 CVE-2026-142213|Moderate|3.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|xml2js through 0.6.2 XML Injection via Builder CDATA Escaping
 CVE-2026-142228|Important|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Encode httpx through 0.29.0 Memory Exhaustion via Unbounded Response Decompression
-CVE-2026-142230|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|httpx2 through 2.17.0 Memory Exhaustion via iter_lines and aiter_lines
+CVE-2026-142230|Important|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|httpx2 through 2.17.0 Memory Exhaustion via iter_lines and aiter_lines
 CVE-2026-142232|Important|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|quinn-proto through 0.11.19 Memory Exhaustion via Unordered Stream Reassembly
 CVE-2026-142245|Critical|7.4|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|kin-openapi through 0.153.0 Security Requirement Bypass via Encoded Request Paths
 CVE-2026-142494|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|libheif 1.20.0 before 1.23.4 Memory Leak in Raw Sequence Sample API
