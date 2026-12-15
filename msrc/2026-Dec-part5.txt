@@ -1,5 +1,12 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-14T21:42:46Z | part 5 of 8 | 350 of 2557 CVEs | CVE-2026-141816 to CVE-2026-143093
+# Microsoft MSRC 2026-Dec | fetched 2026-12-15T16:16:51Z | part 5 of 8 | 350 of 2605 CVEs | CVE-2026-141809 to CVE-2026-143084
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-141809|Critical|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141809: Improper input validation in GPU.
+CVE-2026-141810|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141810: Incorrect reference resolution in FileSystem.
+CVE-2026-141811|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141811: Missing authorization in Notifications.
+CVE-2026-141812|Moderate|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141812: Use after free in V8.
+CVE-2026-141813|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141813: Type confusion in V8.
+CVE-2026-141814|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141814: Buffer overflow in V8.
+CVE-2026-141815|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141815: Out of bounds read in Compositing.
 CVE-2026-141816|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141816: Race condition in Loader.
 CVE-2026-141817|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141817: Use after free in Paint.
 CVE-2026-141818|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141818: Missing authorization in V8.
@@ -343,10 +350,3 @@ CVE-2026-143081|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|no
 CVE-2026-143082|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|sctp: fix I-FORWARD-TSN handling of fragments on other streams
 CVE-2026-143083|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|sctp: avoid requeueing pending control chunks
 CVE-2026-143084|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|sctp: abort unordered partial delivery when its message is skipped
-CVE-2026-143086|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|sched/core: Fix cpuset_mutex double unlock in __sched_setscheduler()
-CVE-2026-143087|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|sched/uclamp: Reject clamp values above SCHED_CAPACITY_SCALE
-CVE-2026-143088|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|hwmon: (scmi) Check channel config allocation
-CVE-2026-143089|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|xen/pvcalls: destroy the per-socket workqueue on release
-CVE-2026-143090|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H|not stated|Unknown|Unknown|xen/pvcalls: unwind pvcalls_new_active_socket() step by step
-CVE-2026-143091|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|xen/privcmd: fix double free when an irqfd is shut down twice
-CVE-2026-143093|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|x86/mm: Ensure write visibility during LDT installation

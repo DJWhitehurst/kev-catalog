@@ -1,5 +1,14 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-14T21:42:46Z | part 8 of 8 | 107 of 2557 CVEs | CVE-2026-145799 to CVE-2026-96516
+# Microsoft MSRC 2026-Dec | fetched 2026-12-15T16:16:51Z | part 8 of 8 | 155 of 2605 CVEs | CVE-2026-145706 to CVE-2026-97053
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-145706|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Microsoft Excel Remote Code Execution Vulnerability
+CVE-2026-145707|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Push Notifications Elevation of Privilege Vulnerability
+CVE-2026-145708|Important|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H/E:U/RL:O/RC:C|Denial of Service|No|No|Microsoft QUIC Denial of Service Vulnerability
+CVE-2026-145709|Important|7.5|CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Windows Fax and Scan Service Remote Code Execution Vulnerability
+CVE-2026-145711|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Admin Center Elevation of Privilege Vulnerability
+CVE-2026-145712|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Distributed File System (DFS) Elevation of Privilege Vulnerability
+CVE-2026-145713|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Microsoft AutoUpdate (MAU) Elevation of Privilege Vulnerability
+CVE-2026-145754|Moderate|5.3|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:L|not stated|Unknown|Unknown|less before 713 mishandles escape sequences. less -R is intended to filter escape sequences so that only safe or allow-listed ones reach the terminal. However, nesting an unsafe sequence inside an allowed one allows bypassing the filter, causing the unsafe sequence to reach the terminal and take effect. Whether the escape sequence is then honored depends on the terminal used. NOTE: this issue exists because of a CVE-2022-46663 regression.
+CVE-2026-145798|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|DjVuLibre through 3.5.30.1 Uncontrolled Recursion via DjVuDocument::process_threqs
 CVE-2026-145799|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|DjVuLibre through 3.5.30.1 Infinite Loop via DjVuMessageLite::InsertArg
 CVE-2026-145817|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Setuptools through 84.2.1 Exclude Pattern Bypass via Unicode Normalization Mismatch
 CVE-2026-145902|Moderate|6.4|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|irqchip/gic-v4: Unwind what its_alloc_vcpu_irqs() allocated on failure
@@ -16,6 +25,12 @@ CVE-2026-145918|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not s
 CVE-2026-145919|Important|8.1|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Bluetooth: L2CAP: Only accept LE responses to outstanding requests
 CVE-2026-145921|Moderate|6.4|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|gve: Fix race between stats query and queue reconfig
 CVE-2026-145922|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|mm/page_alloc: retry allocations that raced with a zonelist rebuild
+CVE-2026-145923|not stated|not stated|none published|not stated|Unknown|Unknown|xen/events: take xenbus device reference for events
+CVE-2026-145924|not stated|not stated|none published|not stated|Unknown|Unknown|xen/pciback: fix config space access validation
+CVE-2026-145925|not stated|not stated|none published|not stated|Unknown|Unknown|xen-netback: serialise multicast filter list updates across queues
+CVE-2026-145926|not stated|not stated|none published|not stated|Unknown|Unknown|xen-netback: reset the hash configuration when the control ring goes away
+CVE-2026-145927|not stated|not stated|none published|not stated|Unknown|Unknown|xen/blkback: avoid freeing xenbus-device before end of use
+CVE-2026-145928|not stated|not stated|none published|not stated|Unknown|Unknown|fbdev: smscufx: allocate the size advertised in smem_len
 CVE-2026-146431|Important|8.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:N|not stated|Unknown|Unknown|Dropbear SSH before 2026.95 allows rapid extraction of private keys over a network, in part because ECDSA signing in libtomcrypt leaks information through timing. This can allow extracting host private keys or user authentication keys, by making a number of connections and observing timing differences. On 32-bit systems about 1500 connections are required, and on 64-bit systems about 1.5 million, for nistp256. The timing difference is feasible to observe over a network. (If Dropbear SSH is linked against libtomcrypt from an OS, then a patched libtomcrypt is required to address this issue.)
 CVE-2026-146566|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Sssd: zero-length v1 password authtok causes out-of-bounds read in the pam responder
 CVE-2026-146709|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|Librelp: librelp: peer authentication bypass via improper tls peer validation
@@ -39,6 +54,7 @@ CVE-2026-147364|Moderate|not stated|none published|not stated|Unknown|Unknown|Ma
 CVE-2026-147367|Important|not stated|none published|not stated|Unknown|Unknown|Crafted local source transfer can escape BuildKit state directory
 CVE-2026-147368|Important|not stated|none published|not stated|Unknown|Unknown|Crafted local source transfer can escape BuildKit state directory
 CVE-2026-147369|Moderate|not stated|none published|not stated|Unknown|Unknown|Malformed LLB mount operation can crash buildkitd
+CVE-2026-147483|Moderate|not stated|none published|not stated|Unknown|Unknown|http.client accepts responses with conflicting Content-Lengths, enabling response splitting
 CVE-2026-147502|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|NFS-Ganesha V4.0 through V15.14 Heap Buffer Overflow via NFSACL SETACL xdr_setaclargs
 CVE-2026-147644|Moderate|6.2|CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|gitoxide through 0.90.0 Configuration Trust Bypass and .gitmodules Parser Differential
 CVE-2026-147657|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|Hickory-dns before 0.26.4 DNSSEC Bypass via Unrelated Unsigned Zone Records
@@ -49,6 +65,7 @@ CVE-2026-147665|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not st
 CVE-2026-147812|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|OpenJPEG OpenJPIP through 2.5.4 Infinite Loop via receive_stream() on Peer EOF
 CVE-2026-148633|Important|not stated|none published|not stated|Unknown|Unknown|In Eclipse Implementation of JAXB Fast Infoset (`com.sun.xml.fastinfoset:FastInfoset`) versions up to and including 2.1.1, the Fast Infoset decoder (`Decoder`, `SAXDocumentParser`, `StAXDocumentParser`, `DOMDocumentParser`) trusts the 32-bit length in `*_LARGE_LENGTH` string and octet headers without checking its sign or upper bound. It then allocates a buffer of the claimed size before reading the data. A remote attacker who can send a Fast Infoset document to an application that parses it can use a payload of a few bytes to force allocations of up to about 2 GiB, which causes an `OutOfMemoryError` and denial of service. Overflowing length values also cause unexpected runtime exceptions.
 CVE-2026-148636|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|CPAN::Meta::YAML versions before 0.021 for Perl take quadratic time to load a value containing a long run of whitespace
+CVE-2026-148825|Moderate|4.9|CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|389-ds-base: precomputed vlv indexes expose hidden-entry counts and hidden sort-key values
 CVE-2026-148832|Low|not stated|none published|not stated|Unknown|Unknown|Signed Git tag verification accepts unsigned text in the tag message
 CVE-2026-148942|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|pdfminer.six through 20260107 Denial of Service via Self-Referencing Indirect Object
 CVE-2026-148995|Moderate|6.5|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:H|not stated|Unknown|Unknown|lwIP MQTT client use-after-free when an application request callback frees the client
@@ -65,10 +82,34 @@ CVE-2026-149757|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not st
 CVE-2026-149763|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Sudo 1.9.8 through 1.9.17p2 NULL Pointer Dereference in sudo_logsrvd via RestartMessage
 CVE-2026-149800|Important|6.5|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|wpa_supplicant 2.9 before 2.12.1 NULL Pointer Dereference via DPP GAS Initial Request
 CVE-2026-149921|Important|9.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|Improper input validation in GridFS file operations in the MongoDB Python Driver
+CVE-2026-149992|not stated|not stated|none published|not stated|Unknown|Unknown|XML::Parser versions before 2.61 for Perl read out of bounds when a document names a crafted encoding map in the current working directory
+CVE-2026-150132|Moderate|6.1|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:H|not stated|Unknown|Unknown|libcaca through 0.99.beta20 Heap Out-of-Bounds Read via import_caca Frame Count Integer Overflow
+CVE-2026-150133|Moderate|6.1|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:H|not stated|Unknown|Unknown|libcaca through 0.99.beta20 Out-of-Bounds Read via import_caca Frame Dimension Integer Overflow
+CVE-2026-150134|Low|3.3|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|libcaca through 0.99.beta20 Heap Out-of-Bounds Read via caca_import_canvas_from_memory
+CVE-2026-150135|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Sudo 1.9.8 through 1.9.17p2 NULL Pointer Dereference in sudo_logsrvd via AlertMessage
+CVE-2026-150139|Important|8.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Gstreamer1-plugins-good: gstreamer1-plugins-good: integer overflow leading to an out-of-bounds write in the iir equalizer plugins
+CVE-2026-150327|Important|6.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:N/I:N/A:H|not stated|Unknown|Unknown|Incus before 7.7.0 Denial of Service via Unbounded Instance Data Handling
+CVE-2026-150332|Important|8.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:L/A:N|not stated|Unknown|Unknown|Incus before 7.7.0 Cross-Project Image Access and Poisoning via Shared Fingerprints
+CVE-2026-150340|Critical|9.9|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Incus before 7.7.0 Host File Read and Write via Storage Volumes
+CVE-2026-150395|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|389-ds-base: out-of-bounds read in slapi_sdn_issuffix() via nul in normalised dn
+CVE-2026-150631|Moderate|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|libsdl-org SDL_image XCF Loader IMG_xcf.c do_layer_surface null pointer dereference
+CVE-2026-150632|Low|2.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|libsdl-org SDL_image XCF Loader IMG_xcf.c IMG_LoadXCF_IO memory allocation
+CVE-2026-150678|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Gitoxide gix before 0.91.0 Trust Bypass via ThreadSafeRepository::open_from_paths
+CVE-2026-150694|Moderate|6.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:L|not stated|Unknown|Unknown|LibRaw Canon CR3 Decoder crx.cpp crxParseImageHeader out-of-bounds write
+CVE-2026-150718|Moderate|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|LibRaw CR3 Parser cr3_parser.cpp selectCRXFrame null pointer dereference
+CVE-2026-150743|Moderate|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|Artifex MuJS jsproperty.c itflatten recursion
+CVE-2026-150761|Important|7.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:H|not stated|Unknown|Unknown|SpeexDSP through 1.2.1 Integer Overflow via filt_len Rounding in update_filter()
+CVE-2026-151153|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|ImageMagick before 6.9.13-63 and 7.1.2-38 Infinite Loop via FITS Decoder
+CVE-2026-151185|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Vim 9.2.0839 before 9.2.1346 OS Command Injection via PowerShell ftplugin GetHelp
+CVE-2026-151645|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Memcached 1.6.40 before 1.6.47 Out-of-Bounds Read via ms Command Logging
+CVE-2026-151647|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Game Music Emu (libgme) before 0.6.6 Heap Buffer Overflow via VGM PSG Clock
+CVE-2026-151648|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Game Music Emu (libgme) before 0.6.6 Out-of-Bounds Write via Uninitialized Ay_Emu::apu_addr
 CVE-2026-15268|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Libvirt: local privilege escalation via nested ext uri
 CVE-2026-16789|Important|not stated|none published|not stated|Unknown|Unknown|Calico CNI pod annotations allow releasing and taking over other workloads' IP addresses
 CVE-2026-20961|Important|7.2|CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|Yes|Microsoft Entra Connect Elevation of Privilege Vulnerability
 CVE-2026-2574|Moderate|5.4|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:L|not stated|Unknown|Unknown|Glib-networking: glib-networking: denial of service and information disclosure via crafted tls client-ca list
+CVE-2026-3886|Moderate|6.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:N/I:N/A:H|not stated|Unknown|Unknown|Qemu-kvm: virtio-gpu: integer overflow in calc_image_hostmem leads to oob access
+CVE-2026-41438|Moderate|5.2|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:L/I:N/A:L|not stated|Unknown|Unknown|Qemu-kvm: uefi variable service uint16 truncation in variable policy entry size
 CVE-2026-43954|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Cracklib: stack-based buffer overflow in cracklib mangle() function allows local privilege escalation via oversized user or gecos strings
 CVE-2026-44816|Important|9.9|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Microsoft Identity Manager (MIM) Elevation of Privilege Vulnerability
 CVE-2026-45477|Critical|7.2|CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Microsoft Identity manager (MIM) Remote Code Execution Vulnerability
@@ -77,6 +118,7 @@ CVE-2026-45590|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL
 CVE-2026-46675|not stated|not stated|none published|not stated|Unknown|Unknown|
 CVE-2026-58648|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U/RL:O/RC:C|Denial of Service|No|No|Microsoft SQL Server Denial of Service Vulnerability
 CVE-2026-62330|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|WildMIDI: heap-buffer-overflow read in the HMP parsing path
+CVE-2026-63348|Important|not stated|none published|not stated|Unknown|Unknown|menuinst: Linux .desktop entry injection via unescaped newline in package-controlled fields leads to command execution
 CVE-2026-64918|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Spoofing|No|No|Microsoft Office Spoofing Vulnerability
 CVE-2026-66823|Important|6.6|CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Microsoft SQL Server Elevation of Privilege Vulnerability
 CVE-2026-67634|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Microsoft SQL Server Remote Code Execution Vulnerability
@@ -86,6 +128,7 @@ CVE-2026-67649|Important|4.9|CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:N/A:N/E:U/RL
 CVE-2026-70002|Important|8.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Remote Desktop Services Remote Code Execution Vulnerability
 CVE-2026-70061|Important|8.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Windows iSCSI Remote Code Execution Vulnerability
 CVE-2026-70180|Important|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Win32k Information Disclosure Vulnerability
+CVE-2026-73521|Important|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|gopcua opcua before 0.9.4 Uncontrolled Recursion via Nested DiagnosticInfo Decoding
 CVE-2026-76808|Important|7.1|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:H|not stated|Unknown|Unknown|WildMIDI: GUS patch parser missing bounds checks cause heap out-of-bounds reads
 CVE-2026-76809|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|WildMIDI: GUS patch converter integer overflow causes heap buffer overflow in all 16 converter functions
 CVE-2026-76810|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|WildMIDI: MUS parser unvalidated song offset causes heap out-of-bounds read up to 65KB
@@ -107,3 +150,8 @@ CVE-2026-96170|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL
 CVE-2026-96221|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Assigned Access Elevation of Privilege Vulnerability
 CVE-2026-96240|Important|9.9|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:O/RC:C|Elevation of Privilege|No|No|Microsoft Identity Manager (MIM) Elevation of Privilege Vulnerability
 CVE-2026-96516|Moderate|6.6|CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|Scap-security-guide: complianceascode/content: bash remediation scripts follow symlinks when applying chmod to user init files
+CVE-2026-96517|Important|7.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Scap-security-guide: complianceascode/content: ansible remediation follows symlinks during recursive ownership changes in user home directories
+CVE-2026-97044|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Excessive CPU consumption in IDNA processing in net/http
+CVE-2026-97048|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Excessive allocations in media type parsing in net/http, net/http/httputil, and mime/multipart
+CVE-2026-97050|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Excessive memory consumption from unused JSON errors in decoding in encoding/json
+CVE-2026-97053|not stated|not stated|none published|not stated|Unknown|Unknown|HTTPS proxy HTTP/2 connection pooled under target authority in net/http

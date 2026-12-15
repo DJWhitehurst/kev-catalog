@@ -1,5 +1,12 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-14T21:42:46Z | part 6 of 8 | 350 of 2557 CVEs | CVE-2026-143094 to CVE-2026-143557
+# Microsoft MSRC 2026-Dec | fetched 2026-12-15T16:16:51Z | part 6 of 8 | 350 of 2605 CVEs | CVE-2026-143086 to CVE-2026-143549
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-143086|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|sched/core: Fix cpuset_mutex double unlock in __sched_setscheduler()
+CVE-2026-143087|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|sched/uclamp: Reject clamp values above SCHED_CAPACITY_SCALE
+CVE-2026-143088|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|hwmon: (scmi) Check channel config allocation
+CVE-2026-143089|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|xen/pvcalls: destroy the per-socket workqueue on release
+CVE-2026-143090|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H|not stated|Unknown|Unknown|xen/pvcalls: unwind pvcalls_new_active_socket() step by step
+CVE-2026-143091|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|xen/privcmd: fix double free when an irqfd is shut down twice
+CVE-2026-143093|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|x86/mm: Ensure write visibility during LDT installation
 CVE-2026-143094|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H/E:U|not stated|Unknown|Unknown|spi: tegra210-quad: Unmap DMA buffers on transfer timeout
 CVE-2026-143095|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|spi: tegra210-quad: Track DMA mapping state
 CVE-2026-143097|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|tpm: flush timeout work outside buffer_mutex to avoid deadlock
@@ -343,10 +350,3 @@ CVE-2026-143544|Moderate|6.4|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not st
 CVE-2026-143545|Moderate|6.3|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|riscv: signal: protect regs->status RMW from concurrent preemption
 CVE-2026-143546|Moderate|6.7|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|riscv: mm: reserve the DTB before scanning reserved memory
 CVE-2026-143549|Moderate|6.7|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|powerpc32/modules: Reserve a PLT entry for ftrace_regs_caller
-CVE-2026-143550|Moderate|5.1|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:L/I:N/A:H|not stated|Unknown|Unknown|powerpc/eeh: NUL-terminate force recovery input
-CVE-2026-143551|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|RDMA/srpt: widen the indirect RDMA context counters
-CVE-2026-143552|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|RDMA/srpt: reject zero-length buffer descriptors
-CVE-2026-143553|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|RDMA/srpt: bound the indirect descriptor table to the IU
-CVE-2026-143554|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|RDMA/siw: Fix use-after-free in siw_mem_id2obj()
-CVE-2026-143556|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|mm/mmu_gather: flush pending references early before the folio limit
-CVE-2026-143557|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|mm/gup: limit pagecache folio refcount when grabbing references
