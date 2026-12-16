@@ -1,41 +1,115 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-16T00:47:03Z | part 7 of 9 | 350 of 2845 CVEs | CVE-2026-143550 to CVE-2026-145705
+# Microsoft MSRC 2026-Dec | fetched 2026-12-16T09:58:49Z | part 7 of 9 | 350 of 3012 CVEs | CVE-2026-143484 to CVE-2026-144574
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-143484|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|ALSA: usb-audio: Don't queue playback URBs after stop
+CVE-2026-143485|not stated|not stated|none published|not stated|Unknown|Unknown|ALSA: oss: Fix deadlock at unregistering (again)
+CVE-2026-143486|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|ALSA: fireworks: Abort the transaction on a bus reset
+CVE-2026-143487|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|ALSA: firewire-lib: Abort the FCP transaction on a bus reset
+CVE-2026-143488|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|usb: gadget: f_uac1_legacy: fix double close of the ALSA devices
+CVE-2026-143489|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|i915/vma: use kfree_rcu to make sure vma are freed after a rcu grace period
+CVE-2026-143490|Important|8.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|vhost: reject used ring batches larger than the ring
+CVE-2026-143491|not stated|not stated|none published|not stated|Unknown|Unknown|vhost: Run TIF_NOTIFY_RESUME work in the vhost_task loop
+CVE-2026-143492|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|ipv6: Flush exception route while replacing nexthop.
+CVE-2026-143493|Important|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H|not stated|Unknown|Unknown|tracing: Take trace_access_lock() in tracing_buffers_ioctl()
+CVE-2026-143494|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|tracing: Ignore .function on the function trace event
+CVE-2026-143496|Low|2.3|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|tracing: Drop the synthetic event ref when clearing hist triggers
+CVE-2026-143497|Low|3.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|tracing/filters: Treat zero-length dynamic strings as empty
+CVE-2026-143498|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|tracing/filters: Check for missing operand after operator in parse_pred()
+CVE-2026-143499|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|tracing/user_events: Don't free an event that a dynamic event still references
+CVE-2026-143500|Moderate|6.7|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|tracing/osnoise: Don't start a kthread in timerlat user-space mode
+CVE-2026-143501|Low|3.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|smb: client: fix times assignments in cifs_posix_to_fattr()
+CVE-2026-143504|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|smb: client: fail SMB2 responses with a bad signature
+CVE-2026-143505|not stated|not stated|none published|not stated|Unknown|Unknown|smb: client: don't use read data that failed signature verification
+CVE-2026-143506|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|smb: client: do not let the server grow a write subrequest
+CVE-2026-143507|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|scsi: target: iscsi: Check for existing sessions only after authentication
+CVE-2026-143508|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|scsi: target: Fix NULL pointer dereference in target_dev_alua_lu_gp_store()
+CVE-2026-143509|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|scsi: target: Fix NULL pointer dereference in core_alua_do_port_transition()
+CVE-2026-143510|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|nvmet: zero the entire Get Log Page transfer buffer
+CVE-2026-143511|Important|8.1|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|nvmet: use overflow-safe range checks in the file backend
+CVE-2026-143512|not stated|not stated|none published|not stated|Unknown|Unknown|nvmet: roll back queue bindings on connection failure
+CVE-2026-143513|Moderate|6.8|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|nvmet: handle short reads and writes in the file backend
+CVE-2026-143514|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|nvmet-tcp: only wait for in-capsule data for inline SGLs
+CVE-2026-143515|not stated|not stated|none published|not stated|Unknown|Unknown|nvmet-fcloop: free the LS request when delivery fails
+CVE-2026-143516|Moderate|6.5|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|nvmet-fc: reject duplicate queue IDs on Create Connection
+CVE-2026-143517|Important|7.5|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|nvme: stop asynchronous event work before ANA teardown
+CVE-2026-143518|Low|2.5|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|nvme-loop: release the target request when SG setup fails
+CVE-2026-143519|not stated|not stated|none published|not stated|Unknown|Unknown|net: usb: smsc75xx: reject frames without a full header and FCS
+CVE-2026-143520|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|net: stmmac: honour Rx checksum errors in the AF_XDP zero-copy path
+CVE-2026-143521|Moderate|4.8|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:L|not stated|Unknown|Unknown|net: stmmac: drop the rest of the frame when napi_build_skb() fails
+CVE-2026-143522|Important|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|net: prevent receive header offset overflow during decapsulation
+CVE-2026-143523|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|net: openvswitch: use skb_set_transport_header_careful() in parse_ipv6hdr()
+CVE-2026-143524|Moderate|6.7|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|net: gianfar: clear the pending Rx skb when freeing the Rx ring
+CVE-2026-143525|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|net: bridge: fix skb leak of reinjected link-local frames
+CVE-2026-143526|Moderate|5.7|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|xfs: wait for direct I/O before swapping extents
+CVE-2026-143527|Moderate|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|xfs: break layouts before swapping extents
+CVE-2026-143528|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|xarray: fix index jumping backwards in xas_find()
+CVE-2026-143529|Moderate|6.4|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|virtiofs: fix use-after-free of fs->tag on device removal
+CVE-2026-143530|Low|3.6|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L|not stated|Unknown|Unknown|userfaultfd: clear uffd state in child PTEs if uffd is released during fork
+CVE-2026-143532|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|tcp: Fix the SO_REUSEPORT bind cache admitting a conflicting socket
+CVE-2026-143533|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|selinux: check MAP_SHARED_VALIDATE mappings as shared
+CVE-2026-143534|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|sctp: do not free a new asoc peeled off while sendmsg slept
+CVE-2026-143535|Moderate|6.4|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|ocfs2: serialize inode journal access with shutdown
+CVE-2026-143536|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|ocfs2: fix kernel BUG in ocfs2_page_mkwrite() when write_end fails
+CVE-2026-143537|Moderate|6.4|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|ocfs2: advance locking_state through the live cursor
+CVE-2026-143538|Moderate|6.4|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|ocfs2/dlmfs: keep the superblock alive during lock work
+CVE-2026-143539|Moderate|6.0|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|parisc: Fix register corruption in 32-bit dynamic ftrace
+CVE-2026-143540|Moderate|8.2|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:H|not stated|Unknown|Unknown|scsi: sd_zbc: Cap zone report count by buffer size
+CVE-2026-143541|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|scsi: rdac: Keep the error status when controller lookup fails
+CVE-2026-143542|Moderate|6.8|CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|scsi: mpi3mr: Validate reply frame size bounds
+CVE-2026-143543|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|s390/dcssblk: Initialize device semaphore before sysfs registration
+CVE-2026-143544|Moderate|6.4|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|s390/appldata: Fix error handling in appldata_generic_handler()
+CVE-2026-143545|Moderate|6.3|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|riscv: signal: protect regs->status RMW from concurrent preemption
+CVE-2026-143546|Moderate|7.3|CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:H|not stated|Unknown|Unknown|riscv: mm: reserve the DTB before scanning reserved memory
+CVE-2026-143547|not stated|not stated|none published|not stated|Unknown|Unknown|riscv: Fix SR_SUM leakage across context switches
+CVE-2026-143549|Moderate|6.7|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|powerpc32/modules: Reserve a PLT entry for ftrace_regs_caller
 CVE-2026-143550|Moderate|5.1|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:L/I:N/A:H|not stated|Unknown|Unknown|powerpc/eeh: NUL-terminate force recovery input
-CVE-2026-143551|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|RDMA/srpt: widen the indirect RDMA context counters
-CVE-2026-143552|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|RDMA/srpt: reject zero-length buffer descriptors
+CVE-2026-143551|Important|9.4|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:H|not stated|Unknown|Unknown|RDMA/srpt: widen the indirect RDMA context counters
+CVE-2026-143552|Moderate|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|RDMA/srpt: reject zero-length buffer descriptors
 CVE-2026-143553|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|RDMA/srpt: bound the indirect descriptor table to the IU
-CVE-2026-143554|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|RDMA/siw: Fix use-after-free in siw_mem_id2obj()
-CVE-2026-143556|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|mm/mmu_gather: flush pending references early before the folio limit
-CVE-2026-143557|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|mm/gup: limit pagecache folio refcount when grabbing references
-CVE-2026-143558|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|mm: limit pagecache folio refcount when splicing into pipes
-CVE-2026-143559|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|mm: limit pagecache folio refcount when mapping pages
+CVE-2026-143554|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|RDMA/siw: Fix use-after-free in siw_mem_id2obj()
+CVE-2026-143555|not stated|not stated|none published|not stated|Unknown|Unknown|RDMA/rtrs: Register client event handler after capability check
+CVE-2026-143556|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|mm/mmu_gather: flush pending references early before the folio limit
+CVE-2026-143557|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|mm/gup: limit pagecache folio refcount when grabbing references
+CVE-2026-143558|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|mm: limit pagecache folio refcount when splicing into pipes
+CVE-2026-143559|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|mm: limit pagecache folio refcount when mapping pages
 CVE-2026-143560|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|mm/vma: undo userfaultfd unmap preparation when unmapping fails
+CVE-2026-143561|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|mm/userfaultfd: fix PTE table overruns in UFFDIO_MOVE
+CVE-2026-143563|not stated|not stated|none published|not stated|Unknown|Unknown|mm/rmap: fix PTE table overruns during batched unmap
 CVE-2026-143566|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|mm/memfd: handle GUP pins more reliably when write-sealing
 CVE-2026-143567|Moderate|6.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:L/A:N|not stated|Unknown|Unknown|mm/khugepaged: don't map folios that are not uptodate in MADV_COLLAPSE
-CVE-2026-143568|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|mm/filemap: stop fault-around when the walk steps back
+CVE-2026-143568|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|mm/filemap: stop fault-around when the walk steps back
+CVE-2026-143569|not stated|not stated|none published|not stated|Unknown|Unknown|mm, swap: stop cluster list scans once swapoff clears SWP_WRITEOK
 CVE-2026-143570|Low|3.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|KVM: PPC: Book3S HV: XICS: Update irq_type for cleanup to work
-CVE-2026-143571|Low|3.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|KVM: PPC: Book3S HV: Take SRCU read lock around kvmppc_h_page_init() call
-CVE-2026-143572|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|KVM: PPC: Book3S HV: Ensure that calls to idr_alloc are synchronized
+CVE-2026-143571|Low|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|KVM: PPC: Book3S HV: Take SRCU read lock around kvmppc_h_page_init() call
+CVE-2026-143572|Important|8.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|KVM: PPC: Book3S HV: Ensure that calls to idr_alloc are synchronized
 CVE-2026-143573|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|KVM: PPC: Book3S HV: Disable preemption around host-side HPT lock users
 CVE-2026-143574|Moderate|6.4|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|ipvs: wait grace period before reusing destinations
 CVE-2026-143575|Critical|9.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H|not stated|Unknown|Unknown|ipvs: validate cport in received sync records
 CVE-2026-143576|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|ipvs: skip cport 0 connections in ip_vs_conn_out_get()
 CVE-2026-143577|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|ipvs: reject FTP control ports as data ports
-CVE-2026-143578|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|ipvs: ftp: skip conntrack templates in ip_vs_ftp_out
-CVE-2026-143580|Moderate|6.4|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|net/tls: serialize context removal in tls_device_down()
+CVE-2026-143578|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|ipvs: ftp: skip conntrack templates in ip_vs_ftp_out
+CVE-2026-143579|not stated|not stated|none published|not stated|Unknown|Unknown|ipv6: gro: limit the number of extension headers
+CVE-2026-143580|Moderate|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|net/tls: serialize context removal in tls_device_down()
 CVE-2026-143581|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|maple_tree: fix rcu reader NULL dereference after the tree is emptied
 CVE-2026-143582|Important|8.1|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|mac802154: llsec: reject secured frames with security level 0
 CVE-2026-143583|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|ip6mr: prevent info-leak in ip6mr_cache_report()
+CVE-2026-143584|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|iommufd: fix cleanup when adding memfd folio pins fails
 CVE-2026-143585|Moderate|6.7|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Input: goodix - reject a bak_ref length that cannot hold the checksum
 CVE-2026-143586|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Input: da7280 - do not advertise FF_GAIN
 CVE-2026-143587|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|hwmon: (w83792d) Fix incorrect struct cast in show_temp1() and store_temp1()
 CVE-2026-143588|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|hwmon: (w83791d) Fix incorrect struct cast in show_temp1() and store_temp1()
+CVE-2026-143589|not stated|not stated|none published|not stated|Unknown|Unknown|iavf: fix QoS capabilities memory leak
 CVE-2026-143590|Low|2.5|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|iavf: fix ASQ command buffer leak on init failure
+CVE-2026-143591|not stated|not stated|none published|not stated|Unknown|Unknown|iavf: add missing PTP adjustment callbacks
 CVE-2026-143592|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|ieee802154: require CAP_NET_ADMIN for SIOCSIFADDR
+CVE-2026-143593|not stated|not stated|none published|not stated|Unknown|Unknown|gve: refuse XDP on queue formats without XDP support
 CVE-2026-143594|Important|8.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|gve: fix RX page refcount overflow from INT_MAX pagecnt_bias
+CVE-2026-143595|not stated|not stated|none published|not stated|Unknown|Unknown|gpiolib: don't overwrite the entire flags field in gpiod_get_direction()
+CVE-2026-143596|not stated|not stated|none published|not stated|Unknown|Unknown|gpiolib: keep the line state workqueue alive until device release
 CVE-2026-143597|Moderate|6.7|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|gpio: virtio: compute the line names size in a size_t
-CVE-2026-143598|Moderate|6.7|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|gpio: virtio: bound the line names block by its configured size
+CVE-2026-143598|Moderate|7.7|CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H|not stated|Unknown|Unknown|gpio: virtio: bound the line names block by its configured size
 CVE-2026-143599|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|gpio: mlxbf2: Disable interrupts around the chip lock in direction ops
+CVE-2026-143600|not stated|not stated|none published|not stated|Unknown|Unknown|gpio: ljca: Validate the pin index of interrupt events
+CVE-2026-143601|not stated|not stated|none published|not stated|Unknown|Unknown|gpio: cdev: don't overwrite the whole flags field when configuring lines
 CVE-2026-143602|Moderate|6.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:L|not stated|Unknown|Unknown|fuse: skip dcache instantiation for readdirplus names with embedded NUL
 CVE-2026-143603|Important|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H|not stated|Unknown|Unknown|fuse: limit name size in listxattr
 CVE-2026-143604|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|fuse: fix possible UAF in fuse_direntplus_link()
@@ -53,47 +127,65 @@ CVE-2026-143615|Moderate|6.4|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not st
 CVE-2026-143616|Low|2.5|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|dma-pool: release CMA pages on atomic_pool_expand() error path
 CVE-2026-143617|Moderate|6.4|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|dma-coherent: serialize reserved memory pool initialization
 CVE-2026-143618|Moderate|6.4|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|cpufreq: Skip inactive policies in cpufreq_driver_target()
+CVE-2026-143619|not stated|not stated|none published|not stated|Unknown|Unknown|bpf: Restrict uprobe ctx writes to the registers ptrace can set
 CVE-2026-143620|Important|7.5|CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Bluetooth: hci_qca: clear qca_memdump when discarding dump packets
 CVE-2026-143622|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|blk-iocost: Fix overflow in donation weight calculation
 CVE-2026-143623|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|ASoC: qcom: q6dsp-lpass-clocks: Set driver data before registering clocks
 CVE-2026-143624|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|ASoC: qcom: q6asm-dai: reject compress rings larger than the DMA buffer
 CVE-2026-143625|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|ASoC: qcom: q6apm-dai: reject compress rings larger than the DMA buffer
+CVE-2026-143626|not stated|not stated|none published|not stated|Unknown|Unknown|ASoC: amd: acp: fix PDM ring buffer address on ACP7.x resume
+CVE-2026-143627|not stated|not stated|none published|not stated|Unknown|Unknown|arm64: cpufeature: Remove Cortex-X4 from the BBML3 allow list
+CVE-2026-143628|not stated|not stated|none published|not stated|Unknown|Unknown|arm64: cpufeature: Remove Neoverse-V3/AE from the BBML3 allow list
 CVE-2026-143630|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|drm/vmwgfx: close TOCTOU on guest_memory_bo in surface reference ioctl
+CVE-2026-143631|not stated|not stated|none published|not stated|Unknown|Unknown|drm/vmwgfx: validate the framebuffer selected for cursor updates
 CVE-2026-143632|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|drm/vmwgfx: validate command body sizes before parsing
 CVE-2026-143633|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|drm/vmwgfx: validate backup buffer size in command buffer processing
 CVE-2026-143634|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|drm/vmwgfx: return an error when a shared GB surface has no backup buffer
 CVE-2026-143635|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|drm/vmwgfx: log MOB limits outside the manager spinlock
+CVE-2026-143636|Important|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H|not stated|Unknown|Unknown|drm/vmwgfx: keep cursor mappings and pins with each plane state
 CVE-2026-143637|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|drm/vmwgfx: fix NULL pointer dereference in vmw_validation_bo_fence()
+CVE-2026-143638|not stated|not stated|none published|not stated|Unknown|Unknown|drm/vmwgfx: Erase the detached resource entry on resource release
 CVE-2026-143639|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|drm/vmwgfx: do not hand the embedded sg_table to the PRIME core
 CVE-2026-143640|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|drm/vc4: Look up the async page flip fence before committing the flip
 CVE-2026-143641|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|drm/vc4: Complete async page flips from an ordered workqueue
 CVE-2026-143642|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|drm/vc4: Fix off-by-one in the shader record BO handle check
 CVE-2026-143643|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|drm/vc4: Drop BO usecnt before releasing the old FB
 CVE-2026-143644|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|drm/vc4: Check for a validated shader before reading its thread mode
-CVE-2026-143645|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|drm/amdkfd: wait for the queue quiesce in concurrent SVM evictions
+CVE-2026-143645|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|drm/amdkfd: wait for the queue quiesce in concurrent SVM evictions
 CVE-2026-143646|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|drm/amdkfd: keep the DMA addresses of a range intact if splitting fails
-CVE-2026-143647|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|drm/amdkfd: Don't reuse a VRAM page that is still referenced
+CVE-2026-143647|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|drm/amdkfd: Don't reuse a VRAM page that is still referenced
 CVE-2026-143649|Moderate|6.7|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|drm/amdkfd: Acquire cwsr buffer during CRIU resume
-CVE-2026-143650|Moderate|6.7|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|drm/amdkfd: Acquire buffers in CRIU queue restore (again)
+CVE-2026-143650|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|drm/amdkfd: Acquire buffers in CRIU queue restore (again)
+CVE-2026-143651|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|drm/amdgpu: wait for tlb flush before freeing BO
 CVE-2026-143652|Moderate|6.4|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|drm/amdgpu: unwind module init on failure
 CVE-2026-143653|Low|2.5|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|drm/amdgpu: release the IMU firmware with the other GFX microcode
 CVE-2026-143654|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|drm/amdgpu: Fix VCE buffer size check for DPB and input surface
-CVE-2026-143655|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|drm/amdgpu: fix TLB invalidation fence handling v4
+CVE-2026-143655|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|drm/amdgpu: fix TLB invalidation fence handling v4
+CVE-2026-143657|not stated|not stated|none published|not stated|Unknown|Unknown|drm/xe: Don't abort the shrinker walk on -EBUSY
+CVE-2026-143658|not stated|not stated|none published|not stated|Unknown|Unknown|drm/xe/dma-buf: Validate BOs on export to charge the exporter
 CVE-2026-143660|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|drm/syncobj: Limit the number of handles and use kvmalloc for user-sized arrays
-CVE-2026-143661|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|drm/sched: Ensure stopped entity cannot be re-added to the run-queue
+CVE-2026-143661|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|drm/sched: Ensure stopped entity cannot be re-added to the run-queue
 CVE-2026-143662|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|drm/radeon: only unregister the ATPX handler if we registered it
 CVE-2026-143663|Moderate|6.7|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|drm/radeon: Bound GPIO I2C table entry count from VBIOS
+CVE-2026-143664|not stated|not stated|none published|not stated|Unknown|Unknown|sched/core: Rank DL server picks as deadline in the core-wide pick
 CVE-2026-143665|Moderate|6.0|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|block: fix BLKSECDISCARD zero-length range causing page cache invalidation
 CVE-2026-143668|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|bpf, sockmap: Clear the redirect target after the stream parser runs
+CVE-2026-143669|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|bpf: Reject kernel threads in bpf_task_work_schedule()
+CVE-2026-143670|not stated|not stated|none published|not stated|Unknown|Unknown|bpf: Emit nospec after calls and atomics that write to the stack
 CVE-2026-143673|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:L|not stated|Unknown|Unknown|perf: Fix sigtrap for software events
+CVE-2026-143674|not stated|not stated|none published|not stated|Unknown|Unknown|perf: Prevent duplicate sigtrap task work enqueue
 CVE-2026-143675|Moderate|6.7|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|tg3: Fix heap overflow in unbuffered NVRAM write path
 CVE-2026-143676|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|tcp: fix negative sk_forward_alloc after MSG_ZEROCOPY append
+CVE-2026-143677|not stated|not stated|none published|not stated|Unknown|Unknown|bpf: Check the type of R0 at the exit of a struct_ops program
+CVE-2026-143678|not stated|not stated|none published|not stated|Unknown|Unknown|bpf, sockmap: Hold the psock of the work in sk_psock_backlog()
 CVE-2026-143679|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|bpf, sockmap: Keep the parser and sk_data_ready in sync
 CVE-2026-143680|Moderate|6.3|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|bpf: Keep the MAC header in bpf_skb_change_tail()
 CVE-2026-143681|Moderate|6.0|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|bpf: Take a neighbour of the L3 master in bpf_redirect_neigh()
+CVE-2026-143682|not stated|not stated|none published|not stated|Unknown|Unknown|bpf: Clear family and port of a short address for cgroup sockaddr hooks
 CVE-2026-143683|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|bpf: Fix slices behind the end of an XDP packet
 CVE-2026-143684|Important|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H|not stated|Unknown|Unknown|bpf: Fail loads from a network header that was not set
 CVE-2026-143685|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|bpf: Clear the data that bpf_msg_push_data() adds
+CVE-2026-143686|not stated|not stated|none published|not stated|Unknown|Unknown|bpf, arm64: Restore the shadow call stack pointer after an exception
 CVE-2026-143687|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|bpf: Require CAP_PERFMON for the dump of all storages of sockets
 CVE-2026-143689|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|bpf: Require CAP_PERFMON to read pinned maps with special fields
 CVE-2026-143690|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|bpf: Zero bpf_list_head in copies of map values
@@ -101,13 +193,20 @@ CVE-2026-143691|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N|not st
 CVE-2026-143692|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|bpf: Limit reads of variables of the kernel
 CVE-2026-143693|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|bpf: Give syscall programs without CAP_PERFMON the base helpers only
 CVE-2026-143694|Moderate|6.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:L|not stated|Unknown|Unknown|bpf: Fix reads past an enum in prints of BTF data
+CVE-2026-143695|not stated|not stated|none published|not stated|Unknown|Unknown|bpf: Refuse mmap() of a part of an arena
 CVE-2026-143697|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|bpf: Check the attach type when a cgroup link gets another program
+CVE-2026-143698|not stated|not stated|none published|not stated|Unknown|Unknown|bpf: Fix NULL dereference in XDP redirect from async callbacks
+CVE-2026-143699|not stated|not stated|none published|not stated|Unknown|Unknown|bpf: Do not trust the neighbour of tp_btf/neigh_create
+CVE-2026-143700|not stated|not stated|none published|not stated|Unknown|Unknown|bpf: Check that a program and a struct_ops map are for the same struct
 CVE-2026-143701|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|bpf: Reserve cookie and ip in the trampoline for tail calls
+CVE-2026-143702|not stated|not stated|none published|not stated|Unknown|Unknown|bpf: Compare what a hook tells next to its prototype at tail calls
 CVE-2026-143703|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|bpf: Check that an extension fits the hook of its target
 CVE-2026-143704|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|bpf: Do not allow bpf_d_path() by an id of another BTF
 CVE-2026-143705|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|tcp: Don't clear saddr before ->put_port().
+CVE-2026-143706|not stated|not stated|none published|not stated|Unknown|Unknown|ipv6: mcast: do not pass uninitialized bytes to dev_mc_add()
 CVE-2026-143707|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|net: dsa: felix: fix NULL pointer dereference in felix_port_enable()
 CVE-2026-143709|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|bpf: Save irq flags on the stack when freeing a list head or rb root
+CVE-2026-143710|not stated|not stated|none published|not stated|Unknown|Unknown|bpf: net_sched: Defer bpf_kfree_skb() to irq_work with irqs off
 CVE-2026-143711|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|tun: bound the NAPI receive queue
 CVE-2026-143712|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|net: systemport: restart DIM from the default profile on start
 CVE-2026-143713|Moderate|6.7|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|net: bcmasp: avoid refcount drain on probe
@@ -115,12 +214,17 @@ CVE-2026-143714|Moderate|6.0|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:N|not st
 CVE-2026-143715|Moderate|6.0|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|net: dsa: b53: clear stale state when creating an ARL entry
 CVE-2026-143716|Moderate|6.7|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|x86/efi: Disregard the INITRD and MEMATTR config tables after kexec
 CVE-2026-143717|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|net: sock_reuseport: Check program type on the migration path
+CVE-2026-143718|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|bpf: Let the bpf_fastcall boundary cover the longest pattern
 CVE-2026-143719|Moderate|6.3|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|btrfs: abort transaction on failure to update inode after hole punching
 CVE-2026-143720|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|btrfs: fix double release of space when cloning compressed inline extent
 CVE-2026-143721|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|btrfs: zstd: fix UAF due to race between putting workspace and reclaim
+CVE-2026-143722|not stated|not stated|none published|not stated|Unknown|Unknown|btrfs: fix race between concurrent sync direct IO writes
 CVE-2026-143723|Moderate|6.4|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|btrfs: remove devid kobject when deleting a missing device
+CVE-2026-143724|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|ASoC: fsl_asrc_m2m: allow only one task at a time per stream
 CVE-2026-143725|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|ASoC: fsl_easrc: fix context ownership on repeated hw_params
 CVE-2026-143726|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|ASoC: fsl_asrc: fix pair ownership on repeated or failed hw_params
+CVE-2026-143727|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|ASoC: fsl_asrc_m2m: fix out-of-bounds write when draining the output FIFO
+CVE-2026-143728|not stated|not stated|none published|not stated|Unknown|Unknown|btrfs: fix a race between reflink and compressed writes
 CVE-2026-143729|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|btrfs: wait for a grace period before freeing a new device
 CVE-2026-143730|Important|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H|not stated|Unknown|Unknown|btrfs: send: fix invalid access to inline extents in clone_range()
 CVE-2026-143731|Moderate|6.0|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|tun: flush uc and mc addresses in TUNSETLINK
@@ -130,26 +234,34 @@ CVE-2026-143734|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not st
 CVE-2026-143736|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|net: do not run out of frags in alloc_skb_with_frags()
 CVE-2026-143737|Low|3.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|net: qrtr: ns: keep notifying local servers after a failed send
 CVE-2026-143738|Moderate|6.4|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|scsi: ufs-mediatek: Use devm_regulator_get() for the va09 regulator
-CVE-2026-143741|Moderate|6.4|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|net/mlx5: DR, Fix out-of-bounds write when sync to HW fails
+CVE-2026-143739|not stated|not stated|none published|not stated|Unknown|Unknown|eth: fbnic: skip freed Tx rings in fbnic_get_ts_stats()
+CVE-2026-143740|not stated|not stated|none published|not stated|Unknown|Unknown|eth: fbnic: wait on the correct queues in fbnic_queue_stop()
+CVE-2026-143741|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|net/mlx5: DR, Fix out-of-bounds write when sync to HW fails
+CVE-2026-143742|not stated|not stated|none published|not stated|Unknown|Unknown|net/mlx5: HWS, Handle NULL in vport destination action creation
 CVE-2026-143743|Important|7.4|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|net: clear skb->mac_len in skb_unset_mac_header()
-CVE-2026-143744|Moderate|6.4|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|net/mlx5e: Release FIB event work flows before dropping RTNL
+CVE-2026-143744|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|net/mlx5e: Release FIB event work flows before dropping RTNL
 CVE-2026-143745|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|af_packet: avoid waiting for TPACKET_V3 copies at retirement
 CVE-2026-143746|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|ALSA: pcm: Fix potential ABBA deadlock at snd_pcm_action_nonatomic()
 CVE-2026-143747|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|HID: sensor: custom: Serialize misc device reads
 CVE-2026-143748|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|HID: sensor: custom: Fix state lifetime during removal
+CVE-2026-143749|not stated|not stated|none published|not stated|Unknown|Unknown|usb: gadget: f_hid: fix get_req leak when usb_gstrings_attach() fails
+CVE-2026-143750|not stated|not stated|none published|not stated|Unknown|Unknown|usb: gadget: f_hid: fix report_list entries leak
 CVE-2026-143751|Moderate|6.4|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|dmaengine: rcar-dmac: Add missing dma_descriptor_unmap()
+CVE-2026-143752|not stated|not stated|none published|not stated|Unknown|Unknown|tcp: initialize ir_rmt_addr and ir_loc_addr in cookie_v6_check()
 CVE-2026-143753|Important|8.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|net/mlx5e: SHAMPO: Do not merge packets with different kTLS RX state
-CVE-2026-143754|Important|8.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|net: bcm4908_enet: order the TX ring index accesses
+CVE-2026-143754|Important|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|net: bcm4908_enet: order the TX ring index accesses
 CVE-2026-143755|Important|8.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|net: bcm4908_enet: publish the buffer address before OWN
 CVE-2026-143756|Moderate|6.7|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|net: bcm4908_enet: release the TX ring on stop
 CVE-2026-143757|Important|8.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|net: bcm4908_enet: fix the TX ring wrap
 CVE-2026-143758|Moderate|6.7|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|cxgb4: allocate the full ethtool filter location array
+CVE-2026-143759|not stated|not stated|none published|not stated|Unknown|Unknown|xsk: reject TX checksum requests that overflow skb->csum_start
 CVE-2026-143760|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|HID: sensor-hub: Synchronize callback removal with raw events
 CVE-2026-143763|Important|7.5|CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Bluetooth: hci_sync: Fix remaining advertising instance UAFs
 CVE-2026-143764|Moderate|4.3|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|Bluetooth: MSFT: Free the response of the monitor commands
 CVE-2026-143765|Important|7.5|CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Bluetooth: hci_core: Hold hdev->lock when removing advertisement monitors
 CVE-2026-143766|Moderate|6.4|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Bluetooth: hci_debugfs: Fix racy toggling of debugfs controlled flags
 CVE-2026-143767|Important|7.5|CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Bluetooth: MSFT: Protect the event prefix with hdev->lock
+CVE-2026-143768|not stated|not stated|none published|not stated|Unknown|Unknown|Bluetooth: MGMT: Fix use-after-free in mgmt_powering_down()
 CVE-2026-143769|Important|7.5|CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Bluetooth: mgmt: Fix mesh transmission locking and lifetime
 CVE-2026-143770|Important|8.1|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Bluetooth: L2CAP: Don't use uninitialized EFS in l2cap_parse_conf_rsp()
 CVE-2026-143771|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Bluetooth: mgmt: Reject zero multi advertising rotation duration
@@ -164,7 +276,8 @@ CVE-2026-143779|Important|7.5|CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not s
 CVE-2026-143780|Moderate|6.4|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Bluetooth: hci_core: Take req_sync lock in hci_power_on()
 CVE-2026-143781|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Bluetooth: mgmt: Fix read_index_list() buffer overflow
 CVE-2026-143785|Moderate|6.4|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|scsi: ch: Remove the minor from ch_index_idr after device_destroy()
-CVE-2026-143786|Important|7.5|CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|scsi: lpfc: Fix race conditions in ELS retry handling
+CVE-2026-143786|Important|8.8|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|scsi: lpfc: Fix race conditions in ELS retry handling
+CVE-2026-143788|not stated|not stated|none published|not stated|Unknown|Unknown|drm/msm: Fix a lock leak in msm_ioctl_gem_info_set_metadata()
 CVE-2026-143884|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Node.js is vulnerable to HTTP/2 session and socket exhaustion via a peer protocol error after GOAWAY
 CVE-2026-143936|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Node.js is vulnerable to HTTP/2 memory exhaustion via inbound DATA that bypasses maxSessionMemory
 CVE-2026-143937|Moderate|6.8|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Node.js is vulnerable to a TLS-PSK authentication bypass via session resumption across sockets sharing a SecureContext
@@ -237,116 +350,3 @@ CVE-2026-144379|Important|6.8|CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/R
 CVE-2026-144383|Low|3.6|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L|not stated|Unknown|Unknown|filelock: Failed async release can unlock under a later holder
 CVE-2026-144405|Low|2.5|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|FileLock on Unix lets two processes hold one lock after another user removes the lock file
 CVE-2026-144574|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|geopy through 2.5.0 ReDoS via Point.from_string POINT_PATTERN
-CVE-2026-144603|Important|7.6|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:H|not stated|Unknown|Unknown|PostGIS before 3.7.0 Integer Overflow via rt_raster_generate_new_band
-CVE-2026-144604|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|PostGIS through 3.7.0 Out-of-Bounds Read via ST_Reclass Range Parsing
-CVE-2026-144605|Moderate|4.3|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|PostGIS through 3.7.0 Out-of-Bounds Read via rtpg_chartrim in ST_Reclass
-CVE-2026-144666|Moderate|5.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|AsyncSSH before 2.24.2 Arbitrary File Write via SCP Client Download
-CVE-2026-144963|Important|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Docutils before 0.23.1 TeX Injection via LaTeX Writer Image URIs
-CVE-2026-144965|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Docutils before 0.23.1 Local File Disclosure via Image Directives
-CVE-2026-144966|Moderate|6.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N|not stated|Unknown|Unknown|Docutils before 0.23.1 XSS via Unescaped Image Alt Text in HTML Writers
-CVE-2026-145026|Important|7.1|CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Wasmtime before 36.0.22 WASI Filesystem Sandbox Escape on Windows via Drive-Prefixed Path
-CVE-2026-145156|Moderate|4.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:L/I:L/A:N|not stated|Unknown|Unknown|sanitize-html 2.17.7 before 2.18.2 XSS via SMIL attributeName Extra-Colon Bypass
-CVE-2026-145158|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|domutils 1.5.0 before 4.1.0 Denial of Service via compareDocumentPosition()
-CVE-2026-145165|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|domutils 1.3.0 before 4.1.0 Denial of Service via removeSubsets() Inefficient Algorithm
-CVE-2026-145166|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|domutils 1.0.0 before 4.1.0 Stack Overflow via Uncontrolled Recursion in findOne()
-CVE-2026-145176|Important|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|quinn-proto 0.11.0 before 0.11.18 Denial of Service via min_ack_delay Transport Parameter
-CVE-2026-145181|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|quinn-udp before 0.5.16 and 0.6.x before 0.6.3 Infinite Loop via Truncated UDP Datagram
-CVE-2026-145193|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|Mozilla Bleach through 6.4.0 ReDoS via linkify() URL_RE
-CVE-2026-145194|Low|4.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:L/I:L/A:N|not stated|Unknown|Unknown|Mozilla Bleach through 6.4.0 URI Scheme Sanitization Bypass via Object Data Attribute
-CVE-2026-145195|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Gstreamer1: gstreamer: null pointer dereference when parsing rtsp authentication challenges without parameters
-CVE-2026-145261|Important|7.5|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Windows Storage Port Driver Remote Code Execution Vulnerability
-CVE-2026-145262|Important|2.1|CVSS:3.1/AV:P/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Windows Point of Service Information Disclosure Vulnerability
-CVE-2026-145263|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows USB Driver Elevation of Privilege Vulnerability
-CVE-2026-145264|Important|6.6|CVSS:3.1/AV:P/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Windows HID Telephony Driver Remote Code Execution Vulnerability
-CVE-2026-145265|Important|2.4|CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Windows Point of Service Information Disclosure Vulnerability
-CVE-2026-145266|Important|6.3|CVSS:3.1/AV:P/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Windows Storage Port Driver Remote Code Execution Vulnerability
-CVE-2026-145267|Important|6.6|CVSS:3.1/AV:P/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows HID Telephony Driver Elevation of Privilege Vulnerability
-CVE-2026-145268|Important|6.3|CVSS:3.1/AV:P/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Storage Port Driver Elevation of Privilege Vulnerability
-CVE-2026-145269|Important|6.3|CVSS:3.1/AV:P/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Windows Portable Device MTP Driver Remote Code Execution Vulnerability
-CVE-2026-145270|Important|6.3|CVSS:3.1/AV:P/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Windows Portable Device MTP Driver Remote Code Execution Vulnerability
-CVE-2026-145271|Important|6.3|CVSS:3.1/AV:P/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Windows Portable Device MTP Driver Remote Code Execution Vulnerability
-CVE-2026-145272|Important|6.3|CVSS:3.1/AV:P/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Portable Device MTP Driver Elevation of Privilege Vulnerability
-CVE-2026-145273|Important|6.3|CVSS:3.1/AV:P/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Windows Portable Device MTP Driver Remote Code Execution Vulnerability
-CVE-2026-145274|Important|6.4|CVSS:3.1/AV:P/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Windows Storage Port Driver Remote Code Execution Vulnerability
-CVE-2026-145275|Important|6.4|CVSS:3.1/AV:P/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Storage Port Driver Elevation of Privilege Vulnerability
-CVE-2026-145276|Important|3.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:L/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Windows Media Information Disclosure Vulnerability
-CVE-2026-145277|Important|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N/E:U/RL:O/RC:C|Security Feature Bypass|No|No|Windows Autopilot Security Feature Bypass Vulnerability
-CVE-2026-145278|Important|2.1|CVSS:3.1/AV:P/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Windows Point of Service Information Disclosure Vulnerability
-CVE-2026-145279|Important|2.1|CVSS:3.1/AV:P/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Windows Point of Service Information Disclosure Vulnerability
-CVE-2026-145280|Important|3.1|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Windows Routing and Remote Access Service (RRAS) Information Disclosure Vulnerability
-CVE-2026-145281|Important|6.4|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Print Spooler Components Elevation of Privilege Vulnerability
-CVE-2026-145282|Important|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N/E:U/RL:O/RC:C|Tampering|No|No|Windows Mobile Device Management Tampering Vulnerability
-CVE-2026-145283|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Kernel-Mode Drivers Elevation of Privilege Vulnerability
-CVE-2026-145284|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows DIAL Client Elevation of Privilege Vulnerability
-CVE-2026-145285|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Quality Windows Audio/Video Experience (QWAVE) service Elevation of Privilege Vulnerability
-CVE-2026-145286|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Print Spooler Components Elevation of Privilege Vulnerability
-CVE-2026-145287|Important|6.6|CVSS:3.1/AV:P/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Remote POS Driver Elevation of Privilege Vulnerability
-CVE-2026-145288|Important|5.6|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:N/I:N/A:H/E:U/RL:O/RC:C|Denial of Service|No|No|Windows Graphics Kernel Denial of Service Vulnerability
-CVE-2026-145289|Important|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:H/A:N/E:U/RL:O/RC:C|Security Feature Bypass|No|No|Windows Autopilot Security Feature Bypass Vulnerability
-CVE-2026-145290|Important|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Windows SMB Information Disclosure Vulnerability
-CVE-2026-145291|Important|6.3|CVSS:3.1/AV:P/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Point of Service Elevation of Privilege Vulnerability
-CVE-2026-145292|Important|6.3|CVSS:3.1/AV:P/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows HID Telephony Driver Elevation of Privilege Vulnerability
-CVE-2026-145293|Important|6.3|CVSS:3.1/AV:P/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows HID Telephony Driver Elevation of Privilege Vulnerability
-CVE-2026-145294|Important|6.3|CVSS:3.1/AV:P/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows RNDIS Elevation of Privilege Vulnerability
-CVE-2026-145296|Important|7.8|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Broadcast DVR User Service Elevation of Privilege Vulnerability
-CVE-2026-145297|Important|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Windows Internet Information Services Information Disclosure Vulnerability
-CVE-2026-145298|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Graphics Kernel Elevation of Privilege Vulnerability
-CVE-2026-145299|Important|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Windows Shell Information Disclosure Vulnerability
-CVE-2026-145300|Important|6.3|CVSS:3.1/AV:P/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows HID Telephony Driver Elevation of Privilege Vulnerability
-CVE-2026-145303|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Quality of Service (QoS) Packet Scheduler Elevation of Privilege Vulnerability
-CVE-2026-145304|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Smart Card Elevation of Privilege Vulnerability
-CVE-2026-145305|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Fax and Scan Service Elevation of Privilege Vulnerability
-CVE-2026-145306|Important|6.8|CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Windows Storage Remote Code Execution Vulnerability
-CVE-2026-145307|Important|6.6|CVSS:3.1/AV:P/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Storage Elevation of Privilege Vulnerability
-CVE-2026-145308|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Quality of Service (QoS) Packet Scheduler Elevation of Privilege Vulnerability
-CVE-2026-145309|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Remote Access API Elevation of Privilege Vulnerability
-CVE-2026-145310|Important|6.8|CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Storage Port Driver Elevation of Privilege Vulnerability
-CVE-2026-145311|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Remote POS Driver Elevation of Privilege Vulnerability
-CVE-2026-145312|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Windows Fax Compose Form Remote Code Execution Vulnerability
-CVE-2026-145317|Important|6.4|CVSS:3.1/AV:P/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Kernel Elevation of Privilege Vulnerability
-CVE-2026-145318|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Internet Explorer Elevation of Privilege Vulnerability
-CVE-2026-145319|Important|6.3|CVSS:3.1/AV:P/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Remote POS Driver Elevation of Privilege Vulnerability
-CVE-2026-145320|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Portable Device MTP Driver Elevation of Privilege Vulnerability
-CVE-2026-145321|Important|6.5|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Spoofing|No|No|Windows WinHTTP Spoofing Vulnerability
-CVE-2026-145322|Important|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Windows Remote POS Driver Information Disclosure Vulnerability
-CVE-2026-145323|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Windows Redirected Drive Buffering Remote Code Execution Vulnerability
-CVE-2026-145324|Important|7.5|CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Windows Remote POS Driver Remote Code Execution Vulnerability
-CVE-2026-145325|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Link Layer Topology Discovery Protocol Elevation of Privilege Vulnerability
-CVE-2026-145326|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Error Reporting Elevation of Privilege Vulnerability
-CVE-2026-145327|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Windows Fax and Scan Service Information Disclosure Vulnerability
-CVE-2026-145328|Critical|7.5|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Secure Kernel Mode Elevation of Privilege Vulnerability
-CVE-2026-145329|Important|6.8|CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Fast FAT Driver Elevation of Privilege Vulnerability
-CVE-2026-145330|Critical|8.2|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Hyper-V Elevation of Privilege Vulnerability
-CVE-2026-145331|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows exFAT File System Elevation of Privilege Vulnerability
-CVE-2026-145332|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H/E:U/RL:O/RC:C|Denial of Service|No|No|Windows Failover Cluster Denial of Service Vulnerability
-CVE-2026-145335|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Remote Desktop Client Remote Code Execution Vulnerability
-CVE-2026-145336|Important|6.8|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:N/E:U/RL:O/RC:C|Spoofing|No|No|Remote Desktop Client Spoofing Vulnerability
-CVE-2026-145337|Important|not stated|none published|Spoofing|No|No|Remote Desktop Client Spoofing Vulnerability
-CVE-2026-145338|Important|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Visual Studio Information Disclosure Vulnerability
-CVE-2026-145339|Important|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Visual Studio Information Disclosure Vulnerability
-CVE-2026-145340|Important|3.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Visual Studio Information Disclosure Vulnerability
-CVE-2026-145341|Important|3.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Visual Studio Information Disclosure Vulnerability
-CVE-2026-145342|Important|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Visual Studio Information Disclosure Vulnerability
-CVE-2026-145353|Moderate|5.3|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:H|not stated|Unknown|Unknown|Avahi through 0.9-rc5 Origin Validation Error via libavahi-client D-Bus Signals
-CVE-2026-145354|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Avahi through 0.9-rc5 Resource Exhaustion via EntryGroup.AddService AVAHI_PUBLISH_UPDATE
-CVE-2026-145361|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|libid3tag through 0.16.4 Integer Overflow via id3_parse_latin1
-CVE-2026-145489|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|tar-fs before 2.1.6 and 3.x before 3.1.4 Symlink Validation Bypass via Nested Symlinks
-CVE-2026-145492|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|form-data through 4.0.6 CRLF Injection via options.contentType and options.header
-CVE-2026-145539|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|Rpm-ostree: rpm-ostree: incorrect authorization check for local file override package installs
-CVE-2026-145573|Low|3.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|UltraJSON 4.2.0 before 6.0.0 Memory Leak via ujson.dumps() default Handler
-CVE-2026-145576|Moderate|3.3|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|SQLite 3.23.0 before 3.53.2 Heap Buffer Over-Read via zipfile Extension
-CVE-2026-145577|Low|2.5|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|SQLite before 3.54.0 Authorizer Bypass via INSERT INTO SELECT Transfer Optimization
-CVE-2026-145663|Moderate|3.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|RabbitMQ Server 3.13.0 before 3.13.19 STOMP Pre-Authentication Frame Size Limit Bypass
-CVE-2026-145691|Important|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Visual Studio Information Disclosure Vulnerability
-CVE-2026-145692|Important|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Visual Studio Information Disclosure Vulnerability
-CVE-2026-145693|Critical|9.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N/E:F/RL:O/RC:C|Spoofing|Yes|No|Microsoft Exchange Server Spoofing Vulnerability
-CVE-2026-145694|Important|6.3|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:C/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Visual Studio Code Information Disclosure Vulnerability
-CVE-2026-145696|Important|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N/E:U/RL:O/RC:C|Tampering|No|No|Windows Host Guardian Service Tampering Vulnerability
-CVE-2026-145697|Important|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Windows Storage Information Disclosure Vulnerability
-CVE-2026-145698|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Update Stack Elevation of Privilege Vulnerability
-CVE-2026-145700|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Microsoft Intune Remote Code Execution Vulnerability
-CVE-2026-145701|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Network Connectivity Assistant Service Elevation of Privilege Vulnerability
-CVE-2026-145702|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Storage Elevation of Privilege Vulnerability
-CVE-2026-145703|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Content Delivery Manager Elevation of Privilege Vulnerability
-CVE-2026-145704|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Winlogon Elevation of Privilege Vulnerability
-CVE-2026-145705|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|HTTP.sys Information Disclosure Vulnerability

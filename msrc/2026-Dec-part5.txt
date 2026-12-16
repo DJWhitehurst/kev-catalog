@@ -1,5 +1,34 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-16T00:47:03Z | part 5 of 9 | 350 of 2845 CVEs | CVE-2026-141809 to CVE-2026-143084
+# Microsoft MSRC 2026-Dec | fetched 2026-12-16T09:58:49Z | part 5 of 9 | 350 of 3012 CVEs | CVE-2026-141770 to CVE-2026-143048
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-141770|Moderate|7.5|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-141770: Concurrent execution using shared resource with improper synchronization
+CVE-2026-141772|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141772: Use after free in Prerender.
+CVE-2026-141773|Moderate|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141773: Out of bounds write in V8.
+CVE-2026-141774|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141774: Use after free in Safebrowsing.
+CVE-2026-141775|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141775: Buffer overflow in Skia.
+CVE-2026-141776|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141776: Type confusion in V8.
+CVE-2026-141777|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141777: Out of bounds write in Dawn.
+CVE-2026-141779|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141779: Uninitialized resource in Skia.
+CVE-2026-141780|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141780: Type confusion in V8.
+CVE-2026-141781|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141781: Out of bounds write in V8.
+CVE-2026-141782|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141782: Use after free in Bluetooth.
+CVE-2026-141783|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141783: Use after free in Extensions.
+CVE-2026-141786|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141786: Use after free in ServiceWorker.
+CVE-2026-141788|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141788: Out of bounds read in Storage.
+CVE-2026-141789|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141789: Out of bounds write in V8.
+CVE-2026-141790|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141790: Use after free in History.
+CVE-2026-141791|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141791: Type confusion in V8.
+CVE-2026-141792|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141792: Out of bounds read in V8.
+CVE-2026-141793|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141793: Type confusion in V8.
+CVE-2026-141794|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141794: Use after free in DOM.
+CVE-2026-141795|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141795: Type confusion in V8.
+CVE-2026-141797|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141797: Use after free in Editing.
+CVE-2026-141798|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141798: Buffer overflow in V8.
+CVE-2026-141799|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141799: Uninitialized resource in GPU.
+CVE-2026-141801|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141801: Use after free in Media.
+CVE-2026-141802|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141802: Missing authorization in Workers.
+CVE-2026-141803|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141803: Out of bounds write in Dawn.
+CVE-2026-141806|Low|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141806: Incorrect authorization in FileSystem.
+CVE-2026-141808|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141808: Use after free in WebXR.
 CVE-2026-141809|Critical|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141809: Improper input validation in GPU.
 CVE-2026-141810|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141810: Incorrect reference resolution in FileSystem.
 CVE-2026-141811|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141811: Missing authorization in Notifications.
@@ -193,8 +222,8 @@ CVE-2026-142794|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not st
 CVE-2026-142795|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|mm: khugepaged: fix folio is used after folio_put/unlock()
 CVE-2026-142796|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|mm/slab: sample slab_state once in kmem_cache_destroy()
 CVE-2026-142804|Moderate|4.2|CVSS:3.1/AV:P/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|driver core: take parent lock in async device attach
-CVE-2026-142814|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:H|not stated|Unknown|Unknown|ksmbd: retry break notifications on another connection
-CVE-2026-142815|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:H|not stated|Unknown|Unknown|ksmbd: track delivery of queued TCP writes
+CVE-2026-142814|not stated|not stated|none published|not stated|Unknown|Unknown|ksmbd: retry break notifications on another connection
+CVE-2026-142815|not stated|not stated|none published|not stated|Unknown|Unknown|ksmbd: track delivery of queued TCP writes
 CVE-2026-142849|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|xfarray: don't crash when sorting if array element crosses a folio
 CVE-2026-142862|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|soc: qcom: pmic_glink: Fix device access from worker during suspend
 CVE-2026-142872|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L/E:U|not stated|Unknown|Unknown|net: count last skb of each sk_backlog pass in __release_sock()
@@ -223,6 +252,7 @@ CVE-2026-142923|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H|not st
 CVE-2026-142926|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|md/raid5: give the io_unit slab caches per-array names
 CVE-2026-142927|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|ACPI: glue: Carry out companion lookup under bus_type_sem
 CVE-2026-142928|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|crypto: rsassa-pkcs1 - reject undersized keys when verifying
+CVE-2026-142930|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|wifi: ath12k: fix stale skb pointers after aligned TX payload shift
 CVE-2026-142933|Moderate|5.3|CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|wifi: mac80211: don't seed an S1G sta's last_rate
 CVE-2026-142936|not stated|not stated|none published|not stated|Unknown|Unknown|quota: initialize dquot cache before mounting rootfs
 CVE-2026-142937|not stated|not stated|none published|not stated|Unknown|Unknown|zloop: check that the zone backing file support ->{read,write}_iter
@@ -238,7 +268,7 @@ CVE-2026-142952|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|no
 CVE-2026-142953|not stated|not stated|none published|not stated|Unknown|Unknown|gpio: mpsse: reject bulk-in endpoints smaller than 3 bytes
 CVE-2026-142955|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|fou: reserve headroom before pushing the encap header
 CVE-2026-142956|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|iio: trigger: Return an error when the trigger has no free irq
-CVE-2026-142957|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|iio: temperature: hid-sensor-temperature: Use per-instance callbacks
+CVE-2026-142957|Moderate|8.8|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|iio: temperature: hid-sensor-temperature: Use per-instance callbacks
 CVE-2026-142958|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N/E:U|not stated|Unknown|Unknown|iio: proximity: sx9500: ignore event config writes that don't change state
 CVE-2026-142959|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|iio: light: tsl2591: don't divide by zero
 CVE-2026-142960|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|iio: imu: kmx61: reject duplicate event disable
@@ -310,6 +340,7 @@ CVE-2026-143031|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|no
 CVE-2026-143032|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|smb: client: don't write back through O_DIRECT handles
 CVE-2026-143035|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|smb: client: validate descriptor headers before query result allocation
 CVE-2026-143036|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|smb: client: skip NULL channel in __cifs_put_smb_ses()
+CVE-2026-143038|not stated|not stated|none published|not stated|Unknown|Unknown|smb: client: retry writeback on interrupts and allocation failures
 CVE-2026-143040|not stated|not stated|none published|not stated|Unknown|Unknown|smb: client: issue writes from a worker if the task is dying
 CVE-2026-143041|Moderate|8.8|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|smb: client: hold the inode across cifs_oplock_break()
 CVE-2026-143042|Important|8.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|smb: client: hold server ref while queueing reconnect work
@@ -319,34 +350,3 @@ CVE-2026-143045|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|no
 CVE-2026-143046|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|smb: client: compare owner and group SIDs using their encoded lengths
 CVE-2026-143047|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|smb: client: bound invalid NTLMSSP signature diagnostic
 CVE-2026-143048|Important|7.0|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:H/A:L|not stated|Unknown|Unknown|ovl: do not allow nfs_export with data-only layers
-CVE-2026-143049|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N/E:U|not stated|Unknown|Unknown|ovl: return EIO if the lowerdata is missing
-CVE-2026-143050|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|ovl: reject different lower idmaps on the same fs
-CVE-2026-143051|Moderate|6.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N/E:U|not stated|Unknown|Unknown|ovl: fix leak of lowerdata redirect on ovl_get_inode() failure
-CVE-2026-143052|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|ovl: do not read the flags of a put upper dentry in lookup
-CVE-2026-143054|not stated|not stated|none published|not stated|Unknown|Unknown|gpio: virtuser: remove the debugfs files before freeing the line data
-CVE-2026-143055|not stated|not stated|none published|not stated|Unknown|Unknown|gpio: virtuser: fix interrupt leak and UAF
-CVE-2026-143056|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|gpio: sodaville: fix use-after-free bug when registering the irqchip
-CVE-2026-143058|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|gpio: brcmstb: fix UAF after IRQ domain setup failure
-CVE-2026-143059|not stated|not stated|none published|not stated|Unknown|Unknown|gpio: aspeed: Clear only the acked line's G4 interrupt status
-CVE-2026-143060|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U|not stated|Unknown|Unknown|ksmbd: evaluate the DACL in order for explicit access requests
-CVE-2026-143061|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|wifi: mac80211: bound pending OCB station allocations
-CVE-2026-143062|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|wifi: mac80211: bound pending IBSS station allocations
-CVE-2026-143063|Important|8.8|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|wifi: mac80211: fix use-after-free on TTLM disconnect
-CVE-2026-143064|not stated|not stated|none published|not stated|Unknown|Unknown|wifi: mac80211: reject invalid EHT guard intervals in airtime estimates
-CVE-2026-143065|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|wifi: mac80211: recheck the OCB station limit before insertion
-CVE-2026-143066|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|wifi: mac80211: recheck the IBSS station limit before insertion
-CVE-2026-143067|Moderate|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|wifi: mac80211: recheck injected headers after removing FCS
-CVE-2026-143068|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|wifi: mac80211: drain link readers before stopping removed links
-CVE-2026-143069|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|wifi: mac80211: fix use-after-free when MLO link setup is rolled back
-CVE-2026-143070|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|wifi: cfg80211: preserve mesh A-MSDU lengths when adding mesh headers
-CVE-2026-143071|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|wifi: cfg80211: release rejected nontransmitted BSS reference
-CVE-2026-143073|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|wifi: mac80211_hwsim: ignore non-generic netlink releases
-CVE-2026-143074|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|wifi: ath9k_htc: do not start ANI before the first channel is set
-CVE-2026-143075|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|tracing/probes: Fix BTF bitfield parsing and out-of-bounds buffer write
-CVE-2026-143076|Moderate|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|tracing/probes: Check enabled and busy state before unlinking sibling probes
-CVE-2026-143078|not stated|not stated|none published|not stated|Unknown|Unknown|LoongArch: kexec_file: Fix elf_headers memory leak in retry loop
-CVE-2026-143079|not stated|not stated|none published|not stated|Unknown|Unknown|LoongArch: kexec_file: Fix a modified cmdline leak
-CVE-2026-143081|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|sctp: reset stored flag for each association
-CVE-2026-143082|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|sctp: fix I-FORWARD-TSN handling of fragments on other streams
-CVE-2026-143083|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|sctp: avoid requeueing pending control chunks
-CVE-2026-143084|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|sctp: abort unordered partial delivery when its message is skipped
