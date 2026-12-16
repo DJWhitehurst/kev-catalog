@@ -1,4 +1,4 @@
-# Microsoft MSRC flagged CVEs | fetched 2026-12-15T16:16:51Z | months 2026-Dec | 2605 CVEs read, 301 flagged
+# Microsoft MSRC flagged CVEs | fetched 2026-12-16T00:47:03Z | months 2026-Dec | 2845 CVEs read, 302 flagged
 # flagged = Critical severity, OR Exploited:Yes, OR Publicly Disclosed:Yes | 4 exploited | 3 publicly disclosed
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
 CVE-2026-105519|Critical|8.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C|Remote Code Execution|Yes|Yes|Microsoft Internet Information Services Remote Code Execution Vulnerability
@@ -107,7 +107,7 @@ CVE-2026-141661|Critical|8.8|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL
 CVE-2026-141666|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Windows Imaging Component Remote Code Execution Vulnerability
 CVE-2026-141670|Critical|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Windows Imaging Component Remote Code Execution Vulnerability
 CVE-2026-141671|Critical|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Windows Text Shaping Remote Code Execution Vulnerability
-CVE-2026-141683|Critical|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141683: Use after free in Canvas.
+CVE-2026-141683|Critical|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-141683: Use after free
 CVE-2026-141687|Critical|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141687: Use after free in SVG.
 CVE-2026-141690|Critical|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141690: Use after free in Editing.
 CVE-2026-141692|Critical|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141692: Out of bounds write in ANGLE.
@@ -298,6 +298,7 @@ CVE-2026-145700|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL
 CVE-2026-147502|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|NFS-Ganesha V4.0 through V15.14 Heap Buffer Overflow via NFSACL SETACL xdr_setaclargs
 CVE-2026-147660|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Hickory DNS 0.26.0-beta.1 before 0.26.4 DNSSEC Validation Bypass via Cache Hash Collision
 CVE-2026-147665|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Hickory DNS 0.26.0-beta.1 before 0.26.4 DNSSEC Validation Bypass via DS/DNSKEY Name Mismatch
+CVE-2026-147937|Critical|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-147937: Use after free in WebAudio in Google Chrome
 CVE-2026-149676|Critical|8.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|dnsmasq 2.93 Signal Handler Race Condition in DNSSEC TCP Child Pipe
 CVE-2026-150340|Critical|9.9|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Incus before 7.7.0 Host File Read and Write via Storage Volumes
 CVE-2026-20961|Important|7.2|CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|Yes|Microsoft Entra Connect Elevation of Privilege Vulnerability

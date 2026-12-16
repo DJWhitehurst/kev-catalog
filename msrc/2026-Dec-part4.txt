@@ -1,4 +1,4 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-15T16:16:51Z | part 4 of 8 | 350 of 2605 CVEs | CVE-2026-135312 to CVE-2026-141808
+# Microsoft MSRC 2026-Dec | fetched 2026-12-16T00:47:03Z | part 4 of 9 | 350 of 2845 CVEs | CVE-2026-135312 to CVE-2026-141808
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
 CVE-2026-135312|Important|6.8|CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|Yes|Windows Narrator Elevation of Privilege Vulnerability
 CVE-2026-135313|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:U/RL:O/RC:C|Denial of Service|No|No|Windows Message Queuing Denial of Service Vulnerability
@@ -243,9 +243,9 @@ CVE-2026-141674|Important|8.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:U/R
 CVE-2026-141680|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141680: Incorrect authorization in SiteIsolation.
 CVE-2026-141681|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141681: Concurrent execution using shared resource with improper synchronization in Loader.
 CVE-2026-141682|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141682: Type confusion in Sources.
-CVE-2026-141683|Critical|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141683: Use after free in Canvas.
+CVE-2026-141683|Critical|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-141683: Use after free
 CVE-2026-141684|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141684: Use after free in DOM.
-CVE-2026-141685|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141685: Use after free in Input.
+CVE-2026-141685|Important|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-141685: Use after free
 CVE-2026-141686|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141686: Buffer overflow in Chromecast.
 CVE-2026-141687|Critical|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141687: Use after free in SVG.
 CVE-2026-141689|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141689: Buffer overflow in IndexedDB.
@@ -274,14 +274,14 @@ CVE-2026-141713|Important|not stated|none published|not stated|Unknown|Unknown|C
 CVE-2026-141714|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141714: Use after free in FedCM.
 CVE-2026-141715|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141715: Type confusion in Bindings.
 CVE-2026-141716|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141716: Memory corruption in V8.
-CVE-2026-141717|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141717: Use after free in Forms.
+CVE-2026-141717|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-141717: Use after free
 CVE-2026-141718|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141718: Use after free in ServiceWorker.
 CVE-2026-141719|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141719: Use after free in Browser.
 CVE-2026-141720|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141720: Use after free in Media.
 CVE-2026-141721|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141721: Use after free in Loader.
 CVE-2026-141722|Critical|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141722: Use after free in Preload.
 CVE-2026-141723|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141723: Improper state validation in Script.
-CVE-2026-141724|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141724: Use after free in DOM.
+CVE-2026-141724|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-141724: Use after free
 CVE-2026-141725|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141725: Use after free in Browser.
 CVE-2026-141726|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141726: Out of bounds read in FileSystem.
 CVE-2026-141727|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141727: Use after free in Paint.
@@ -307,7 +307,7 @@ CVE-2026-141747|Important|not stated|none published|not stated|Unknown|Unknown|C
 CVE-2026-141748|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141748: Type confusion in V8.
 CVE-2026-141749|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141749: Type confusion in V8.
 CVE-2026-141750|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141750: Use after free in Services.
-CVE-2026-141752|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141752: Use after free in Forms.
+CVE-2026-141752|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-141752: Use after free
 CVE-2026-141754|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141754: Type confusion in V8.
 CVE-2026-141756|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141756: Privilege elevation in Bindings.
 CVE-2026-141757|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141757: Use after free in Blink.
@@ -316,12 +316,12 @@ CVE-2026-141759|Moderate|not stated|none published|not stated|Unknown|Unknown|Ch
 CVE-2026-141760|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141760: Out of bounds write in Loader.
 CVE-2026-141761|Moderate|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141761: Buffer overflow in WebCodecs.
 CVE-2026-141764|Critical|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141764: Out of bounds read in Blink.
-CVE-2026-141765|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141765: Use after free in Forms.
+CVE-2026-141765|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-141765: Use after free
 CVE-2026-141766|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141766: Use after free in Network.
 CVE-2026-141767|Moderate|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141767: Out of bounds write in V8.
 CVE-2026-141768|Moderate|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141768: Use after free in V8.
 CVE-2026-141769|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141769: Race condition in FileSystem.
-CVE-2026-141770|Moderate|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141770: Concurrent execution using shared resource with improper synchronization in V8.
+CVE-2026-141770|Moderate|7.5|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-141770: Concurrent execution using shared resource with improper synchronization
 CVE-2026-141772|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141772: Use after free in Prerender.
 CVE-2026-141773|Moderate|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141773: Out of bounds write in V8.
 CVE-2026-141774|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141774: Use after free in Safebrowsing.

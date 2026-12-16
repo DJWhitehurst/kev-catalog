@@ -1,4 +1,4 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-15T16:16:51Z | part 5 of 8 | 350 of 2605 CVEs | CVE-2026-141809 to CVE-2026-143084
+# Microsoft MSRC 2026-Dec | fetched 2026-12-16T00:47:03Z | part 5 of 9 | 350 of 2845 CVEs | CVE-2026-141809 to CVE-2026-143084
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
 CVE-2026-141809|Critical|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141809: Improper input validation in GPU.
 CVE-2026-141810|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141810: Incorrect reference resolution in FileSystem.
@@ -20,7 +20,7 @@ CVE-2026-141826|Important|not stated|none published|not stated|Unknown|Unknown|C
 CVE-2026-141827|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141827: Uninitialized resource in Viz.
 CVE-2026-141828|Moderate|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141828: Out of bounds read in V8.
 CVE-2026-141829|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141829: Use after free in Compositing.
-CVE-2026-141830|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141830: Use after free in Payments.
+CVE-2026-141830|Important|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-141830: Use after free
 CVE-2026-141831|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141831: Type confusion in Accessibility.
 CVE-2026-141832|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141832: Uninitialized resource in Paint.
 CVE-2026-141833|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141833: Uninitialized resource in ANGLE.
@@ -60,7 +60,7 @@ CVE-2026-141871|Important|not stated|none published|not stated|Unknown|Unknown|C
 CVE-2026-141872|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141872: Buffer overflow in V8.
 CVE-2026-141873|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141873: Use after free in Blink.
 CVE-2026-141874|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141874: Use after free in Views.
-CVE-2026-141875|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141875: Use after free in Layout.
+CVE-2026-141875|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-141875: Use after free
 CVE-2026-141876|Moderate|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141876: Type confusion in V8.
 CVE-2026-141877|Critical|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141877: Integer overflow in Skia.
 CVE-2026-141878|Low|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141878: Incomplete cleanup in Build.
