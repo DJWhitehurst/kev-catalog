@@ -1,5 +1,9 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-17T02:52:41Z | part 6 of 9 | 350 of 3014 CVEs | CVE-2026-143047 to CVE-2026-143481
+# Microsoft MSRC 2026-Dec | fetched 2026-12-17T11:16:50Z | part 6 of 9 | 350 of 3031 CVEs | CVE-2026-143043 to CVE-2026-143477
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-143043|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|smb: client: fix out-of-bounds read in dfs_parse_target_referral()
+CVE-2026-143044|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|smb: client: fix OOB write when compounding SMB2_IOCTL with encryption
+CVE-2026-143045|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|smb: client: don't block dying tasks waiting for writeback on fsync
+CVE-2026-143046|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|smb: client: compare owner and group SIDs using their encoded lengths
 CVE-2026-143047|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|smb: client: bound invalid NTLMSSP signature diagnostic
 CVE-2026-143048|Important|7.0|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:H/A:L|not stated|Unknown|Unknown|ovl: do not allow nfs_export with data-only layers
 CVE-2026-143049|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N/E:U|not stated|Unknown|Unknown|ovl: return EIO if the lowerdata is missing
@@ -346,7 +350,3 @@ CVE-2026-143474|not stated|not stated|none published|not stated|Unknown|Unknown|
 CVE-2026-143475|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|accel/rocket: Fix drm_mm UAF on close vs in-flight job
 CVE-2026-143476|not stated|not stated|none published|not stated|Unknown|Unknown|accel/rocket: put IOMMU domain on BO creation failure
 CVE-2026-143477|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|ext4: fix OOB memmove in ext4_xattr_set_entry
-CVE-2026-143478|Low|2.5|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|KEYS: Use kfree_sensitive() in keyctl_pkey_e_d_s()
-CVE-2026-143479|Moderate|6.4|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|KEYS: serialise key instantiation against keyctl_chown_key()
-CVE-2026-143480|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|KEYS: Fix userspace buffer overflow in keyctl_pkey_e_d_s()
-CVE-2026-143481|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|KEYS: Fix crash on big_key read

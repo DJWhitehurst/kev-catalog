@@ -1,5 +1,9 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-17T02:52:41Z | part 7 of 9 | 350 of 3014 CVEs | CVE-2026-143482 to CVE-2026-144383
+# Microsoft MSRC 2026-Dec | fetched 2026-12-17T11:16:50Z | part 7 of 9 | 350 of 3031 CVEs | CVE-2026-143478 to CVE-2026-144376
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-143478|Low|2.5|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|KEYS: Use kfree_sensitive() in keyctl_pkey_e_d_s()
+CVE-2026-143479|Moderate|6.4|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|KEYS: serialise key instantiation against keyctl_chown_key()
+CVE-2026-143480|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|KEYS: Fix userspace buffer overflow in keyctl_pkey_e_d_s()
+CVE-2026-143481|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|KEYS: Fix crash on big_key read
 CVE-2026-143482|not stated|not stated|none published|not stated|Unknown|Unknown|ALSA: hda/tas2781-spi: Set tas_hda->dev in probe
 CVE-2026-143483|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|ALSA: timer: Protect the slave instance flags with the timer lock
 CVE-2026-143484|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|ALSA: usb-audio: Don't queue playback URBs after stop
@@ -346,7 +350,3 @@ CVE-2026-144373|Important|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U/R
 CVE-2026-144374|Important|6.8|CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Kernel Elevation of Privilege Vulnerability
 CVE-2026-144375|Important|6.1|CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H/E:U/RL:O/RC:C|Tampering|No|No|Windows RNDIS Tampering Vulnerability
 CVE-2026-144376|Important|6.6|CVSS:3.1/AV:P/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Kernel Elevation of Privilege Vulnerability
-CVE-2026-144377|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Microsoft UxTheme Library (uxtheme.dll) Elevation of Privilege Vulnerability
-CVE-2026-144378|Important|7.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|PowerShell Elevation of Privilege Vulnerability
-CVE-2026-144379|Important|6.8|CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Windows Kernel Remote Code Execution Vulnerability
-CVE-2026-144383|Low|3.6|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L|not stated|Unknown|Unknown|filelock: Failed async release can unlock under a later holder

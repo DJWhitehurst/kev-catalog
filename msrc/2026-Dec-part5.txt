@@ -1,5 +1,9 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-17T02:52:41Z | part 5 of 9 | 350 of 3014 CVEs | CVE-2026-141768 to CVE-2026-143046
+# Microsoft MSRC 2026-Dec | fetched 2026-12-17T11:16:50Z | part 5 of 9 | 350 of 3031 CVEs | CVE-2026-141764 to CVE-2026-143042
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-141764|Critical|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141764: Out of bounds read in Blink.
+CVE-2026-141765|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-141765: Use after free
+CVE-2026-141766|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141766: Use after free in Network.
+CVE-2026-141767|Moderate|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141767: Out of bounds write in V8.
 CVE-2026-141768|Moderate|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141768: Use after free in V8.
 CVE-2026-141769|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141769: Race condition in FileSystem.
 CVE-2026-141770|Moderate|7.5|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-141770: Concurrent execution using shared resource with improper synchronization
@@ -346,7 +350,3 @@ CVE-2026-143038|not stated|not stated|none published|not stated|Unknown|Unknown|
 CVE-2026-143040|not stated|not stated|none published|not stated|Unknown|Unknown|smb: client: issue writes from a worker if the task is dying
 CVE-2026-143041|Moderate|8.8|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|smb: client: hold the inode across cifs_oplock_break()
 CVE-2026-143042|Important|8.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|smb: client: hold server ref while queueing reconnect work
-CVE-2026-143043|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|smb: client: fix out-of-bounds read in dfs_parse_target_referral()
-CVE-2026-143044|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|smb: client: fix OOB write when compounding SMB2_IOCTL with encryption
-CVE-2026-143045|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|smb: client: don't block dying tasks waiting for writeback on fsync
-CVE-2026-143046|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|smb: client: compare owner and group SIDs using their encoded lengths
