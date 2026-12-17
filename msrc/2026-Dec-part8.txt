@@ -1,5 +1,7 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-16T15:39:56Z | part 8 of 9 | 350 of 3012 CVEs | CVE-2026-144603 to CVE-2026-148031
+# Microsoft MSRC 2026-Dec | fetched 2026-12-17T02:52:41Z | part 8 of 9 | 350 of 3014 CVEs | CVE-2026-144405 to CVE-2026-148028
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-144405|Low|2.5|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|FileLock on Unix lets two processes hold one lock after another user removes the lock file
+CVE-2026-144574|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|geopy through 2.5.0 ReDoS via Point.from_string POINT_PATTERN
 CVE-2026-144603|Important|7.6|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:H|not stated|Unknown|Unknown|PostGIS before 3.7.0 Integer Overflow via rt_raster_generate_new_band
 CVE-2026-144604|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|PostGIS through 3.7.0 Out-of-Bounds Read via ST_Reclass Range Parsing
 CVE-2026-144605|Moderate|4.3|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|PostGIS through 3.7.0 Out-of-Bounds Read via rtpg_chartrim in ST_Reclass
@@ -115,7 +117,7 @@ CVE-2026-145701|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/R
 CVE-2026-145702|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Storage Elevation of Privilege Vulnerability
 CVE-2026-145703|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Content Delivery Manager Elevation of Privilege Vulnerability
 CVE-2026-145704|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Winlogon Elevation of Privilege Vulnerability
-CVE-2026-145705|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|HTTP.sys Information Disclosure Vulnerability
+CVE-2026-145705|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Windows HTTP.sys Information Disclosure Vulnerability
 CVE-2026-145706|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Microsoft Excel Remote Code Execution Vulnerability
 CVE-2026-145707|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Push Notifications Elevation of Privilege Vulnerability
 CVE-2026-145708|Important|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H/E:U/RL:O/RC:C|Denial of Service|No|No|Microsoft QUIC Denial of Service Vulnerability
@@ -348,5 +350,3 @@ CVE-2026-148025|Low|5.7|CVSS:3.1/AV:A/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N|not stated|
 CVE-2026-148026|Important|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-148026: Incorrect authorization
 CVE-2026-148027|Low|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148027: Buffer overflow in PDFium in Google Chrome
 CVE-2026-148028|Moderate|8.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148028: Incorrect reference resolution in Metrics in Google Chrome on on Mac
-CVE-2026-148029|Moderate|8.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148029: Use after free in Printing in Google Chrome
-CVE-2026-148031|Important|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148031: Buffer overflow in GPU in Google Chrome

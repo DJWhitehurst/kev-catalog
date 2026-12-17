@@ -1,5 +1,7 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-16T15:39:56Z | part 5 of 9 | 350 of 3012 CVEs | CVE-2026-141770 to CVE-2026-143048
+# Microsoft MSRC 2026-Dec | fetched 2026-12-17T02:52:41Z | part 5 of 9 | 350 of 3014 CVEs | CVE-2026-141768 to CVE-2026-143046
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-141768|Moderate|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141768: Use after free in V8.
+CVE-2026-141769|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141769: Race condition in FileSystem.
 CVE-2026-141770|Moderate|7.5|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-141770: Concurrent execution using shared resource with improper synchronization
 CVE-2026-141772|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141772: Use after free in Prerender.
 CVE-2026-141773|Moderate|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141773: Out of bounds write in V8.
@@ -348,5 +350,3 @@ CVE-2026-143043|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|no
 CVE-2026-143044|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|smb: client: fix OOB write when compounding SMB2_IOCTL with encryption
 CVE-2026-143045|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|smb: client: don't block dying tasks waiting for writeback on fsync
 CVE-2026-143046|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|smb: client: compare owner and group SIDs using their encoded lengths
-CVE-2026-143047|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|smb: client: bound invalid NTLMSSP signature diagnostic
-CVE-2026-143048|Important|7.0|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:H/A:L|not stated|Unknown|Unknown|ovl: do not allow nfs_export with data-only layers

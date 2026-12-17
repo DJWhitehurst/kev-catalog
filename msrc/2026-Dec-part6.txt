@@ -1,5 +1,7 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-16T15:39:56Z | part 6 of 9 | 350 of 3012 CVEs | CVE-2026-143049 to CVE-2026-143483
+# Microsoft MSRC 2026-Dec | fetched 2026-12-17T02:52:41Z | part 6 of 9 | 350 of 3014 CVEs | CVE-2026-143047 to CVE-2026-143481
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-143047|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|smb: client: bound invalid NTLMSSP signature diagnostic
+CVE-2026-143048|Important|7.0|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:H/A:L|not stated|Unknown|Unknown|ovl: do not allow nfs_export with data-only layers
 CVE-2026-143049|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N/E:U|not stated|Unknown|Unknown|ovl: return EIO if the lowerdata is missing
 CVE-2026-143050|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|ovl: reject different lower idmaps on the same fs
 CVE-2026-143051|Moderate|6.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N/E:U|not stated|Unknown|Unknown|ovl: fix leak of lowerdata redirect on ovl_get_inode() failure
@@ -348,5 +350,3 @@ CVE-2026-143478|Low|2.5|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N|not stated|
 CVE-2026-143479|Moderate|6.4|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|KEYS: serialise key instantiation against keyctl_chown_key()
 CVE-2026-143480|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|KEYS: Fix userspace buffer overflow in keyctl_pkey_e_d_s()
 CVE-2026-143481|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|KEYS: Fix crash on big_key read
-CVE-2026-143482|not stated|not stated|none published|not stated|Unknown|Unknown|ALSA: hda/tas2781-spi: Set tas_hda->dev in probe
-CVE-2026-143483|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|ALSA: timer: Protect the slave instance flags with the timer lock

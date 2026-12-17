@@ -1,5 +1,7 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-16T15:39:56Z | part 7 of 9 | 350 of 3012 CVEs | CVE-2026-143484 to CVE-2026-144574
+# Microsoft MSRC 2026-Dec | fetched 2026-12-17T02:52:41Z | part 7 of 9 | 350 of 3014 CVEs | CVE-2026-143482 to CVE-2026-144383
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-143482|not stated|not stated|none published|not stated|Unknown|Unknown|ALSA: hda/tas2781-spi: Set tas_hda->dev in probe
+CVE-2026-143483|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|ALSA: timer: Protect the slave instance flags with the timer lock
 CVE-2026-143484|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|ALSA: usb-audio: Don't queue playback URBs after stop
 CVE-2026-143485|not stated|not stated|none published|not stated|Unknown|Unknown|ALSA: oss: Fix deadlock at unregistering (again)
 CVE-2026-143486|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|ALSA: fireworks: Abort the transaction on a bus reset
@@ -348,5 +350,3 @@ CVE-2026-144377|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/R
 CVE-2026-144378|Important|7.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|PowerShell Elevation of Privilege Vulnerability
 CVE-2026-144379|Important|6.8|CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Windows Kernel Remote Code Execution Vulnerability
 CVE-2026-144383|Low|3.6|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L|not stated|Unknown|Unknown|filelock: Failed async release can unlock under a later holder
-CVE-2026-144405|Low|2.5|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|FileLock on Unix lets two processes hold one lock after another user removes the lock file
-CVE-2026-144574|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|geopy through 2.5.0 ReDoS via Point.from_string POINT_PATTERN

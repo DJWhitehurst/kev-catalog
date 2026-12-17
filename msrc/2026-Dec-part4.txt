@@ -1,5 +1,7 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-16T15:39:56Z | part 4 of 9 | 350 of 3012 CVEs | CVE-2026-134909 to CVE-2026-141769
+# Microsoft MSRC 2026-Dec | fetched 2026-12-17T02:52:41Z | part 4 of 9 | 350 of 3014 CVEs | CVE-2026-134401 to CVE-2026-141767
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-134401|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-134401: Improper input validation
+CVE-2026-134904|Moderate|5.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Possible crash when combining fast_reload, respip and tags
 CVE-2026-134909|Moderate|6.4|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:L/A:H|not stated|Unknown|Unknown|Race condition on TCP outbound traffic could lead to denial of service
 CVE-2026-134912|Low|3.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|Case-sensitive comparison for DNS64 PTR query can partially deny synthesis
 CVE-2026-134918|Moderate|5.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Possible crash when combining fast_reload and logically malformed configuration
@@ -348,5 +350,3 @@ CVE-2026-141764|Critical|not stated|none published|not stated|Unknown|Unknown|Ch
 CVE-2026-141765|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-141765: Use after free
 CVE-2026-141766|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141766: Use after free in Network.
 CVE-2026-141767|Moderate|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141767: Out of bounds write in V8.
-CVE-2026-141768|Moderate|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141768: Use after free in V8.
-CVE-2026-141769|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141769: Race condition in FileSystem.
