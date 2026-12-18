@@ -1,5 +1,32 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-18T01:48:51Z | part 7 of 9 | 350 of 3040 CVEs | CVE-2026-143468 to CVE-2026-144367
+# Microsoft MSRC 2026-Dec | fetched 2026-12-18T10:49:53Z | part 7 of 10 | 350 of 3354 CVEs | CVE-2026-143397 to CVE-2026-144275
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-143397|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|9p: use fc->net_ns for network namespace in RDMA and socket transports
+CVE-2026-143398|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|Input: destroy force-feedback device on input unregistration
+CVE-2026-143399|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|udf: validate vat20->lengthHeader and VAT inode size in udf_load_vat()
+CVE-2026-143400|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|virtio_net: check RX buffer length before DMA sync
+CVE-2026-143401|not stated|not stated|none published|not stated|Unknown|Unknown|net: virtio: validate outer protocol of UDP tunnel GSO packets
+CVE-2026-143419|Low|2.3|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|crypto: omap-des - fix crypto engine cleanup
+CVE-2026-143420|not stated|not stated|none published|not stated|Unknown|Unknown|iommu/arm-smmu-v3-iommufd: Reject unsupported bits in invalidation commands
+CVE-2026-143425|Moderate|4.6|CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|hwmon: (aquacomputer_d5next) Check maxcollection when probing AQUAERO devices
+CVE-2026-143434|Important|7.1|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:H|not stated|Unknown|Unknown|net: bcmasp: validate minimum RX packet size in bcmasp_rx_poll()
+CVE-2026-143441|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|wifi: mt76: mt7915: publish wcid before MCU add commands
+CVE-2026-143442|Important|8.4|CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|dmaengine: ste_dma40: Fix event group bounds
+CVE-2026-143443|Important|8.4|CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|dmaengine: ste_dma40: Fix logical channel bounds check
+CVE-2026-143444|not stated|not stated|none published|not stated|Unknown|Unknown|SUNRPC: reject a client-side TLS alert record that is not two octets
+CVE-2026-143445|not stated|not stated|none published|not stated|Unknown|Unknown|soc: qcom: pmic_pdcharger_ulog: prevent work requeue during remove
+CVE-2026-143446|not stated|not stated|none published|not stated|Unknown|Unknown|scsi: scsi_debug: Take the zone metadata lock before the data lock
+CVE-2026-143448|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|RDMA/bnxt_re: Validate SRQ max_sge at create time
+CVE-2026-143450|not stated|not stated|none published|not stated|Unknown|Unknown|wifi: ath12k: fix out-of-bounds access on TX stats arrays
+CVE-2026-143451|not stated|not stated|none published|not stated|Unknown|Unknown|PCI/TPH: Validate the firmware Steering Tag response
+CVE-2026-143454|not stated|not stated|none published|not stated|Unknown|Unknown|RDMA/mlx5: Use DEFINE_RAW_FLEX for leftovers flow attributes
+CVE-2026-143455|not stated|not stated|none published|not stated|Unknown|Unknown|thermal: gov_power_allocator: Fix NULL pointer dereference in update_tz()
+CVE-2026-143460|not stated|not stated|none published|not stated|Unknown|Unknown|zloop: fput file after failed zone init
+CVE-2026-143462|not stated|not stated|none published|not stated|Unknown|Unknown|arm64: dts: ti: k3-am62p5-sk: Fix wkup R5F memory region size
+CVE-2026-143463|Important|7.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:H/A:H|not stated|Unknown|Unknown|arm64: dts: ti: k3-am62a7-sk: Fix wkup R5F memory region size
+CVE-2026-143464|Important|7.3|CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:H|not stated|Unknown|Unknown|arm64: dts: ti: k3-am62d2-evm: Fix wkup R5F memory region size
+CVE-2026-143465|Important|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|arm64: dts: mediatek: mt8188-geralt: Enlarge SCP core0 memory region
+CVE-2026-143466|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|ipv6: Remove IPV6_ADDRFORM.
+CVE-2026-143467|Important|8.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|vhost: split out-of-order used ring batches at every wrap
 CVE-2026-143468|not stated|not stated|none published|not stated|Unknown|Unknown|net: usb: lan78xx: let unregister_netdev() stop phylink
 CVE-2026-143470|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|ipvs: avoid stack overflow from recursive connection expiration
 CVE-2026-143471|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|ipvs: fix problems during connection deletion
@@ -320,33 +347,6 @@ CVE-2026-144250|Low|3.1|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N|not stated|
 CVE-2026-144251|Moderate|5.3|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|RabbitMQ Server 4.3.0 before 4.3.6 MQTT Retained Message Store Memory Exhaustion
 CVE-2026-144252|Moderate|6.3|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:N/A:N|not stated|Unknown|Unknown|RabbitMQ Server 3.13.0 before 3.13.19 Shovel Credential Disclosure via Management API
 CVE-2026-144253|Important|7.5|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|RabbitMQ before 3.13.19 Policymaker RCE via federation-management nonmember RPC
-CVE-2026-144254|Moderate|6.6|CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|RabbitMQ 3.13.0 before 3.13.19 Authenticated Administrator RCE via Erlang Distribution Reflection
+CVE-2026-144254|Important|6.6|CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|RabbitMQ 3.13.0 before 3.13.19 Authenticated Administrator RCE via Erlang Distribution Reflection
 CVE-2026-144255|Low|3.1|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|RabbitMQ before 4.2.10 Denial of Service via consistent-hash exchange DLX
 CVE-2026-144275|Moderate|6.2|CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Node.js is vulnerable to proxy credential disclosure via unparsable proxy URLs in ERR_PROXY_INVALID_CONFIG messages
-CVE-2026-144276|Moderate|6.8|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:N/A:N|not stated|Unknown|Unknown|Node.js is vulnerable to a certificate pinning bypass via http.request() with an https.Agent reusing connections or TLS sessions
-CVE-2026-144277|Moderate|6.3|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:N/A:N|not stated|Unknown|Unknown|Node.js is vulnerable to TLS hostname verification bypass via resuming a session from a connection that failed checkServerIdentity
-CVE-2026-144283|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|Node.js is vulnerable to an authorization bypass via HTTPS and HTTP/2 requests dispatched after socket.destroy() in a 'secureConnection' listener
-CVE-2026-144292|Important|not stated|none published|not stated|Unknown|Unknown|DOMPurify SAFE_FOR_TEMPLATES bypass: nested <form> makes a template expression reassemble when sanitized output is reparsed
-CVE-2026-144293|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|websocket-driver: Excessive memory use caused by draft-75/76 buffering
-CVE-2026-144294|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|websocket-driver: Memory exhaustion triggered by client continuing to send message data after the server sent a Close frame
-CVE-2026-144295|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|websocket-driver: Excessive memory use caused by draft-75/76 buffering
-CVE-2026-144302|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|websocket-driver: Memory exhaustion triggered by client continuing to send message data after the server sent a Close frame
-CVE-2026-144303|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|websocket-driver: Server crash triggered by client sending message data in the same TCP chunk as request headers
-CVE-2026-144304|Critical|not stated|none published|not stated|Unknown|Unknown|Certifi: Removal of emSign root cerificate
-CVE-2026-144339|Low|2.5|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|filelock: Read-handle oplock stalls unrelated async tasks on Windows
-CVE-2026-144340|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|filelock: Untrusted lock waits can stall release of private async locks
-CVE-2026-144348|Low|3.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|undici vulnerable to proxy credential disclosure via a shared ProxyAgent headers object
-CVE-2026-144354|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|SQL Server Remote Code Execution Vulnerability
-CVE-2026-144355|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Microsoft SQL Server Information Disclosure Vulnerability
-CVE-2026-144356|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Microsoft SQL Server Information Disclosure Vulnerability
-CVE-2026-144357|Important|7.1|CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|SQL Server Elevation of Privilege Vulnerability
-CVE-2026-144358|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Microsoft SQL Server Information Disclosure Vulnerability
-CVE-2026-144359|Important|8.2|CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Visual Studio Elevation of Privilege Vulnerability
-CVE-2026-144360|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Visual Studio Elevation of Privilege Vulnerability
-CVE-2026-144361|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Visual Studio Elevation of Privilege Vulnerability
-CVE-2026-144362|Important|8.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Visual Studio Remote Code Execution Vulnerability
-CVE-2026-144363|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Windows VBScript Engine Remote Code Execution Vulnerability
-CVE-2026-144364|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Windows App Client for Windows Desktop Information Disclosure Vulnerability
-CVE-2026-144365|Important|6.3|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Windows Hyper-V Information Disclosure Vulnerability
-CVE-2026-144366|Important|5.3|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Windows Hyper-V Information Disclosure Vulnerability
-CVE-2026-144367|Critical|7.5|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Hyper-V Elevation of Privilege Vulnerability

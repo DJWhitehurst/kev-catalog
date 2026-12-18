@@ -1,5 +1,32 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-18T01:48:51Z | part 6 of 9 | 350 of 3040 CVEs | CVE-2026-143030 to CVE-2026-143467
+# Microsoft MSRC 2026-Dec | fetched 2026-12-18T10:49:53Z | part 6 of 10 | 350 of 3354 CVEs | CVE-2026-143000 to CVE-2026-143396
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-143000|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|serial: 8250_lpss: don't divide by 0 above 6.25 Mbaud
+CVE-2026-143002|Moderate|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|misc: vmw_vmci: wait for callbacks in event unsubscribe
+CVE-2026-143003|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|misc: bcm-vk: fix DMA allocation memory leak
+CVE-2026-143005|not stated|not stated|none published|not stated|Unknown|Unknown|iio: sx9310: use the data of the I2C table
+CVE-2026-143006|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|iio: hid-sensors: fix a division by zero
+CVE-2026-143007|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|comedi: ni_660x: don't poll without a DMA channel
+CVE-2026-143009|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|vt: serialise the producers of the flip buffer
+CVE-2026-143010|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|dm-thin: fix data corruption if discard races with regular I/O
+CVE-2026-143011|not stated|not stated|none published|not stated|Unknown|Unknown|dm-raid: fix use-after-free in raid_dtr()
+CVE-2026-143012|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|dm-raid: bound array_position before indexing failed_devices
+CVE-2026-143013|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|dm-integrity: don't recalculate with HMAC because of a dirty bitmap
+CVE-2026-143014|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H/E:U|not stated|Unknown|Unknown|dm-crypt: defer async write submission to write thread
+CVE-2026-143015|not stated|not stated|none published|not stated|Unknown|Unknown|dm-crypt: reject integrity_key_size with non-authenc AEAD ciphers
+CVE-2026-143016|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|dm-cache: fix NULL pointer dereference on open failure
+CVE-2026-143017|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|dm zoned: do not reclaim a random zone into another random zone
+CVE-2026-143018|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|dm zoned: back off when reclaim cannot make progress
+CVE-2026-143019|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|dm snapshot: fix discard writing into the next COW chunk
+CVE-2026-143020|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|dm snapshot: split discards on chunk boundaries
+CVE-2026-143021|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|dm snapshot: fix discard_granularity unit in snapshot_io_hints
+CVE-2026-143022|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|dm persistent data: don't leak bufio buffer if find_leaf fails
+CVE-2026-143023|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|dm persistent data: don't ignore writeback errors
+CVE-2026-143024|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|dm-sysfs: fix misbehavior if kobject_init_and_add fails
+CVE-2026-143025|not stated|not stated|none published|not stated|Unknown|Unknown|dm-pcache: do not advance dirty_tail after backing flush failure
+CVE-2026-143026|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|dm mpath: fix buffer overflow in parse_hw_handler()
+CVE-2026-143027|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|dm cache: reject kcopyd client destory if it setup failed
+CVE-2026-143028|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|dm: fix use-after-free when dm_get_device() widens the open mode
+CVE-2026-143029|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|dm: fix infinite loop in dm_blk_do_report_zones()
 CVE-2026-143030|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|dm: avoid double-dropping the zone reset submission reference
 CVE-2026-143031|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|dm log userspace: drop the device reference on error
 CVE-2026-143032|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|smb: client: don't write back through O_DIRECT handles
@@ -323,30 +350,3 @@ CVE-2026-143391|not stated|not stated|none published|not stated|Unknown|Unknown|
 CVE-2026-143394|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|xfrm: zero-initialise km_event in the replay-notify path
 CVE-2026-143395|not stated|not stated|none published|not stated|Unknown|Unknown|net/9p/usbg: Fix use-after-free on usb9pfs_clear_tx
 CVE-2026-143396|not stated|not stated|none published|not stated|Unknown|Unknown|net/9p/usbg: fix descriptor cleanup use-after-free
-CVE-2026-143397|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|9p: use fc->net_ns for network namespace in RDMA and socket transports
-CVE-2026-143398|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|Input: destroy force-feedback device on input unregistration
-CVE-2026-143399|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|udf: validate vat20->lengthHeader and VAT inode size in udf_load_vat()
-CVE-2026-143400|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|virtio_net: check RX buffer length before DMA sync
-CVE-2026-143401|not stated|not stated|none published|not stated|Unknown|Unknown|net: virtio: validate outer protocol of UDP tunnel GSO packets
-CVE-2026-143419|Low|2.3|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|crypto: omap-des - fix crypto engine cleanup
-CVE-2026-143420|not stated|not stated|none published|not stated|Unknown|Unknown|iommu/arm-smmu-v3-iommufd: Reject unsupported bits in invalidation commands
-CVE-2026-143425|Moderate|4.6|CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|hwmon: (aquacomputer_d5next) Check maxcollection when probing AQUAERO devices
-CVE-2026-143434|Important|7.1|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:H|not stated|Unknown|Unknown|net: bcmasp: validate minimum RX packet size in bcmasp_rx_poll()
-CVE-2026-143441|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|wifi: mt76: mt7915: publish wcid before MCU add commands
-CVE-2026-143442|Important|8.4|CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|dmaengine: ste_dma40: Fix event group bounds
-CVE-2026-143443|Important|8.4|CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|dmaengine: ste_dma40: Fix logical channel bounds check
-CVE-2026-143444|not stated|not stated|none published|not stated|Unknown|Unknown|SUNRPC: reject a client-side TLS alert record that is not two octets
-CVE-2026-143445|not stated|not stated|none published|not stated|Unknown|Unknown|soc: qcom: pmic_pdcharger_ulog: prevent work requeue during remove
-CVE-2026-143446|not stated|not stated|none published|not stated|Unknown|Unknown|scsi: scsi_debug: Take the zone metadata lock before the data lock
-CVE-2026-143448|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|RDMA/bnxt_re: Validate SRQ max_sge at create time
-CVE-2026-143450|not stated|not stated|none published|not stated|Unknown|Unknown|wifi: ath12k: fix out-of-bounds access on TX stats arrays
-CVE-2026-143451|not stated|not stated|none published|not stated|Unknown|Unknown|PCI/TPH: Validate the firmware Steering Tag response
-CVE-2026-143454|not stated|not stated|none published|not stated|Unknown|Unknown|RDMA/mlx5: Use DEFINE_RAW_FLEX for leftovers flow attributes
-CVE-2026-143455|not stated|not stated|none published|not stated|Unknown|Unknown|thermal: gov_power_allocator: Fix NULL pointer dereference in update_tz()
-CVE-2026-143460|not stated|not stated|none published|not stated|Unknown|Unknown|zloop: fput file after failed zone init
-CVE-2026-143462|not stated|not stated|none published|not stated|Unknown|Unknown|arm64: dts: ti: k3-am62p5-sk: Fix wkup R5F memory region size
-CVE-2026-143463|Important|7.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:H/A:H|not stated|Unknown|Unknown|arm64: dts: ti: k3-am62a7-sk: Fix wkup R5F memory region size
-CVE-2026-143464|Important|7.3|CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:H|not stated|Unknown|Unknown|arm64: dts: ti: k3-am62d2-evm: Fix wkup R5F memory region size
-CVE-2026-143465|Important|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|arm64: dts: mediatek: mt8188-geralt: Enlarge SCP core0 memory region
-CVE-2026-143466|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|ipv6: Remove IPV6_ADDRFORM.
-CVE-2026-143467|Important|8.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|vhost: split out-of-order used ring batches at every wrap

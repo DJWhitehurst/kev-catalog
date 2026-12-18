@@ -1,5 +1,32 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-18T01:48:51Z | part 5 of 9 | 350 of 3040 CVEs | CVE-2026-141750 to CVE-2026-143029
+# Microsoft MSRC 2026-Dec | fetched 2026-12-18T10:49:53Z | part 5 of 10 | 350 of 3354 CVEs | CVE-2026-141722 to CVE-2026-142999
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-141722|Critical|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141722: Use after free in Preload.
+CVE-2026-141723|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141723: Improper state validation in Script.
+CVE-2026-141724|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-141724: Use after free
+CVE-2026-141725|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141725: Use after free in Browser.
+CVE-2026-141726|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141726: Out of bounds read in FileSystem.
+CVE-2026-141727|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141727: Use after free in Paint.
+CVE-2026-141728|Critical|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141728: Use after free in Animation.
+CVE-2026-141730|Moderate|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141730: Race condition in V8.
+CVE-2026-141731|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141731: Inappropriate implementation in Network.
+CVE-2026-141732|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141732: Use after free in Skia.
+CVE-2026-141733|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141733: Buffer overflow in V8.
+CVE-2026-141734|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141734: Incomplete cleanup in CacheStorage.
+CVE-2026-141735|Moderate|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141735: Use after free in V8.
+CVE-2026-141736|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141736: Buffer overflow in ANGLE.
+CVE-2026-141737|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141737: Out of bounds read in Skia.
+CVE-2026-141738|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141738: Use after free in ANGLE.
+CVE-2026-141739|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141739: Missing authorization in ServiceWorker.
+CVE-2026-141740|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141740: Incorrect reference resolution in Cache.
+CVE-2026-141741|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141741: Out of bounds write in Tint.
+CVE-2026-141742|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141742: Use after free in Autofill.
+CVE-2026-141743|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141743: Use after free in WebGPU.
+CVE-2026-141744|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141744: Out of bounds read in Video.
+CVE-2026-141745|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141745: Incorrect authorization in StreamsAPI.
+CVE-2026-141746|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141746: Use after free in DOM.
+CVE-2026-141747|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141747: Use after free in Input.
+CVE-2026-141748|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141748: Type confusion in V8.
+CVE-2026-141749|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141749: Type confusion in V8.
 CVE-2026-141750|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141750: Use after free in Services.
 CVE-2026-141752|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-141752: Use after free
 CVE-2026-141754|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141754: Type confusion in V8.
@@ -323,30 +350,3 @@ CVE-2026-142993|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|no
 CVE-2026-142995|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|serial: samsung: put the previous baud clock
 CVE-2026-142996|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|serial: samsung: don't leak the tty on an RX IRQ
 CVE-2026-142999|not stated|not stated|none published|not stated|Unknown|Unknown|serial: core: respect runtime PM when sending x_char
-CVE-2026-143000|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|serial: 8250_lpss: don't divide by 0 above 6.25 Mbaud
-CVE-2026-143002|Moderate|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|misc: vmw_vmci: wait for callbacks in event unsubscribe
-CVE-2026-143003|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|misc: bcm-vk: fix DMA allocation memory leak
-CVE-2026-143005|not stated|not stated|none published|not stated|Unknown|Unknown|iio: sx9310: use the data of the I2C table
-CVE-2026-143006|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|iio: hid-sensors: fix a division by zero
-CVE-2026-143007|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|comedi: ni_660x: don't poll without a DMA channel
-CVE-2026-143009|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|vt: serialise the producers of the flip buffer
-CVE-2026-143010|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|dm-thin: fix data corruption if discard races with regular I/O
-CVE-2026-143011|not stated|not stated|none published|not stated|Unknown|Unknown|dm-raid: fix use-after-free in raid_dtr()
-CVE-2026-143012|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|dm-raid: bound array_position before indexing failed_devices
-CVE-2026-143013|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|dm-integrity: don't recalculate with HMAC because of a dirty bitmap
-CVE-2026-143014|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H/E:U|not stated|Unknown|Unknown|dm-crypt: defer async write submission to write thread
-CVE-2026-143015|not stated|not stated|none published|not stated|Unknown|Unknown|dm-crypt: reject integrity_key_size with non-authenc AEAD ciphers
-CVE-2026-143016|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|dm-cache: fix NULL pointer dereference on open failure
-CVE-2026-143017|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|dm zoned: do not reclaim a random zone into another random zone
-CVE-2026-143018|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|dm zoned: back off when reclaim cannot make progress
-CVE-2026-143019|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|dm snapshot: fix discard writing into the next COW chunk
-CVE-2026-143020|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|dm snapshot: split discards on chunk boundaries
-CVE-2026-143021|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|dm snapshot: fix discard_granularity unit in snapshot_io_hints
-CVE-2026-143022|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|dm persistent data: don't leak bufio buffer if find_leaf fails
-CVE-2026-143023|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|dm persistent data: don't ignore writeback errors
-CVE-2026-143024|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|dm-sysfs: fix misbehavior if kobject_init_and_add fails
-CVE-2026-143025|not stated|not stated|none published|not stated|Unknown|Unknown|dm-pcache: do not advance dirty_tail after backing flush failure
-CVE-2026-143026|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|dm mpath: fix buffer overflow in parse_hw_handler()
-CVE-2026-143027|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|dm cache: reject kcopyd client destory if it setup failed
-CVE-2026-143028|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|dm: fix use-after-free when dm_get_device() widens the open mode
-CVE-2026-143029|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|dm: fix infinite loop in dm_blk_do_report_zones()
