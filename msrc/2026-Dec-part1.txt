@@ -1,4 +1,4 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-17T11:16:50Z | part 1 of 9 | 350 of 3031 CVEs | ADV260002 to CVE-2026-122947
+# Microsoft MSRC 2026-Dec | fetched 2026-12-18T01:48:51Z | part 1 of 9 | 350 of 3040 CVEs | ADV260002 to CVE-2026-122942
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
 ADV260002|None|not stated|none published|Defense in Depth|Unknown|Unknown|Microsoft guidance on email spoofing through Exchange Online inbound connector configurations
 CVE-2026-101291|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Qemu-kvm: websocket server input can grow rawinput without bound, enabling remote dos under backpressure
@@ -17,6 +17,7 @@ CVE-2026-107364|Moderate|6.8|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:N/I:N/A:H|not st
 CVE-2026-107884|Moderate|4.1|CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:N/I:L/A:N|not stated|Unknown|Unknown|In MIT krb5 (aka Kerberos 5) 1.15 through 1.22.x before 1.22.3, a client with administrative privileges in kadmin can bypass the lockdown_keys attribute using the password change protocol.
 CVE-2026-109458|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Parental Controls Elevation of Privilege Vulnerability
 CVE-2026-109470|Important|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Remote Desktop Client Remote Code Execution Vulnerability
+CVE-2026-109489|Critical|8.1|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Microsoft Entra ID Elevation of Privilege Vulnerability
 CVE-2026-110538|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Samba: samba ad low-privilege authenticated ldap access allows modification to internal ldb special dns, which permits a domain takeover
 CVE-2026-110783|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|SIPGO: Unauthenticated remote DoS: ackSend dereferences a nil Call-ID header on an ACK for a completed INVITE transaction
 CVE-2026-111182|Important|8.2|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:N|not stated|Unknown|Unknown|JSON Key Substitution Through Hash Collisions
@@ -41,6 +42,7 @@ CVE-2026-116462|Moderate|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N/E:U|no
 CVE-2026-116709|Critical|7.5|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Windows Hyper-V Remote Code Execution Vulnerability
 CVE-2026-116711|Critical|8.2|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Windows Hyper-V Remote Code Execution Vulnerability
 CVE-2026-116713|Critical|7.2|CVSS:3.1/AV:L/AC:H/PR:H/UI:R/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Hyper-V Elevation of Privilege Vulnerability
+CVE-2026-116716|Critical|8.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Azure AI Foundry Information Disclosure Vulnerability
 CVE-2026-116963|Important|not stated|none published|not stated|Unknown|Unknown|SFTP Root Confinement Bypass via Symlinked Path Components
 CVE-2026-118121|Critical|7.5|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Hyper-V Elevation of Privilege Vulnerability
 CVE-2026-118155|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Microsoft Exchange Server Elevation of Privilege Vulnerability
@@ -78,6 +80,7 @@ CVE-2026-121991|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not st
 CVE-2026-122155|Important|not stated|none published|not stated|Unknown|Unknown|cloud-init: Administrator password disclosure in instance data on OpenStack config drive instances
 CVE-2026-122184|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Desktop Window Manager Elevation of Privilege Vulnerability
 CVE-2026-122185|Important|not stated|none published|Spoofing|No|No|Microsoft QUIC Spoofing Vulnerability
+CVE-2026-122186|Critical|9.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:L/A:N/E:P/RL:O/RC:C|Elevation of Privilege|No|No|Microsoft Dataverse Elevation of Privilege Vulnerability
 CVE-2026-122187|Important|not stated|none published|Spoofing|No|No|Microsoft QUIC Spoofing Vulnerability
 CVE-2026-122195|Important|7.2|CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Microsoft Dynamics 365 On-Premises Remote Code Execution Vulnerability
 CVE-2026-122199|Critical|8.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Windows Routing and Remote Access Service (RRAS) Remote Code Execution Vulnerability
@@ -347,6 +350,3 @@ CVE-2026-122937|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/R
 CVE-2026-122940|Critical|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Microsoft Office Excel Remote Code Execution Vulnerability
 CVE-2026-122941|Important|8.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Windows DNS Remote Code Execution Vulnerability
 CVE-2026-122942|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Push message Routing Service Elevation of Privilege Vulnerability
-CVE-2026-122943|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Storage Management Provider Elevation of Privilege Vulnerability
-CVE-2026-122945|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Microsoft Office Word Remote Code Execution Vulnerability
-CVE-2026-122947|Important|7.8|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Biometric Service Elevation of Privilege Vulnerability

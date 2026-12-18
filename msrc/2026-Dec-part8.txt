@@ -1,5 +1,14 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-17T11:16:50Z | part 8 of 9 | 350 of 3031 CVEs | CVE-2026-144377 to CVE-2026-148024
+# Microsoft MSRC 2026-Dec | fetched 2026-12-18T01:48:51Z | part 8 of 9 | 350 of 3040 CVEs | CVE-2026-144368 to CVE-2026-148014
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-144368|Critical|8.0|CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Hyper-V Elevation of Privilege Vulnerability
+CVE-2026-144369|Critical|8.0|CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Hyper-V Elevation of Privilege Vulnerability
+CVE-2026-144370|Important|7.5|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Windows Hyper-V Remote Code Execution Vulnerability
+CVE-2026-144371|Critical|9.0|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Hyper-V Elevation of Privilege Vulnerability
+CVE-2026-144372|Critical|7.5|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Windows Hyper-V Remote Code Execution Vulnerability
+CVE-2026-144373|Important|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U/RL:O/RC:C|Denial of Service|No|No|Windows Hello Denial of Service Vulnerability
+CVE-2026-144374|Important|6.8|CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Kernel Elevation of Privilege Vulnerability
+CVE-2026-144375|Important|6.1|CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H/E:U/RL:O/RC:C|Tampering|No|No|Windows RNDIS Tampering Vulnerability
+CVE-2026-144376|Important|6.6|CVSS:3.1/AV:P/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Kernel Elevation of Privilege Vulnerability
 CVE-2026-144377|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Microsoft UxTheme Library (uxtheme.dll) Elevation of Privilege Vulnerability
 CVE-2026-144378|Important|7.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|PowerShell Elevation of Privilege Vulnerability
 CVE-2026-144379|Important|6.8|CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Windows Kernel Remote Code Execution Vulnerability
@@ -341,12 +350,3 @@ CVE-2026-148010|Moderate|5.4|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:L|not st
 CVE-2026-148011|Moderate|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-148011: Incorrect authorization in Interstitials in Google Chrome
 CVE-2026-148013|Moderate|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-148013: Incorrect authorization in Bindings in Google Chrome
 CVE-2026-148014|Low|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-148014: Incorrect authorization in Autofill in Google Chrome
-CVE-2026-148015|Low|5.4|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:L|not stated|Unknown|Unknown|Chromium CVE-2026-148015: Race condition in WebAppInstalls in Google Chrome on on Mac
-CVE-2026-148016|Important|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-148016: Uninitialized resource in Skia in Google Chrome
-CVE-2026-148017|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148017: Use after free in Chromecast in Google Chrome
-CVE-2026-148018|Low|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-148018: Privilege elevation in FreezeDriedTabs in Google Chrome
-CVE-2026-148019|Low|5.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-148019: Missing authorization in Autofill in Google Chrome
-CVE-2026-148020|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-148020: Incorrect authorization in Autofill in Google Chrome
-CVE-2026-148021|Low|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-148021: Incorrect authorization in Autofill in Google Chrome
-CVE-2026-148022|Low|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-148022: Improper input validation in Cookies in Google Chrome
-CVE-2026-148024|Important|8.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148024: Security issue

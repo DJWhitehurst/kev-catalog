@@ -1,5 +1,14 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-17T11:16:50Z | part 6 of 9 | 350 of 3031 CVEs | CVE-2026-143043 to CVE-2026-143477
+# Microsoft MSRC 2026-Dec | fetched 2026-12-18T01:48:51Z | part 6 of 9 | 350 of 3040 CVEs | CVE-2026-143030 to CVE-2026-143467
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-143030|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|dm: avoid double-dropping the zone reset submission reference
+CVE-2026-143031|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|dm log userspace: drop the device reference on error
+CVE-2026-143032|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|smb: client: don't write back through O_DIRECT handles
+CVE-2026-143035|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|smb: client: validate descriptor headers before query result allocation
+CVE-2026-143036|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|smb: client: skip NULL channel in __cifs_put_smb_ses()
+CVE-2026-143038|not stated|not stated|none published|not stated|Unknown|Unknown|smb: client: retry writeback on interrupts and allocation failures
+CVE-2026-143040|not stated|not stated|none published|not stated|Unknown|Unknown|smb: client: issue writes from a worker if the task is dying
+CVE-2026-143041|Moderate|8.8|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|smb: client: hold the inode across cifs_oplock_break()
+CVE-2026-143042|Important|8.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|smb: client: hold server ref while queueing reconnect work
 CVE-2026-143043|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|smb: client: fix out-of-bounds read in dfs_parse_target_referral()
 CVE-2026-143044|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|smb: client: fix OOB write when compounding SMB2_IOCTL with encryption
 CVE-2026-143045|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|smb: client: don't block dying tasks waiting for writeback on fsync
@@ -341,12 +350,3 @@ CVE-2026-143464|Important|7.3|CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:H|not s
 CVE-2026-143465|Important|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|arm64: dts: mediatek: mt8188-geralt: Enlarge SCP core0 memory region
 CVE-2026-143466|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|ipv6: Remove IPV6_ADDRFORM.
 CVE-2026-143467|Important|8.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|vhost: split out-of-order used ring batches at every wrap
-CVE-2026-143468|not stated|not stated|none published|not stated|Unknown|Unknown|net: usb: lan78xx: let unregister_netdev() stop phylink
-CVE-2026-143470|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|ipvs: avoid stack overflow from recursive connection expiration
-CVE-2026-143471|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|ipvs: fix problems during connection deletion
-CVE-2026-143472|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|i40e: avoid resetting BQL state when freeing temporary Tx rings in set_ringparam
-CVE-2026-143473|not stated|not stated|none published|not stated|Unknown|Unknown|gpiolib: free the label of lines released after their chip was removed
-CVE-2026-143474|not stated|not stated|none published|not stated|Unknown|Unknown|gpiolib: don't overwrite the entire flags field in gpiod_free_commit()
-CVE-2026-143475|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|accel/rocket: Fix drm_mm UAF on close vs in-flight job
-CVE-2026-143476|not stated|not stated|none published|not stated|Unknown|Unknown|accel/rocket: put IOMMU domain on BO creation failure
-CVE-2026-143477|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|ext4: fix OOB memmove in ext4_xattr_set_entry

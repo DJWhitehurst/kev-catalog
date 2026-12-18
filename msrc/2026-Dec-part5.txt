@@ -1,5 +1,14 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-17T11:16:50Z | part 5 of 9 | 350 of 3031 CVEs | CVE-2026-141764 to CVE-2026-143042
+# Microsoft MSRC 2026-Dec | fetched 2026-12-18T01:48:51Z | part 5 of 9 | 350 of 3040 CVEs | CVE-2026-141750 to CVE-2026-143029
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-141750|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141750: Use after free in Services.
+CVE-2026-141752|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-141752: Use after free
+CVE-2026-141754|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141754: Type confusion in V8.
+CVE-2026-141756|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141756: Privilege elevation in Bindings.
+CVE-2026-141757|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141757: Use after free in Blink.
+CVE-2026-141758|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141758: Use after free in Blink.
+CVE-2026-141759|Moderate|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141759: Buffer overflow in Skia.
+CVE-2026-141760|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141760: Out of bounds write in Loader.
+CVE-2026-141761|Moderate|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141761: Buffer overflow in WebCodecs.
 CVE-2026-141764|Critical|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141764: Out of bounds read in Blink.
 CVE-2026-141765|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-141765: Use after free
 CVE-2026-141766|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141766: Use after free in Network.
@@ -341,12 +350,3 @@ CVE-2026-143026|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|n
 CVE-2026-143027|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|dm cache: reject kcopyd client destory if it setup failed
 CVE-2026-143028|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|dm: fix use-after-free when dm_get_device() widens the open mode
 CVE-2026-143029|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|dm: fix infinite loop in dm_blk_do_report_zones()
-CVE-2026-143030|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|dm: avoid double-dropping the zone reset submission reference
-CVE-2026-143031|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|dm log userspace: drop the device reference on error
-CVE-2026-143032|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|smb: client: don't write back through O_DIRECT handles
-CVE-2026-143035|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|smb: client: validate descriptor headers before query result allocation
-CVE-2026-143036|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|smb: client: skip NULL channel in __cifs_put_smb_ses()
-CVE-2026-143038|not stated|not stated|none published|not stated|Unknown|Unknown|smb: client: retry writeback on interrupts and allocation failures
-CVE-2026-143040|not stated|not stated|none published|not stated|Unknown|Unknown|smb: client: issue writes from a worker if the task is dying
-CVE-2026-143041|Moderate|8.8|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|smb: client: hold the inode across cifs_oplock_break()
-CVE-2026-143042|Important|8.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|smb: client: hold server ref while queueing reconnect work

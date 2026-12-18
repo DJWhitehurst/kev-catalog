@@ -1,5 +1,12 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-17T11:16:50Z | part 4 of 9 | 350 of 3031 CVEs | CVE-2026-134161 to CVE-2026-141761
+# Microsoft MSRC 2026-Dec | fetched 2026-12-18T01:48:51Z | part 4 of 9 | 350 of 3040 CVEs | CVE-2026-134153 to CVE-2026-141749
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-134153|Important|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H/E:U/RL:O/RC:C|Denial of Service|No|No|Windows Secure Socket Tunneling Protocol (SSTP) Denial of Service Vulnerability
+CVE-2026-134154|Important|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Windows Remote Access API Information Disclosure Vulnerability
+CVE-2026-134155|Important|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Windows Remote Access Connection Manager Information Disclosure Vulnerability
+CVE-2026-134156|Important|5.3|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U/RL:O/RC:C|Denial of Service|No|No|Windows App Client for Windows Desktop Denial of Service Vulnerability
+CVE-2026-134157|Important|6.3|CVSS:3.1/AV:P/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Image Acquisition Elevation of Privilege Vulnerability
+CVE-2026-134158|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Routing and Remote Access Service (RRAS) Elevation of Privilege Vulnerability
+CVE-2026-134160|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Storage Spaces Controller Elevation of Privilege Vulnerability
 CVE-2026-134161|Important|5.6|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:N/I:N/A:H/E:U/RL:O/RC:C|Denial of Service|No|No|Windows Hyper-V Denial of Service Vulnerability
 CVE-2026-134162|Important|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Windows IP Routing Management Snapin Information Disclosure Vulnerability
 CVE-2026-134401|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-134401: Improper input validation
@@ -65,6 +72,7 @@ CVE-2026-136450|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N|not s
 CVE-2026-136524|Important|8.2|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Grub2: grub2: incomplete doubly-linked list repair in read_command_list() leaves stale prev after dyncmd removal
 CVE-2026-136557|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows EAPHost Service Elevation of Privilege Vulnerability
 CVE-2026-136558|Important|9.9|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:O/RC:C|Elevation of Privilege|No|No|Microsoft Azure Kubernetes Service Elevation of Privilege Vulnerability
+CVE-2026-136560|Critical|7.4|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:N/A:N/E:P/RL:O/RC:C|Spoofing|No|No|Azure Synapse Spoofing Vulnerability
 CVE-2026-136561|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Microsoft Office SharePoint Remote Code Execution Vulnerability
 CVE-2026-136562|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Microsoft Office SharePoint Remote Code Execution Vulnerability
 CVE-2026-136563|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Visual Studio Elevation of Privilege Vulnerability
@@ -149,6 +157,7 @@ CVE-2026-139924|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/R
 CVE-2026-139925|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Visual Studio Remote Code Execution Vulnerability
 CVE-2026-139926|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Visual Studio Elevation of Privilege Vulnerability
 CVE-2026-139927|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Visual Studio Elevation of Privilege Vulnerability
+CVE-2026-139928|Critical|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N/E:U/RL:O/RC:C|Spoofing|No|No|Microsoft Exchange Online Spoofing Vulnerability
 CVE-2026-139929|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Visual Studio Code Remote Code Execution Vulnerability
 CVE-2026-139930|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Security Feature Bypass|No|No|Visual Studio Code Security Feature Bypass Vulnerability
 CVE-2026-139931|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Visual Studio Code Remote Code Execution Vulnerability
@@ -341,12 +350,3 @@ CVE-2026-141746|Important|not stated|none published|not stated|Unknown|Unknown|C
 CVE-2026-141747|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141747: Use after free in Input.
 CVE-2026-141748|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141748: Type confusion in V8.
 CVE-2026-141749|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141749: Type confusion in V8.
-CVE-2026-141750|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141750: Use after free in Services.
-CVE-2026-141752|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-141752: Use after free
-CVE-2026-141754|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141754: Type confusion in V8.
-CVE-2026-141756|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141756: Privilege elevation in Bindings.
-CVE-2026-141757|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141757: Use after free in Blink.
-CVE-2026-141758|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141758: Use after free in Blink.
-CVE-2026-141759|Moderate|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141759: Buffer overflow in Skia.
-CVE-2026-141760|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141760: Out of bounds write in Loader.
-CVE-2026-141761|Moderate|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141761: Buffer overflow in WebCodecs.

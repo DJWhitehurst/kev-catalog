@@ -1,5 +1,14 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-17T11:16:50Z | part 7 of 9 | 350 of 3031 CVEs | CVE-2026-143478 to CVE-2026-144376
+# Microsoft MSRC 2026-Dec | fetched 2026-12-18T01:48:51Z | part 7 of 9 | 350 of 3040 CVEs | CVE-2026-143468 to CVE-2026-144367
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-143468|not stated|not stated|none published|not stated|Unknown|Unknown|net: usb: lan78xx: let unregister_netdev() stop phylink
+CVE-2026-143470|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|ipvs: avoid stack overflow from recursive connection expiration
+CVE-2026-143471|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|ipvs: fix problems during connection deletion
+CVE-2026-143472|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|i40e: avoid resetting BQL state when freeing temporary Tx rings in set_ringparam
+CVE-2026-143473|not stated|not stated|none published|not stated|Unknown|Unknown|gpiolib: free the label of lines released after their chip was removed
+CVE-2026-143474|not stated|not stated|none published|not stated|Unknown|Unknown|gpiolib: don't overwrite the entire flags field in gpiod_free_commit()
+CVE-2026-143475|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|accel/rocket: Fix drm_mm UAF on close vs in-flight job
+CVE-2026-143476|not stated|not stated|none published|not stated|Unknown|Unknown|accel/rocket: put IOMMU domain on BO creation failure
+CVE-2026-143477|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|ext4: fix OOB memmove in ext4_xattr_set_entry
 CVE-2026-143478|Low|2.5|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|KEYS: Use kfree_sensitive() in keyctl_pkey_e_d_s()
 CVE-2026-143479|Moderate|6.4|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|KEYS: serialise key instantiation against keyctl_chown_key()
 CVE-2026-143480|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|KEYS: Fix userspace buffer overflow in keyctl_pkey_e_d_s()
@@ -341,12 +350,3 @@ CVE-2026-144364|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U/R
 CVE-2026-144365|Important|6.3|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Windows Hyper-V Information Disclosure Vulnerability
 CVE-2026-144366|Important|5.3|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Windows Hyper-V Information Disclosure Vulnerability
 CVE-2026-144367|Critical|7.5|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Hyper-V Elevation of Privilege Vulnerability
-CVE-2026-144368|Critical|8.0|CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Hyper-V Elevation of Privilege Vulnerability
-CVE-2026-144369|Critical|8.0|CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Hyper-V Elevation of Privilege Vulnerability
-CVE-2026-144370|Important|7.5|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Windows Hyper-V Remote Code Execution Vulnerability
-CVE-2026-144371|Critical|9.0|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Hyper-V Elevation of Privilege Vulnerability
-CVE-2026-144372|Critical|7.5|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Windows Hyper-V Remote Code Execution Vulnerability
-CVE-2026-144373|Important|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U/RL:O/RC:C|Denial of Service|No|No|Windows Hello Denial of Service Vulnerability
-CVE-2026-144374|Important|6.8|CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Kernel Elevation of Privilege Vulnerability
-CVE-2026-144375|Important|6.1|CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H/E:U/RL:O/RC:C|Tampering|No|No|Windows RNDIS Tampering Vulnerability
-CVE-2026-144376|Important|6.6|CVSS:3.1/AV:P/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Kernel Elevation of Privilege Vulnerability
