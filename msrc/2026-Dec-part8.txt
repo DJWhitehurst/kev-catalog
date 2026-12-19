@@ -1,4 +1,4 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-18T10:49:53Z | part 8 of 10 | 350 of 3354 CVEs | CVE-2026-144276 to CVE-2026-146107
+# Microsoft MSRC 2026-Dec | fetched 2026-12-19T01:43:44Z | part 8 of 11 | 350 of 3576 CVEs | CVE-2026-144276 to CVE-2026-146107
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
 CVE-2026-144276|Moderate|6.8|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:N/A:N|not stated|Unknown|Unknown|Node.js is vulnerable to a certificate pinning bypass via http.request() with an https.Agent reusing connections or TLS sessions
 CVE-2026-144277|Moderate|6.3|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:N/A:N|not stated|Unknown|Unknown|Node.js is vulnerable to TLS hostname verification bypass via resuming a session from a connection that failed checkServerIdentity
