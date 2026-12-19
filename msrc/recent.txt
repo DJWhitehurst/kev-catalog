@@ -1,4 +1,4 @@
-# Microsoft MSRC flagged CVEs | fetched 2026-12-19T01:43:44Z | months 2026-Dec | 3576 CVEs read, 352 flagged
+# Microsoft MSRC flagged CVEs | fetched 2026-12-19T10:20:57Z | months 2026-Dec | 3763 CVEs read, 375 flagged
 # flagged = Critical severity, OR Exploited:Yes, OR Publicly Disclosed:Yes | 4 exploited | 3 publicly disclosed
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
 CVE-2026-105519|Critical|8.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C|Remote Code Execution|Yes|Yes|Microsoft Internet Information Services Remote Code Execution Vulnerability
@@ -325,6 +325,29 @@ CVE-2026-146029|Critical|9.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N|not st
 CVE-2026-146045|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|nvme: reject a controller type change on reinitialization
 CVE-2026-146174|Critical|9.4|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:H|not stated|Unknown|Unknown|usbip: clear actual_length after a failed receive
 CVE-2026-146213|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|nvmet-tcp: reserve connect header digest and align PDUs
+CVE-2026-147028|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Sandbox escape due to invalid pointer in the Storage: IndexedDB component
+CVE-2026-147030|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Sandbox escape due to use-after-free in the Networking: Cache component
+CVE-2026-147041|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Sandbox escape due to incorrect boundary conditions in the Console component
+CVE-2026-147045|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Privilege escalation in the Graphics: WebRender component
+CVE-2026-147047|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Sandbox escape due to incorrect boundary conditions in the Graphics: WebRender component
+CVE-2026-147055|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Sandbox escape due to invalid pointer in the Storage: IndexedDB component
+CVE-2026-147058|Critical|9.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N|not stated|Unknown|Unknown|Undefined behavior in the JavaScript Engine: JIT component
+CVE-2026-147064|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Sandbox escape due to incorrect boundary conditions in the XPCOM component
+CVE-2026-147065|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Sandbox escape due to use-after-free in the Places component
+CVE-2026-147068|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Sandbox escape due to use-after-free in the IPC component
+CVE-2026-147073|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Sandbox escape in the Safe Browsing component
+CVE-2026-147089|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Sandbox escape in the DOM: Workers component
+CVE-2026-147091|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Sandbox escape due to incorrect boundary conditions in the DLL Services component
+CVE-2026-147098|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Sandbox escape due to incorrect boundary conditions in the Graphics: WebGPU component
+CVE-2026-147099|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Sandbox escape due to incorrect boundary conditions in the Graphics: CanvasWebGL component
+CVE-2026-147105|Critical|9.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Same-origin policy bypass in the Reader Mode component in Firefox for Android
+CVE-2026-147121|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Mitigation bypass in the DOM: Web Authentication component
+CVE-2026-147123|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Mitigation bypass in the DOM: Networking component
+CVE-2026-147124|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Mitigation bypass in the DOM: Web Authentication component
+CVE-2026-147130|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Mitigation bypass in the CSS Parsing and Computation component
+CVE-2026-147131|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Mitigation bypass in the DOM: Core & HTML component
+CVE-2026-147383|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Wasmtime: cranelift spillslot offsets wrap for very large function frames
+CVE-2026-147386|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Wasmtime: cranelift: various jump offsets could overflow at extreme ends of ranges.
 CVE-2026-147502|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|NFS-Ganesha V4.0 through V15.14 Heap Buffer Overflow via NFSACL SETACL xdr_setaclargs
 CVE-2026-147660|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Hickory DNS 0.26.0-beta.1 before 0.26.4 DNSSEC Validation Bypass via Cache Hash Collision
 CVE-2026-147665|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Hickory DNS 0.26.0-beta.1 before 0.26.4 DNSSEC Validation Bypass via DS/DNSKEY Name Mismatch

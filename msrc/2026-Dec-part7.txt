@@ -1,5 +1,22 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-19T01:43:44Z | part 7 of 11 | 350 of 3576 CVEs | CVE-2026-143397 to CVE-2026-144275
+# Microsoft MSRC 2026-Dec | fetched 2026-12-19T10:20:57Z | part 7 of 11 | 350 of 3763 CVEs | CVE-2026-143373 to CVE-2026-143952
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-143373|Moderate|6.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:H/E:U|not stated|Unknown|Unknown|scsi: target: Validate REGISTER AND MOVE TransportID length
+CVE-2026-143374|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H/E:U|not stated|Unknown|Unknown|ptp: unwind partially completed virtual clock creation
+CVE-2026-143375|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|ptp: drain virtual clock sysfs operations before unregistering children
+CVE-2026-143376|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|net: ethernet: mtk_wed: free up rings during detach
+CVE-2026-143377|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|bpf: Drop percpu_counter from the htab element count
+CVE-2026-143378|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|btrfs: zoned: fix double free of bitmaps on clone failure
+CVE-2026-143379|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|btrfs: scrub: fix lost wakeup and hang when cancelling a scrub that is finishing
+CVE-2026-143382|Moderate|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|seg6: fix transport header for inner IPv4 with IP options
+CVE-2026-143383|not stated|not stated|none published|not stated|Unknown|Unknown|wifi: ath12k: set MSDU payload correctly
+CVE-2026-143384|not stated|not stated|none published|not stated|Unknown|Unknown|wifi: ath12k: fix IRQ disable imbalance in AHB ext interrupt handler
+CVE-2026-143385|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|9p: fall back to the normal open path for non-regular files
+CVE-2026-143387|not stated|not stated|none published|not stated|Unknown|Unknown|scsi: scsi_debug: Drain target cleanup before module exit
+CVE-2026-143390|not stated|not stated|none published|not stated|Unknown|Unknown|wifi: ath12k: Fix failure to create ath12k_dp_peer on MLO reconnect
+CVE-2026-143391|not stated|not stated|none published|not stated|Unknown|Unknown|fsnotify: preserve 64-bit pre-content ranges
+CVE-2026-143394|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|xfrm: zero-initialise km_event in the replay-notify path
+CVE-2026-143395|not stated|not stated|none published|not stated|Unknown|Unknown|net/9p/usbg: Fix use-after-free on usb9pfs_clear_tx
+CVE-2026-143396|not stated|not stated|none published|not stated|Unknown|Unknown|net/9p/usbg: fix descriptor cleanup use-after-free
 CVE-2026-143397|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|9p: use fc->net_ns for network namespace in RDMA and socket transports
 CVE-2026-143398|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|Input: destroy force-feedback device on input unregistration
 CVE-2026-143399|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|udf: validate vat20->lengthHeader and VAT inode size in udf_load_vat()
@@ -329,24 +346,7 @@ CVE-2026-143941|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not s
 CVE-2026-143942|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Node.js is vulnerable to mTLS client identity impersonation via TLS 1.2 renegotiation leaving socket.authorized set
 CVE-2026-143943|Moderate|7.4|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Node.js is vulnerable to TLS server identity spoofing via a bracketed IPv6 hostname matched against DNS SANs
 CVE-2026-143947|Moderate|6.8|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Node.js is vulnerable to an mTLS authorization bypass via external TLS session cache resumption across SNI contexts
-CVE-2026-143948|Moderate|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Node.js is vulnerable to a denial of service via a PEM public key with encryption headers that makes crypto prompt for a pass phrase
+CVE-2026-143948|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Node.js is vulnerable to a denial of service via a PEM public key with encryption headers that makes crypto prompt for a pass phrase
 CVE-2026-143949|Moderate|4.8|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N|not stated|Unknown|Unknown|Node.js is vulnerable to a net.Server blockList bypass via transferring the server to a Worker
 CVE-2026-143951|Important|8.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Dbus: dbus: privilege escalation via forged replies in libdbus
 CVE-2026-143952|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Dbus: dbus: dbus-daemon denial of service via forged replies
-CVE-2026-144234|Moderate|6.8|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|RabbitMQ Server 4.4.0 CSRF in Management API via text/plain Requests
-CVE-2026-144235|Low|3.1|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|RabbitMQ Server from 4.4.0 before 4.4.1 Topic Authorization Bypass via Dead Letter Exchange
-CVE-2026-144236|Moderate|4.3|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|RabbitMQ Server 4.4.0 before 4.4.1 AMQP 1.0 Denial of Service via Modified Outcome
-CVE-2026-144237|Important|7.1|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:L/I:H/A:N|not stated|Unknown|Unknown|RabbitMQ Server 4.4.0 LDAP Backend Authorization Bypass via Unescaped Regex Variables
-CVE-2026-144239|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|RabbitMQ Server 4.3.0 before 4.3.7 Memory DoS via Incomplete AMQP 0-9-1 Messages
-CVE-2026-144240|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|RabbitMQ amqp10_client 4.3.0 before 4.3.7 SASL Credential Exposure in Crash Dumps
-CVE-2026-144246|Moderate|7.7|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:N/I:N/A:H|not stated|Unknown|Unknown|RabbitMQ from 4.3.0 before 4.3.7 Denial of Service via AMQP Message Conversion
-CVE-2026-144247|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|RabbitMQ Server 4.3.0 before 4.3.7 LDAP Log Amplification via Format String
-CVE-2026-144248|Moderate|6.3|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:N/A:N|not stated|Unknown|Unknown|RabbitMQ Server 4.3.0 before 4.3.6 STOMP Insufficient Session Expiration
-CVE-2026-144249|Low|3.1|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|RabbitMQ Server 4.3.0 before 4.3.6 Vhost and Stream Enumeration via Stream Publisher API
-CVE-2026-144250|Low|3.1|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|RabbitMQ Server 4.3.0 before 4.3.6 Vhost Existence Disclosure via Stream Consumers Endpoint
-CVE-2026-144251|Moderate|5.3|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|RabbitMQ Server 4.3.0 before 4.3.6 MQTT Retained Message Store Memory Exhaustion
-CVE-2026-144252|Moderate|6.3|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:N/A:N|not stated|Unknown|Unknown|RabbitMQ Server 3.13.0 before 3.13.19 Shovel Credential Disclosure via Management API
-CVE-2026-144253|Important|7.5|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|RabbitMQ before 3.13.19 Policymaker RCE via federation-management nonmember RPC
-CVE-2026-144254|Important|6.6|CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|RabbitMQ 3.13.0 before 3.13.19 Authenticated Administrator RCE via Erlang Distribution Reflection
-CVE-2026-144255|Low|3.1|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|RabbitMQ before 4.2.10 Denial of Service via consistent-hash exchange DLX
-CVE-2026-144275|Moderate|6.2|CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Node.js is vulnerable to proxy credential disclosure via unparsable proxy URLs in ERR_PROXY_INVALID_CONFIG messages

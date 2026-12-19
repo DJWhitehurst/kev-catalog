@@ -1,5 +1,22 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-19T01:43:44Z | part 6 of 11 | 350 of 3576 CVEs | CVE-2026-143000 to CVE-2026-143396
+# Microsoft MSRC 2026-Dec | fetched 2026-12-19T10:20:57Z | part 6 of 11 | 350 of 3763 CVEs | CVE-2026-142980 to CVE-2026-143372
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-142980|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|usb: dwc3: gadget: Track a timed out End Transfer
+CVE-2026-142981|Low|3.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L/E:U|not stated|Unknown|Unknown|usb: dwc3: gadget: Reset endpoint flags on controller start
+CVE-2026-142982|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|usb: dwc3: gadget: Reject requests to a disabled endpoint
+CVE-2026-142983|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|usb: dwc3: gadget: Recover from End Transfer timeout
+CVE-2026-142984|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|usb: gadget: u_serial: pin ports while TTYs are installed
+CVE-2026-142985|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|usb: gadget: u_serial: fix NULL deref in gs_close() after failed open
+CVE-2026-142986|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|usb: gadget: f_midi: fix UAF race during IN request handling
+CVE-2026-142987|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|usb: gadget: f_mass_storage: take filesem in nofua store to fix backing-file UAF
+CVE-2026-142988|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|usb: xhci: disable the correct slot on alloc_dev failure
+CVE-2026-142989|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|usb: typec: ucsi: Set ucsi->connector before enabling notifications
+CVE-2026-142990|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|usb: usbtest: prevent divide by zero in simple_io() with zero length
+CVE-2026-142991|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|usb: typec: nb7vpq904m: Set client data in probe to avoid crash on remove
+CVE-2026-142992|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|USB: serial: oti6858: fix the teardown order in close
+CVE-2026-142993|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|USB: serial: garmin_gps: fix deadlock on reset request
+CVE-2026-142995|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|serial: samsung: put the previous baud clock
+CVE-2026-142996|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|serial: samsung: don't leak the tty on an RX IRQ
+CVE-2026-142999|not stated|not stated|none published|not stated|Unknown|Unknown|serial: core: respect runtime PM when sending x_char
 CVE-2026-143000|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|serial: 8250_lpss: don't divide by 0 above 6.25 Mbaud
 CVE-2026-143002|Moderate|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|misc: vmw_vmci: wait for callbacks in event unsubscribe
 CVE-2026-143003|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|misc: bcm-vk: fix DMA allocation memory leak
@@ -333,20 +350,3 @@ CVE-2026-143368|Moderate|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:U|no
 CVE-2026-143370|not stated|not stated|none published|not stated|Unknown|Unknown|ALSA: memalloc: Free the new pages when WC DMA mapping fails
 CVE-2026-143371|not stated|not stated|none published|not stated|Unknown|Unknown|net: ipa: Fix double free of the interrupt structure on config error
 CVE-2026-143372|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|tipc: reject attaching bearer of different media to the same occupied device
-CVE-2026-143373|Moderate|6.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:H/E:U|not stated|Unknown|Unknown|scsi: target: Validate REGISTER AND MOVE TransportID length
-CVE-2026-143374|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H/E:U|not stated|Unknown|Unknown|ptp: unwind partially completed virtual clock creation
-CVE-2026-143375|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|ptp: drain virtual clock sysfs operations before unregistering children
-CVE-2026-143376|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|net: ethernet: mtk_wed: free up rings during detach
-CVE-2026-143377|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|bpf: Drop percpu_counter from the htab element count
-CVE-2026-143378|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|btrfs: zoned: fix double free of bitmaps on clone failure
-CVE-2026-143379|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|btrfs: scrub: fix lost wakeup and hang when cancelling a scrub that is finishing
-CVE-2026-143382|Moderate|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|seg6: fix transport header for inner IPv4 with IP options
-CVE-2026-143383|not stated|not stated|none published|not stated|Unknown|Unknown|wifi: ath12k: set MSDU payload correctly
-CVE-2026-143384|not stated|not stated|none published|not stated|Unknown|Unknown|wifi: ath12k: fix IRQ disable imbalance in AHB ext interrupt handler
-CVE-2026-143385|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|9p: fall back to the normal open path for non-regular files
-CVE-2026-143387|not stated|not stated|none published|not stated|Unknown|Unknown|scsi: scsi_debug: Drain target cleanup before module exit
-CVE-2026-143390|not stated|not stated|none published|not stated|Unknown|Unknown|wifi: ath12k: Fix failure to create ath12k_dp_peer on MLO reconnect
-CVE-2026-143391|not stated|not stated|none published|not stated|Unknown|Unknown|fsnotify: preserve 64-bit pre-content ranges
-CVE-2026-143394|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|xfrm: zero-initialise km_event in the replay-notify path
-CVE-2026-143395|not stated|not stated|none published|not stated|Unknown|Unknown|net/9p/usbg: Fix use-after-free on usb9pfs_clear_tx
-CVE-2026-143396|not stated|not stated|none published|not stated|Unknown|Unknown|net/9p/usbg: fix descriptor cleanup use-after-free

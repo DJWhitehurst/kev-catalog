@@ -1,5 +1,22 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-19T01:43:44Z | part 8 of 11 | 350 of 3576 CVEs | CVE-2026-144276 to CVE-2026-146107
+# Microsoft MSRC 2026-Dec | fetched 2026-12-19T10:20:57Z | part 8 of 11 | 350 of 3763 CVEs | CVE-2026-144234 to CVE-2026-146086
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-144234|Moderate|6.8|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|RabbitMQ Server 4.4.0 CSRF in Management API via text/plain Requests
+CVE-2026-144235|Low|3.1|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|RabbitMQ Server from 4.4.0 before 4.4.1 Topic Authorization Bypass via Dead Letter Exchange
+CVE-2026-144236|Moderate|4.3|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|RabbitMQ Server 4.4.0 before 4.4.1 AMQP 1.0 Denial of Service via Modified Outcome
+CVE-2026-144237|Important|7.1|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:L/I:H/A:N|not stated|Unknown|Unknown|RabbitMQ Server 4.4.0 LDAP Backend Authorization Bypass via Unescaped Regex Variables
+CVE-2026-144239|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|RabbitMQ Server 4.3.0 before 4.3.7 Memory DoS via Incomplete AMQP 0-9-1 Messages
+CVE-2026-144240|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|RabbitMQ amqp10_client 4.3.0 before 4.3.7 SASL Credential Exposure in Crash Dumps
+CVE-2026-144246|Moderate|7.7|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:N/I:N/A:H|not stated|Unknown|Unknown|RabbitMQ from 4.3.0 before 4.3.7 Denial of Service via AMQP Message Conversion
+CVE-2026-144247|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|RabbitMQ Server 4.3.0 before 4.3.7 LDAP Log Amplification via Format String
+CVE-2026-144248|Moderate|6.3|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:N/A:N|not stated|Unknown|Unknown|RabbitMQ Server 4.3.0 before 4.3.6 STOMP Insufficient Session Expiration
+CVE-2026-144249|Low|3.1|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|RabbitMQ Server 4.3.0 before 4.3.6 Vhost and Stream Enumeration via Stream Publisher API
+CVE-2026-144250|Low|3.1|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|RabbitMQ Server 4.3.0 before 4.3.6 Vhost Existence Disclosure via Stream Consumers Endpoint
+CVE-2026-144251|Moderate|5.3|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|RabbitMQ Server 4.3.0 before 4.3.6 MQTT Retained Message Store Memory Exhaustion
+CVE-2026-144252|Moderate|6.3|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:N/A:N|not stated|Unknown|Unknown|RabbitMQ Server 3.13.0 before 3.13.19 Shovel Credential Disclosure via Management API
+CVE-2026-144253|Important|7.5|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|RabbitMQ before 3.13.19 Policymaker RCE via federation-management nonmember RPC
+CVE-2026-144254|Important|6.6|CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|RabbitMQ 3.13.0 before 3.13.19 Authenticated Administrator RCE via Erlang Distribution Reflection
+CVE-2026-144255|Low|3.1|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|RabbitMQ before 4.2.10 Denial of Service via consistent-hash exchange DLX
+CVE-2026-144275|Moderate|6.2|CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Node.js is vulnerable to proxy credential disclosure via unparsable proxy URLs in ERR_PROXY_INVALID_CONFIG messages
 CVE-2026-144276|Moderate|6.8|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:N/A:N|not stated|Unknown|Unknown|Node.js is vulnerable to a certificate pinning bypass via http.request() with an https.Agent reusing connections or TLS sessions
 CVE-2026-144277|Moderate|6.3|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:N/A:N|not stated|Unknown|Unknown|Node.js is vulnerable to TLS hostname verification bypass via resuming a session from a connection that failed checkServerIdentity
 CVE-2026-144283|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|Node.js is vulnerable to an authorization bypass via HTTPS and HTTP/2 requests dispatched after socket.destroy() in a 'secureConnection' listener
@@ -62,6 +79,8 @@ CVE-2026-145181|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not st
 CVE-2026-145193|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|Mozilla Bleach through 6.4.0 ReDoS via linkify() URL_RE
 CVE-2026-145194|Low|4.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:L/I:L/A:N|not stated|Unknown|Unknown|Mozilla Bleach through 6.4.0 URI Scheme Sanitization Bypass via Object Data Attribute
 CVE-2026-145195|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Gstreamer1: gstreamer: null pointer dereference when parsing rtsp authentication challenges without parameters
+CVE-2026-145198|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Gstreamer1: gstreamer: denial of service through crafted mikey security policy data in sdp key management attributes
+CVE-2026-145199|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Gstreamer1: gstreamer: uncontrolled recursion in caps/value and flv amf metadata parsing leading to stack exhaustion
 CVE-2026-145261|Important|7.5|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Windows Storage Port Driver Remote Code Execution Vulnerability
 CVE-2026-145262|Important|2.1|CVSS:3.1/AV:P/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Windows Point of Service Information Disclosure Vulnerability
 CVE-2026-145263|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows USB Driver Elevation of Privilege Vulnerability
@@ -202,11 +221,11 @@ CVE-2026-145919|Important|8.1|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N|not s
 CVE-2026-145920|not stated|not stated|none published|not stated|Unknown|Unknown|gve: Block invalid ring sizes when device options are 0
 CVE-2026-145921|Moderate|6.4|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|gve: Fix race between stats query and queue reconfig
 CVE-2026-145922|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|mm/page_alloc: retry allocations that raced with a zonelist rebuild
-CVE-2026-145923|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|xen/events: take xenbus device reference for events
+CVE-2026-145923|Moderate|9.3|CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|xen/events: take xenbus device reference for events
 CVE-2026-145924|Important|8.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|xen/pciback: fix config space access validation
-CVE-2026-145925|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H/E:U|not stated|Unknown|Unknown|xen-netback: serialise multicast filter list updates across queues
+CVE-2026-145925|Moderate|8.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|xen-netback: serialise multicast filter list updates across queues
 CVE-2026-145926|Moderate|6.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|xen-netback: reset the hash configuration when the control ring goes away
-CVE-2026-145927|Moderate|6.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|xen/blkback: avoid freeing xenbus-device before end of use
+CVE-2026-145927|Moderate|8.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|xen/blkback: avoid freeing xenbus-device before end of use
 CVE-2026-145928|Moderate|6.1|CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H/E:U|not stated|Unknown|Unknown|fbdev: smscufx: allocate the size advertised in smem_len
 CVE-2026-145929|not stated|not stated|none published|not stated|Unknown|Unknown|KVM: arm64: Validate the offset to the mem access descriptor
 CVE-2026-145930|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|tls: set the copy cursor before cloning plaintext
@@ -269,6 +288,7 @@ CVE-2026-146006|Low|3.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L/E:U|not sta
 CVE-2026-146007|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|mptcp: leave an orphan's DATA_FIN to the worker
 CVE-2026-146008|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|mptcp: initialize drop_req in subflow_init_req()
 CVE-2026-146009|Low|3.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N/E:U|not stated|Unknown|Unknown|mptcp: gate diag sequence counters on CAP_NET_ADMIN
+CVE-2026-146010|Important|8.2|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:H|not stated|Unknown|Unknown|mptcp: fix dummy mapping of overlapping segments
 CVE-2026-146011|Low|3.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L/E:U|not stated|Unknown|Unknown|mptcp: drain the queues of a listen() that fails
 CVE-2026-146012|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L/E:U|not stated|Unknown|Unknown|mptcp: don't send a FIN before the pending data on fallback
 CVE-2026-146013|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|mptcp: don't leak an orphan when the PM closes its last subflow
@@ -330,23 +350,3 @@ CVE-2026-146082|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not s
 CVE-2026-146083|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|net: don't leave napi->timer queued when deleting a napi
 CVE-2026-146084|not stated|not stated|none published|not stated|Unknown|Unknown|pfcp: drop packets until the device is initialised
 CVE-2026-146086|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L/E:U|not stated|Unknown|Unknown|net: keep skbs that carry a socket out of gro_cells gro
-CVE-2026-146087|Moderate|4.3|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L/E:U|not stated|Unknown|Unknown|net/mlx5e: TC, use the owner eswitch for encap neigh updates
-CVE-2026-146088|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|xsk: parse Tx batches in packet units for all shared-UMEM pools
-CVE-2026-146089|Low|3.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N/E:U|not stated|Unknown|Unknown|genetlink: Reject joining multicast groups no family owns
-CVE-2026-146090|Moderate|4.3|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L/E:U|not stated|Unknown|Unknown|tipc: free the tunnel packets when failover tunnelling stops early
-CVE-2026-146091|not stated|not stated|none published|not stated|Unknown|Unknown|vlan: drop the promisc/allmulti references on the real device on delete
-CVE-2026-146092|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|sctp: keep the port of a bound socket when adding an address fails
-CVE-2026-146093|Low|3.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L/E:U|not stated|Unknown|Unknown|net/mlx5e: TC, Fix parse_attr leak on branch attr alloc failure
-CVE-2026-146095|Low|3.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L/E:U|not stated|Unknown|Unknown|iomap: disable I/O polling when direct I/O must wait
-CVE-2026-146096|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|net/mlx5: HWS, fix action STE double free on rule update
-CVE-2026-146097|not stated|not stated|none published|not stated|Unknown|Unknown|ALSA: FCP: avoid leaking uninitialized heap memory in fcp_ioctl_cmd()
-CVE-2026-146098|not stated|not stated|none published|not stated|Unknown|Unknown|bpf: Prevent reopening BPF token inodes
-CVE-2026-146099|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|watchdog: arm_smc_wdt: Set .owner = THIS_MODULE in watchdog_ops
-CVE-2026-146100|not stated|not stated|none published|not stated|Unknown|Unknown|netfilter: nf_tables: only disable tables on a dormant transition
-CVE-2026-146101|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H/E:U|not stated|Unknown|Unknown|netfilter: conntrack: limit master chain depth
-CVE-2026-146102|Moderate|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|netfilter: nft_synproxy: only handle pure SYN and ACK packets
-CVE-2026-146103|Low|2.3|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:L/I:N/A:N/E:U|not stated|Unknown|Unknown|nvme-fc: initialize result on transport failure
-CVE-2026-146104|not stated|not stated|none published|not stated|Unknown|Unknown|drm/panthor: Fix NULL pointer dereference in sync signal cleanup
-CVE-2026-146105|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|nvme-auth: validate DH value length when reusing a group
-CVE-2026-146106|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|nvme-tcp: fix use of a released socket in nvme_tcp_poll()
-CVE-2026-146107|Important|8.8|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|nvmet-fc: put queue ref after FCP IOD cleanup

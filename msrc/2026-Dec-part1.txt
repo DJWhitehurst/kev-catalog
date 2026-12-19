@@ -1,14 +1,24 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-19T01:43:44Z | part 1 of 11 | 350 of 3576 CVEs | ADV260002 to CVE-2026-122910
+# Microsoft MSRC 2026-Dec | fetched 2026-12-19T10:20:57Z | part 1 of 11 | 350 of 3763 CVEs | ADV260002 to CVE-2026-122897
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
 ADV260002|None|not stated|none published|Defense in Depth|Unknown|Unknown|Microsoft guidance on email spoofing through Exchange Online inbound connector configurations
 CVE-2023-54428|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Graphviz before 16.1.1 Use-After-Free via flat_reorder in makeflatedge
 CVE-2024-8928|Important|not stated|none published|not stated|Unknown|Unknown|Temporary files left behind by aborted requests can fill the disk
+CVE-2025-71482|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Graphviz before 14.1.3 Uncontrolled Recursion via dfs_cutval in ns.c
 CVE-2025-71483|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Graphviz before 14.1.3 Heap Out-of-Bounds Write via agstrcanon_bytes
 CVE-2025-71484|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Graphviz through 16.1.3 Heap Out-of-Bounds Write in TB_balance
+CVE-2025-71485|Moderate|6.1|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:H|not stated|Unknown|Unknown|Graphviz before 16.1.2 Heap Out-of-Bounds Read in reallyroutespline
+CVE-2025-71486|Moderate|6.1|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:H|not stated|Unknown|Unknown|Graphviz before 16.1.1 Heap Out-of-Bounds Read in checkpath via Degenerate Routing Boxes
 CVE-2025-71488|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Graphviz before 16.1.1 Use-After-Free via flat_limits in dot Flat Edge Processing
+CVE-2025-71489|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Graphviz before 16.1.3 NULL Pointer Dereference via flat_edges Rank 0 Loop
 CVE-2025-71490|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Graphviz before 14.1.4 Use-After-Free via dot_concentrate Failure in dot_position
+CVE-2025-71491|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Graphviz before 16.1.1 Integer Overflow via tree_adjust in Network Simplex
+CVE-2025-71492|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Graphviz before 16.1.1 NULL Pointer Dereference via set_ycoords Empty Rank
 CVE-2025-71493|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Graphviz through 16.1.3 Use-After-Free via collapse_sets in dotgen
+CVE-2025-71494|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Graphviz before 16.1.2 NULL Pointer Dereference via build_ranks
+CVE-2025-71495|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Graphviz before 16.1.1 NULL Pointer Dereference via straight_len
 CVE-2025-71496|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Graphviz before 16.1.1 Heap Buffer Overflow via deriveClusters in attachPos
+CVE-2025-71497|Moderate|6.1|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:H|not stated|Unknown|Unknown|Graphviz before 16.1.2 Heap-based Out-of-Bounds Read via init_bb_node
+CVE-2025-71498|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Graphviz before 16.1.2 NULL Pointer Dereference via conc_slope
 CVE-2025-71499|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Graphviz before 16.1.1 Heap-based Buffer Overflow via make_aux_edge
 CVE-2025-71500|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Graphviz before 16.1.1 Heap-based Buffer Overflow via make_new_monotone_poly
 CVE-2025-71501|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Graphviz through 16.1.3 Heap-based Buffer Overflow via make_new_monotone_poly
@@ -64,6 +74,7 @@ CVE-2026-118380|Moderate|4.7|CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:C/C:L/I:L/A:N|not st
 CVE-2026-118469|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|389-ds-base: 389-ds-base: vlv byindex request with negative beforecount triggers integer underflow and oversized memory allocation
 CVE-2026-118472|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|389-ds-base: 389-ds-base: vlv byvalue request with incompatible sort ordering rule triggers null pointer dereference
 CVE-2026-118474|Moderate|4.3|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|389-ds-base: 389-ds-base: simple paged results control estimate discloses access-controlled and out-of-scope entry counts
+CVE-2026-118490|Moderate|4.3|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|Qemu-kvm: missing short ethernet frame padding in network backends
 CVE-2026-118580|Critical|9.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Apache Tomcat: LockOutRealm bypass via leading and/or trailing space
 CVE-2026-118738|Important|not stated|none published|Spoofing|No|No|.NET Spoofing Vulnerability
 CVE-2026-118743|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Microsoft Copilot Elevation of Privilege Vulnerability
@@ -339,14 +350,3 @@ CVE-2026-122892|Important|6.6|CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H/E:U/R
 CVE-2026-122894|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Application Virtualization Elevation of Privilege Vulnerability
 CVE-2026-122896|Important|6.8|CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows NFC Class Extension Elevation of Privilege Vulnerability
 CVE-2026-122897|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Kernel Elevation of Privilege Vulnerability
-CVE-2026-122898|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Application Information Services Elevation of Privilege Vulnerability
-CVE-2026-122899|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Microsoft Windows Search Component Remote Code Execution Vulnerability
-CVE-2026-122901|Important|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Windows Local Security Authority Subsystem Service (LSASS) Information Disclosure Vulnerability
-CVE-2026-122902|Important|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Windows Overlay Filter Information Disclosure Vulnerability
-CVE-2026-122903|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows EAPHost Service Elevation of Privilege Vulnerability
-CVE-2026-122904|Important|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|HTTP.sys Information Disclosure Vulnerability
-CVE-2026-122905|Important|7.1|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:H/A:N/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Microsoft Office SharePoint Elevation of Privilege Vulnerability
-CVE-2026-122906|Important|7.5|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows EAP-TTLS Elevation of Privilege Vulnerability
-CVE-2026-122907|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Windows Shell Remote Code Execution Vulnerability
-CVE-2026-122908|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Fast FAT Driver Elevation of Privilege Vulnerability
-CVE-2026-122910|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Biometric Service Elevation of Privilege Vulnerability

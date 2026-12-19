@@ -1,5 +1,18 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-19T01:43:44Z | part 4 of 11 | 350 of 3576 CVEs | CVE-2026-134119 to CVE-2026-141721
+# Microsoft MSRC 2026-Dec | fetched 2026-12-19T10:20:57Z | part 4 of 11 | 350 of 3763 CVEs | CVE-2026-134105 to CVE-2026-141707
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-134105|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|SQL Server Elevation of Privilege Vulnerability
+CVE-2026-134107|Important|7.5|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|SQL Server Remote Code Execution Vulnerability
+CVE-2026-134108|Important|7.7|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Microsoft SQL Server Information Disclosure Vulnerability
+CVE-2026-134109|Important|8.0|CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|SQL Server Elevation of Privilege Vulnerability
+CVE-2026-134110|Important|7.1|CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|SQL Server Elevation of Privilege Vulnerability
+CVE-2026-134111|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Azure SQL Database Information Disclosure Vulnerability
+CVE-2026-134112|Important|5.7|CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|SQL Server Information Disclosure Vulnerability
+CVE-2026-134113|Important|7.5|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Microsoft SQL Server Remote Code Execution Vulnerability
+CVE-2026-134114|Important|7.5|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|SQL Server Elevation of Privilege Vulnerability
+CVE-2026-134115|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|SQL Server Remote Code Execution Vulnerability
+CVE-2026-134116|Important|6.4|CVSS:3.1/AV:N/AC:H/PR:H/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|SQL Server Elevation of Privilege Vulnerability
+CVE-2026-134117|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|SQL Server Information Disclosure Vulnerability
+CVE-2026-134118|Important|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:N/E:U/RL:O/RC:C|Tampering|No|No|SQL Server Tampering Vulnerability
 CVE-2026-134119|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Azure SQL Database Information Disclosure Vulnerability
 CVE-2026-134120|Important|5.3|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U/RL:O/RC:C|Denial of Service|No|No|Azure SQL Database Denial of Service Vulnerability
 CVE-2026-134121|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|SQL Server Remote Code Execution Vulnerability
@@ -115,13 +128,14 @@ CVE-2026-136580|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:U/R
 CVE-2026-136581|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U/RL:O/RC:C|Denial of Service|No|No|ASP.NET Core Denial of Service Vulnerability
 CVE-2026-136582|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Installer Elevation of Privilege Vulnerability
 CVE-2026-136767|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Apache Tomcat: HTTP request smuggling due to processing of bare LF
-CVE-2026-136824|not stated|not stated|none published|not stated|Unknown|Unknown|Apache Tomcat: WebSocket permessage-deflate LZ77 window de-sync
+CVE-2026-136824|not stated|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Apache Tomcat: WebSocket permessage-deflate LZ77 window de-sync
 CVE-2026-136989|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Apache Tomcat: HTTP/2 stream close during async processing can lead to request/response mix-up
 CVE-2026-137016|Important|not stated|none published|not stated|Unknown|Unknown|RabbitMQ Web STOMP: compressed pre-authentication messages exhaust broker memory
 CVE-2026-137115|Critical|9.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|Apache Tomcat: AsyncContext.dispatch() connection leak
 CVE-2026-137154|Moderate|5.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Possible denial of service with tcp-connection-limit
 CVE-2026-137193|Low|3.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|protobufjs: Malformed protobuf input can be decoded across field and message boundaries
 CVE-2026-137194|Moderate|not stated|none published|not stated|Unknown|Unknown|protobufjs: Unbounded recursion in Any.fromObject conversion
+CVE-2026-137201|Moderate|6.2|CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|node-semver has Regular Expression Denial of Service (ReDoS) in range parsing
 CVE-2026-137204|Important|5.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Windows Message Queuing Information Disclosure Vulnerability
 CVE-2026-137205|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Windows Client for NFS Information Disclosure Vulnerability
 CVE-2026-137206|Important|6.8|CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows RNDIS Elevation of Privilege Vulnerability
@@ -336,17 +350,3 @@ CVE-2026-141704|Important|not stated|none published|not stated|Unknown|Unknown|C
 CVE-2026-141705|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141705: Use after free in Selection.
 CVE-2026-141706|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141706: Information leak in Skia.
 CVE-2026-141707|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141707: Use after free in Blink AI.
-CVE-2026-141708|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141708: Use after free in Encrypted.
-CVE-2026-141709|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141709: Use after free in Inline.
-CVE-2026-141710|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141710: Use after free in SurfaceCapture.
-CVE-2026-141711|Critical|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141711: Use after free in Navigation.
-CVE-2026-141712|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141712: Use after free in Accessibility.
-CVE-2026-141713|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141713: Improper resource exposure in Focus.
-CVE-2026-141714|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141714: Use after free in FedCM.
-CVE-2026-141715|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141715: Type confusion in Bindings.
-CVE-2026-141716|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141716: Memory corruption in V8.
-CVE-2026-141717|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-141717: Use after free
-CVE-2026-141718|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141718: Use after free in ServiceWorker.
-CVE-2026-141719|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141719: Use after free in Browser.
-CVE-2026-141720|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141720: Use after free in Media.
-CVE-2026-141721|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141721: Use after free in Loader.

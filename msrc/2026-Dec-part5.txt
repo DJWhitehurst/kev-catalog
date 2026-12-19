@@ -1,5 +1,19 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-19T01:43:44Z | part 5 of 11 | 350 of 3576 CVEs | CVE-2026-141722 to CVE-2026-142999
+# Microsoft MSRC 2026-Dec | fetched 2026-12-19T10:20:57Z | part 5 of 11 | 350 of 3763 CVEs | CVE-2026-141708 to CVE-2026-142979
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-141708|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141708: Use after free in Encrypted.
+CVE-2026-141709|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141709: Use after free in Inline.
+CVE-2026-141710|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141710: Use after free in SurfaceCapture.
+CVE-2026-141711|Critical|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141711: Use after free in Navigation.
+CVE-2026-141712|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141712: Use after free in Accessibility.
+CVE-2026-141713|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141713: Improper resource exposure in Focus.
+CVE-2026-141714|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141714: Use after free in FedCM.
+CVE-2026-141715|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141715: Type confusion in Bindings.
+CVE-2026-141716|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141716: Memory corruption in V8.
+CVE-2026-141717|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-141717: Use after free
+CVE-2026-141718|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141718: Use after free in ServiceWorker.
+CVE-2026-141719|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141719: Use after free in Browser.
+CVE-2026-141720|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141720: Use after free in Media.
+CVE-2026-141721|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141721: Use after free in Loader.
 CVE-2026-141722|Critical|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141722: Use after free in Preload.
 CVE-2026-141723|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141723: Improper state validation in Script.
 CVE-2026-141724|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-141724: Use after free
@@ -165,8 +179,11 @@ CVE-2026-141906|Important|not stated|none published|not stated|Unknown|Unknown|C
 CVE-2026-141907|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141907: Out of bounds read in Internationalization.
 CVE-2026-141996|Important|7.4|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|undici vulnerable to TLS certificate validation bypass via servername reused on cross-origin redirects
 CVE-2026-141997|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|undici vulnerable to Denial of Service via reachable assertion in the HTTP/1.1 response parser
+CVE-2026-142015|Moderate|5.6|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:N/I:N/A:H|not stated|Unknown|Unknown|Qemu-kvm: tdx panic message parsing heap buffer overflow via off-by-one null byte write
+CVE-2026-142016|Moderate|5.6|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:N/I:N/A:H|not stated|Unknown|Unknown|Qemu-kvm: kvm: split-irqchip resamplefd list race causes use-after-free
 CVE-2026-142099|Moderate|4.0|CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:L|not stated|Unknown|Unknown|FreeRDP before 3.34.0 Use-After-Free via RDPDR Drive Hotplug Teardown
 CVE-2026-142105|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|Python-jwcrypto: unbounded key generation from untrusted jwe epk headers and jwk set entries
+CVE-2026-142127|Moderate|5.3|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:N/A:N|not stated|Unknown|Unknown|Qemu-kvm: kvm coalesced-mmio ring buffer out-of-bounds read due to missing length validation
 CVE-2026-142189|Moderate|6.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N|not stated|Unknown|Unknown|http-server through 14.1.1 Open Redirect via Directory Trailing-Slash Redirect
 CVE-2026-142207|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|PyYAML through 6.0.4 CPU Denial of Service via Sexagesimal Integer Construction
 CVE-2026-142213|Moderate|3.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|xml2js through 0.6.2 XML Injection via Builder CDATA Escaping
@@ -333,20 +350,3 @@ CVE-2026-142976|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|no
 CVE-2026-142977|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|w1: netlink: drop the slave after the bus is unlocked
 CVE-2026-142978|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|w1: ds28e04: use the bus mutex to talk on the bus
 CVE-2026-142979|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|w1: ds2805: use the bus mutex to talk on the bus
-CVE-2026-142980|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|usb: dwc3: gadget: Track a timed out End Transfer
-CVE-2026-142981|Low|3.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L/E:U|not stated|Unknown|Unknown|usb: dwc3: gadget: Reset endpoint flags on controller start
-CVE-2026-142982|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|usb: dwc3: gadget: Reject requests to a disabled endpoint
-CVE-2026-142983|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|usb: dwc3: gadget: Recover from End Transfer timeout
-CVE-2026-142984|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|usb: gadget: u_serial: pin ports while TTYs are installed
-CVE-2026-142985|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|usb: gadget: u_serial: fix NULL deref in gs_close() after failed open
-CVE-2026-142986|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|usb: gadget: f_midi: fix UAF race during IN request handling
-CVE-2026-142987|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|usb: gadget: f_mass_storage: take filesem in nofua store to fix backing-file UAF
-CVE-2026-142988|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|usb: xhci: disable the correct slot on alloc_dev failure
-CVE-2026-142989|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|usb: typec: ucsi: Set ucsi->connector before enabling notifications
-CVE-2026-142990|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|usb: usbtest: prevent divide by zero in simple_io() with zero length
-CVE-2026-142991|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|usb: typec: nb7vpq904m: Set client data in probe to avoid crash on remove
-CVE-2026-142992|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|USB: serial: oti6858: fix the teardown order in close
-CVE-2026-142993|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|USB: serial: garmin_gps: fix deadlock on reset request
-CVE-2026-142995|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|serial: samsung: put the previous baud clock
-CVE-2026-142996|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|serial: samsung: don't leak the tty on an RX IRQ
-CVE-2026-142999|not stated|not stated|none published|not stated|Unknown|Unknown|serial: core: respect runtime PM when sending x_char
