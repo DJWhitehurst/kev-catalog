@@ -1,4 +1,4 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-20T01:28:53Z | part 8 of 11 | 350 of 3763 CVEs | CVE-2026-144234 to CVE-2026-146086
+# Microsoft MSRC 2026-Dec | fetched 2026-12-20T10:26:33Z | part 8 of 11 | 350 of 3763 CVEs | CVE-2026-144234 to CVE-2026-146086
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
 CVE-2026-144234|Moderate|6.8|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|RabbitMQ Server 4.4.0 CSRF in Management API via text/plain Requests
 CVE-2026-144235|Low|3.1|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|RabbitMQ Server from 4.4.0 before 4.4.1 Topic Authorization Bypass via Dead Letter Exchange
@@ -335,7 +335,7 @@ CVE-2026-146063|Moderate|6.4|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H/E:U|no
 CVE-2026-146064|not stated|not stated|none published|not stated|Unknown|Unknown|lib/buildid: Limit the number of ELF notes per parse
 CVE-2026-146067|not stated|not stated|none published|not stated|Unknown|Unknown|bpf: Read the pid ns once in bpf_task_from_vpid()
 CVE-2026-146068|Low|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|bpf: Reject kprobe_multi links on coming modules
-CVE-2026-146069|not stated|not stated|none published|not stated|Unknown|Unknown|bpf: Reject raw tracepoint links on coming modules
+CVE-2026-146069|Low|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|bpf: Reject raw tracepoint links on coming modules
 CVE-2026-146070|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|tcp_metrics: fix zero snd_cwnd_clamp from a half updated entry
 CVE-2026-146071|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|gpio: pxa: Publish the legacy IRQ domain after GPIO setup succeeds
 CVE-2026-146072|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|gpio: avoid undersized array bitmap in get fastpath
