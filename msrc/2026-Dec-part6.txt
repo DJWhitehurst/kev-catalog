@@ -1,5 +1,27 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-22T03:34:27Z | part 6 of 11 | 350 of 3763 CVEs | CVE-2026-142980 to CVE-2026-143372
+# Microsoft MSRC 2026-Dec | fetched 2026-12-22T12:09:26Z | part 6 of 11 | 350 of 3827 CVEs | CVE-2026-142958 to CVE-2026-143347
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-142958|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N/E:U|not stated|Unknown|Unknown|iio: proximity: sx9500: ignore event config writes that don't change state
+CVE-2026-142959|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|iio: light: tsl2591: don't divide by zero
+CVE-2026-142960|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|iio: imu: kmx61: reject duplicate event disable
+CVE-2026-142961|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|iio: humidity: hid-sensor-humidity: Use per-instance callbacks
+CVE-2026-142962|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|iio: gyro: bmg160: reject duplicate event disable
+CVE-2026-142963|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|iio: accel: kxsd9: Fix potential use-after-free on removal
+CVE-2026-142964|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|USB: serial: io_edgeport: fix potential use-after-free on disconnect
+CVE-2026-142965|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|USB: serial: io_edgeport: fix potential fifo corruption
+CVE-2026-142966|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|USB: serial: io_edgeport: fix potential NULL-deref at open
+CVE-2026-142967|Important|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|USB: serial: io_edgeport: fix potential close() use-after-free
+CVE-2026-142968|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|USB: serial: io_edgeport: fix NULL-deref on early status
+CVE-2026-142969|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|USB: serial: upd78f0730: fix NULL-deref on hangup
+CVE-2026-142970|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|USB: serial: sierra: validate URB length in instat callback
+CVE-2026-142971|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|USB: serial: garmin_gps: validate packet data length in nat_receive()
+CVE-2026-142972|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|drm/amdgpu: fix the error handling of amdgpu_vm_init_entities()
+CVE-2026-142973|not stated|not stated|none published|not stated|Unknown|Unknown|drm/amdkfd: skip GPUs without a VM when checkpointing the BO mappings
+CVE-2026-142974|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|w1: w1_therm: leave the slaves of other families alone
+CVE-2026-142975|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|w1: use the bus mutex for the "rw" file
+CVE-2026-142976|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|w1: remove the master's files before taking its locks
+CVE-2026-142977|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|w1: netlink: drop the slave after the bus is unlocked
+CVE-2026-142978|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|w1: ds28e04: use the bus mutex to talk on the bus
+CVE-2026-142979|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|w1: ds2805: use the bus mutex to talk on the bus
 CVE-2026-142980|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|usb: dwc3: gadget: Track a timed out End Transfer
 CVE-2026-142981|Low|3.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L/E:U|not stated|Unknown|Unknown|usb: dwc3: gadget: Reset endpoint flags on controller start
 CVE-2026-142982|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|usb: dwc3: gadget: Reject requests to a disabled endpoint
@@ -328,25 +350,3 @@ CVE-2026-143344|Moderate|7.1|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:H/E:U|no
 CVE-2026-143345|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|net: stmmac: drop split frames on AF_XDP zero-copy RX
 CVE-2026-143346|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|net: stmmac: take ownership of saved RX state at poll entry
 CVE-2026-143347|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|tcp: do not let tcp_collapse() drive sk_forward_alloc negative
-CVE-2026-143348|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H/E:U|not stated|Unknown|Unknown|ipv6: fix fib6 walker UAF on NLM_F_REPLACE
-CVE-2026-143349|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|net/mlx5: macsec: free struct mlx5_fs_id after an RCU grace period
-CVE-2026-143350|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|bpf: lwt: Free the skb when bpf_xmit() fails to expand the headroom
-CVE-2026-143351|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|bpf: Check the offset in bpf_skb_generic_{push,pop}()
-CVE-2026-143352|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|bpf: Move the transport header with the moved headers
-CVE-2026-143353|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|bpf: Don't let lwt_in progs call into IPv6 when it is disabled
-CVE-2026-143354|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|bpf: Require BPF_LWT_REROUTE when an lwt_in prog changes the protocol
-CVE-2026-143355|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N/E:U|not stated|Unknown|Unknown|bpf: Reset skb->cb after an lwt prog pushes an IP header
-CVE-2026-143356|Low|3.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N/E:U|not stated|Unknown|Unknown|bpf: Move the MAC header in bpf_lwt_seg6_adjust_srh()
-CVE-2026-143357|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|bpf: Don't look for the SRH again in the End.BPF helpers
-CVE-2026-143358|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|bpf: Set a dst for test runs of lwt_in progs
-CVE-2026-143359|Important|9.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H/E:U|not stated|Unknown|Unknown|bpf: Reject non-IPv6 packets in BPF_LWT_ENCAP_SEG6
-CVE-2026-143360|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|bpf: Don't let bpf_skb_adjust_room() raise gso_size to GSO_BY_FRAGS
-CVE-2026-143361|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|bpf, cgroup: Keep the skb network offset signed
-CVE-2026-143362|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|bpf: Require prog fd or capability for cgroup detach
-CVE-2026-143363|not stated|not stated|none published|not stated|Unknown|Unknown|bpf: Don't let bpf_arena_free_pages() see a half-set user range
-CVE-2026-143366|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|spi: pic32-sqi: fail transfer when the BD ring is exhausted
-CVE-2026-143367|not stated|not stated|none published|not stated|Unknown|Unknown|bpf, x86: Fix bpf_throw() in a prog with a private stack
-CVE-2026-143368|Moderate|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|netfilter: nft_reject: prevent unbounded recursion in output hooks
-CVE-2026-143370|not stated|not stated|none published|not stated|Unknown|Unknown|ALSA: memalloc: Free the new pages when WC DMA mapping fails
-CVE-2026-143371|not stated|not stated|none published|not stated|Unknown|Unknown|net: ipa: Fix double free of the interrupt structure on config error
-CVE-2026-143372|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|tipc: reject attaching bearer of different media to the same occupied device

@@ -1,5 +1,27 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-22T03:34:27Z | part 7 of 11 | 350 of 3763 CVEs | CVE-2026-143373 to CVE-2026-143952
+# Microsoft MSRC 2026-Dec | fetched 2026-12-22T12:09:26Z | part 7 of 11 | 350 of 3827 CVEs | CVE-2026-143348 to CVE-2026-143775
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-143348|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H/E:U|not stated|Unknown|Unknown|ipv6: fix fib6 walker UAF on NLM_F_REPLACE
+CVE-2026-143349|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|net/mlx5: macsec: free struct mlx5_fs_id after an RCU grace period
+CVE-2026-143350|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|bpf: lwt: Free the skb when bpf_xmit() fails to expand the headroom
+CVE-2026-143351|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|bpf: Check the offset in bpf_skb_generic_{push,pop}()
+CVE-2026-143352|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|bpf: Move the transport header with the moved headers
+CVE-2026-143353|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|bpf: Don't let lwt_in progs call into IPv6 when it is disabled
+CVE-2026-143354|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|bpf: Require BPF_LWT_REROUTE when an lwt_in prog changes the protocol
+CVE-2026-143355|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N/E:U|not stated|Unknown|Unknown|bpf: Reset skb->cb after an lwt prog pushes an IP header
+CVE-2026-143356|Low|3.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N/E:U|not stated|Unknown|Unknown|bpf: Move the MAC header in bpf_lwt_seg6_adjust_srh()
+CVE-2026-143357|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|bpf: Don't look for the SRH again in the End.BPF helpers
+CVE-2026-143358|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|bpf: Set a dst for test runs of lwt_in progs
+CVE-2026-143359|Important|9.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H/E:U|not stated|Unknown|Unknown|bpf: Reject non-IPv6 packets in BPF_LWT_ENCAP_SEG6
+CVE-2026-143360|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|bpf: Don't let bpf_skb_adjust_room() raise gso_size to GSO_BY_FRAGS
+CVE-2026-143361|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|bpf, cgroup: Keep the skb network offset signed
+CVE-2026-143362|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|bpf: Require prog fd or capability for cgroup detach
+CVE-2026-143363|not stated|not stated|none published|not stated|Unknown|Unknown|bpf: Don't let bpf_arena_free_pages() see a half-set user range
+CVE-2026-143366|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|spi: pic32-sqi: fail transfer when the BD ring is exhausted
+CVE-2026-143367|not stated|not stated|none published|not stated|Unknown|Unknown|bpf, x86: Fix bpf_throw() in a prog with a private stack
+CVE-2026-143368|Moderate|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|netfilter: nft_reject: prevent unbounded recursion in output hooks
+CVE-2026-143370|not stated|not stated|none published|not stated|Unknown|Unknown|ALSA: memalloc: Free the new pages when WC DMA mapping fails
+CVE-2026-143371|not stated|not stated|none published|not stated|Unknown|Unknown|net: ipa: Fix double free of the interrupt structure on config error
+CVE-2026-143372|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|tipc: reject attaching bearer of different media to the same occupied device
 CVE-2026-143373|Moderate|6.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:H/E:U|not stated|Unknown|Unknown|scsi: target: Validate REGISTER AND MOVE TransportID length
 CVE-2026-143374|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H/E:U|not stated|Unknown|Unknown|ptp: unwind partially completed virtual clock creation
 CVE-2026-143375|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|ptp: drain virtual clock sysfs operations before unregistering children
@@ -328,25 +350,3 @@ CVE-2026-143772|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N|not st
 CVE-2026-143773|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|s390/cert_store: Fix error handling of get_user_session_keyring()
 CVE-2026-143774|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|s390/cert_store: Fix potential use-after-free caused by find_cs_keyring()
 CVE-2026-143775|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|s390/cert_store: Fix potential use-after-free in invalidate_keyring_keys()
-CVE-2026-143776|Important|7.5|CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Bluetooth: SMP: Don't create the BR/EDR channel while unregistered
-CVE-2026-143777|Important|7.5|CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Bluetooth: SMP: Serialize link key updates from smp_notify_keys()
-CVE-2026-143778|Important|7.5|CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Bluetooth: hci_sync: Hold hdev->lock in hci_schedule_adv_instance_sync()
-CVE-2026-143779|Important|7.5|CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Bluetooth: hci_sync: Lock the lookup in hci_disable_ext_adv_instance_sync()
-CVE-2026-143780|Moderate|6.4|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Bluetooth: hci_core: Take req_sync lock in hci_power_on()
-CVE-2026-143781|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Bluetooth: mgmt: Fix read_index_list() buffer overflow
-CVE-2026-143785|Moderate|6.4|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|scsi: ch: Remove the minor from ch_index_idr after device_destroy()
-CVE-2026-143786|Important|8.8|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|scsi: lpfc: Fix race conditions in ELS retry handling
-CVE-2026-143788|not stated|not stated|none published|not stated|Unknown|Unknown|drm/msm: Fix a lock leak in msm_ioctl_gem_info_set_metadata()
-CVE-2026-143884|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Node.js is vulnerable to HTTP/2 session and socket exhaustion via a peer protocol error after GOAWAY
-CVE-2026-143936|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Node.js is vulnerable to HTTP/2 memory exhaustion via inbound DATA that bypasses maxSessionMemory
-CVE-2026-143937|Moderate|6.8|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Node.js is vulnerable to a TLS-PSK authentication bypass via session resumption across sockets sharing a SecureContext
-CVE-2026-143938|Moderate|6.8|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Node.js is vulnerable to a per-host mTLS authorization bypass via an SNI context with an empty ca list falling back to the default CA
-CVE-2026-143940|Moderate|6.8|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Node.js is vulnerable to a client certificate revocation bypass via a certificate-less SNI context that sets only crl
-CVE-2026-143941|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Node.js is vulnerable to a use-after-free in HTTP/2 respondWithFD() via a stream reset during an in-flight file read
-CVE-2026-143942|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Node.js is vulnerable to mTLS client identity impersonation via TLS 1.2 renegotiation leaving socket.authorized set
-CVE-2026-143943|Moderate|7.4|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Node.js is vulnerable to TLS server identity spoofing via a bracketed IPv6 hostname matched against DNS SANs
-CVE-2026-143947|Moderate|6.8|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Node.js is vulnerable to an mTLS authorization bypass via external TLS session cache resumption across SNI contexts
-CVE-2026-143948|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Node.js is vulnerable to a denial of service via a PEM public key with encryption headers that makes crypto prompt for a pass phrase
-CVE-2026-143949|Moderate|4.8|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N|not stated|Unknown|Unknown|Node.js is vulnerable to a net.Server blockList bypass via transferring the server to a Worker
-CVE-2026-143951|Important|8.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Dbus: dbus: privilege escalation via forged replies in libdbus
-CVE-2026-143952|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Dbus: dbus: dbus-daemon denial of service via forged replies

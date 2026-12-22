@@ -1,5 +1,27 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-22T03:34:27Z | part 8 of 11 | 350 of 3763 CVEs | CVE-2026-144234 to CVE-2026-146086
+# Microsoft MSRC 2026-Dec | fetched 2026-12-22T12:09:26Z | part 8 of 11 | 350 of 3827 CVEs | CVE-2026-143776 to CVE-2026-146057
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-143776|Important|7.5|CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Bluetooth: SMP: Don't create the BR/EDR channel while unregistered
+CVE-2026-143777|Important|7.5|CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Bluetooth: SMP: Serialize link key updates from smp_notify_keys()
+CVE-2026-143778|Important|7.5|CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Bluetooth: hci_sync: Hold hdev->lock in hci_schedule_adv_instance_sync()
+CVE-2026-143779|Important|7.5|CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Bluetooth: hci_sync: Lock the lookup in hci_disable_ext_adv_instance_sync()
+CVE-2026-143780|Moderate|6.4|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Bluetooth: hci_core: Take req_sync lock in hci_power_on()
+CVE-2026-143781|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Bluetooth: mgmt: Fix read_index_list() buffer overflow
+CVE-2026-143785|Moderate|6.4|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|scsi: ch: Remove the minor from ch_index_idr after device_destroy()
+CVE-2026-143786|Important|8.8|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|scsi: lpfc: Fix race conditions in ELS retry handling
+CVE-2026-143788|not stated|not stated|none published|not stated|Unknown|Unknown|drm/msm: Fix a lock leak in msm_ioctl_gem_info_set_metadata()
+CVE-2026-143884|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Node.js is vulnerable to HTTP/2 session and socket exhaustion via a peer protocol error after GOAWAY
+CVE-2026-143936|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Node.js is vulnerable to HTTP/2 memory exhaustion via inbound DATA that bypasses maxSessionMemory
+CVE-2026-143937|Moderate|6.8|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Node.js is vulnerable to a TLS-PSK authentication bypass via session resumption across sockets sharing a SecureContext
+CVE-2026-143938|Moderate|6.8|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Node.js is vulnerable to a per-host mTLS authorization bypass via an SNI context with an empty ca list falling back to the default CA
+CVE-2026-143940|Moderate|6.8|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Node.js is vulnerable to a client certificate revocation bypass via a certificate-less SNI context that sets only crl
+CVE-2026-143941|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Node.js is vulnerable to a use-after-free in HTTP/2 respondWithFD() via a stream reset during an in-flight file read
+CVE-2026-143942|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Node.js is vulnerable to mTLS client identity impersonation via TLS 1.2 renegotiation leaving socket.authorized set
+CVE-2026-143943|Moderate|7.4|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Node.js is vulnerable to TLS server identity spoofing via a bracketed IPv6 hostname matched against DNS SANs
+CVE-2026-143947|Moderate|6.8|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Node.js is vulnerable to an mTLS authorization bypass via external TLS session cache resumption across SNI contexts
+CVE-2026-143948|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Node.js is vulnerable to a denial of service via a PEM public key with encryption headers that makes crypto prompt for a pass phrase
+CVE-2026-143949|Moderate|4.8|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N|not stated|Unknown|Unknown|Node.js is vulnerable to a net.Server blockList bypass via transferring the server to a Worker
+CVE-2026-143951|Important|8.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Dbus: dbus: privilege escalation via forged replies in libdbus
+CVE-2026-143952|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Dbus: dbus: dbus-daemon denial of service via forged replies
 CVE-2026-144234|Moderate|6.8|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|RabbitMQ Server 4.4.0 CSRF in Management API via text/plain Requests
 CVE-2026-144235|Low|3.1|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|RabbitMQ Server from 4.4.0 before 4.4.1 Topic Authorization Bypass via Dead Letter Exchange
 CVE-2026-144236|Moderate|4.3|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|RabbitMQ Server 4.4.0 before 4.4.1 AMQP 1.0 Denial of Service via Modified Outcome
@@ -328,25 +350,3 @@ CVE-2026-146053|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not s
 CVE-2026-146054|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|tracing: Fix crash on lseek of recursed_functions file in WRONLY mode
 CVE-2026-146055|not stated|not stated|none published|not stated|Unknown|Unknown|tracing: Free all event filters after RCU synchronization
 CVE-2026-146057|Moderate|6.7|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|tracing: Hold file reference in splice buffer_ref
-CVE-2026-146058|not stated|not stated|none published|not stated|Unknown|Unknown|mm/damon/core: fix damos_walk() hang with zero watermarks interval
-CVE-2026-146060|Moderate|5.3|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:H/E:U|not stated|Unknown|Unknown|ntfs: fix rollback after MFT bitmap run coalescing
-CVE-2026-146061|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|ntfs: bound the adjacent cluster in MFT bitmap extension
-CVE-2026-146063|Moderate|6.4|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|bpf: Destroy inode storage after an RCU grace period
-CVE-2026-146064|not stated|not stated|none published|not stated|Unknown|Unknown|lib/buildid: Limit the number of ELF notes per parse
-CVE-2026-146067|not stated|not stated|none published|not stated|Unknown|Unknown|bpf: Read the pid ns once in bpf_task_from_vpid()
-CVE-2026-146068|Low|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|bpf: Reject kprobe_multi links on coming modules
-CVE-2026-146069|Low|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|bpf: Reject raw tracepoint links on coming modules
-CVE-2026-146070|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|tcp_metrics: fix zero snd_cwnd_clamp from a half updated entry
-CVE-2026-146071|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|gpio: pxa: Publish the legacy IRQ domain after GPIO setup succeeds
-CVE-2026-146072|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|gpio: avoid undersized array bitmap in get fastpath
-CVE-2026-146074|not stated|not stated|none published|not stated|Unknown|Unknown|tcp: do not BUG on an unreadable urgent byte
-CVE-2026-146075|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|bpf: Use the checked TCP header length in the syncookie helpers
-CVE-2026-146076|Low|2.3|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:L/E:U|not stated|Unknown|Unknown|drm/mediatek: mtk_hdmi_common: Fix clock reference leaks
-CVE-2026-146077|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|drm/mediatek: dsi: Don't let a signal cut the IRQ wait short
-CVE-2026-146078|not stated|not stated|none published|not stated|Unknown|Unknown|drm/xe/guc: Sanity check GuC-reported hwconfig table size
-CVE-2026-146079|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|drm/xe/guc: Reject a duplicate deregister-done G2H
-CVE-2026-146081|not stated|not stated|none published|not stated|Unknown|Unknown|drm/xe/survivability: Fix infinite loop in aux info traversal
-CVE-2026-146082|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|drm/xe: Hold a fence reference while waiting for migration
-CVE-2026-146083|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|net: don't leave napi->timer queued when deleting a napi
-CVE-2026-146084|not stated|not stated|none published|not stated|Unknown|Unknown|pfcp: drop packets until the device is initialised
-CVE-2026-146086|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L/E:U|not stated|Unknown|Unknown|net: keep skbs that carry a socket out of gro_cells gro

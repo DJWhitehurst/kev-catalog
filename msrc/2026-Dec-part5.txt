@@ -1,5 +1,27 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-22T03:34:27Z | part 5 of 11 | 350 of 3763 CVEs | CVE-2026-141708 to CVE-2026-142979
+# Microsoft MSRC 2026-Dec | fetched 2026-12-22T12:09:26Z | part 5 of 11 | 350 of 3827 CVEs | CVE-2026-141683 to CVE-2026-142957
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-141683|Critical|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-141683: Use after free
+CVE-2026-141684|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141684: Use after free in DOM.
+CVE-2026-141685|Important|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-141685: Use after free
+CVE-2026-141686|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141686: Buffer overflow in Chromecast.
+CVE-2026-141687|Critical|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141687: Use after free in SVG.
+CVE-2026-141689|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141689: Buffer overflow in IndexedDB.
+CVE-2026-141690|Critical|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141690: Use after free in Editing.
+CVE-2026-141692|Critical|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141692: Out of bounds write in ANGLE.
+CVE-2026-141693|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141693: Type confusion in V8.
+CVE-2026-141694|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141694: Incorrect authorization in WebUI.
+CVE-2026-141695|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141695: Out of bounds read in V8.
+CVE-2026-141696|Moderate|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141696: Missing authorization in V8.
+CVE-2026-141697|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141697: Type confusion in V8.
+CVE-2026-141698|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141698: Use after free in Track.
+CVE-2026-141699|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141699: Uninitialized resource in Skia.
+CVE-2026-141700|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141700: Use after free in Linux Toolkit Theming.
+CVE-2026-141701|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141701: Use after free in Chromoting.
+CVE-2026-141703|Moderate|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141703: Use after free in V8.
+CVE-2026-141704|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141704: Out of bounds read in Skia.
+CVE-2026-141705|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141705: Use after free in Selection.
+CVE-2026-141706|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141706: Information leak in Skia.
+CVE-2026-141707|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141707: Use after free in Blink AI.
 CVE-2026-141708|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141708: Use after free in Encrypted.
 CVE-2026-141709|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141709: Use after free in Inline.
 CVE-2026-141710|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141710: Use after free in SurfaceCapture.
@@ -328,25 +350,3 @@ CVE-2026-142953|not stated|not stated|none published|not stated|Unknown|Unknown|
 CVE-2026-142955|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|fou: reserve headroom before pushing the encap header
 CVE-2026-142956|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|iio: trigger: Return an error when the trigger has no free irq
 CVE-2026-142957|Moderate|8.8|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|iio: temperature: hid-sensor-temperature: Use per-instance callbacks
-CVE-2026-142958|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N/E:U|not stated|Unknown|Unknown|iio: proximity: sx9500: ignore event config writes that don't change state
-CVE-2026-142959|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|iio: light: tsl2591: don't divide by zero
-CVE-2026-142960|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|iio: imu: kmx61: reject duplicate event disable
-CVE-2026-142961|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|iio: humidity: hid-sensor-humidity: Use per-instance callbacks
-CVE-2026-142962|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|iio: gyro: bmg160: reject duplicate event disable
-CVE-2026-142963|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|iio: accel: kxsd9: Fix potential use-after-free on removal
-CVE-2026-142964|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|USB: serial: io_edgeport: fix potential use-after-free on disconnect
-CVE-2026-142965|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|USB: serial: io_edgeport: fix potential fifo corruption
-CVE-2026-142966|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|USB: serial: io_edgeport: fix potential NULL-deref at open
-CVE-2026-142967|Important|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|USB: serial: io_edgeport: fix potential close() use-after-free
-CVE-2026-142968|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|USB: serial: io_edgeport: fix NULL-deref on early status
-CVE-2026-142969|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|USB: serial: upd78f0730: fix NULL-deref on hangup
-CVE-2026-142970|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|USB: serial: sierra: validate URB length in instat callback
-CVE-2026-142971|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|USB: serial: garmin_gps: validate packet data length in nat_receive()
-CVE-2026-142972|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|drm/amdgpu: fix the error handling of amdgpu_vm_init_entities()
-CVE-2026-142973|not stated|not stated|none published|not stated|Unknown|Unknown|drm/amdkfd: skip GPUs without a VM when checkpointing the BO mappings
-CVE-2026-142974|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|w1: w1_therm: leave the slaves of other families alone
-CVE-2026-142975|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|w1: use the bus mutex for the "rw" file
-CVE-2026-142976|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|w1: remove the master's files before taking its locks
-CVE-2026-142977|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|w1: netlink: drop the slave after the bus is unlocked
-CVE-2026-142978|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|w1: ds28e04: use the bus mutex to talk on the bus
-CVE-2026-142979|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|w1: ds2805: use the bus mutex to talk on the bus
