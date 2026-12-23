@@ -1,5 +1,11 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-23T02:57:50Z | part 10 of 11 | 350 of 3847 CVEs | CVE-2026-147892 to CVE-2026-153144
+# Microsoft MSRC 2026-Dec | fetched 2026-12-23T11:52:23Z | part 10 of 12 | 350 of 3900 CVEs | CVE-2026-147885 to CVE-2026-153133
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-147885|Important|8.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-147885: Incorrect authorization in Core in Google Chrome
+CVE-2026-147886|Moderate|5.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-147886: Missing authorization in Headless in Google Chrome
+CVE-2026-147887|Low|5.4|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:L|not stated|Unknown|Unknown|Chromium CVE-2026-147887: Incorrect reference resolution in DevTools in Google Chrome
+CVE-2026-147888|Low|7.5|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-147888: Race condition in V8 in Google Chrome
+CVE-2026-147889|Low|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-147889: Incorrect authorization in Bindings in Google Chrome
+CVE-2026-147890|Important|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-147890: Use after free
 CVE-2026-147892|Moderate|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-147892: Information leak in ProtocolHandling in Google Chrome
 CVE-2026-147893|Low|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-147893: Incorrect authorization in DevTools in Google Chrome
 CVE-2026-147894|Important|4.7|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-147894: Uninitialized resource in ANGLE in Google Chrome
@@ -203,6 +209,7 @@ CVE-2026-148121|Important|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not s
 CVE-2026-148123|Low|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-148123: Improper certificate validation in HTTP2 in Google Chrome
 CVE-2026-148124|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148124: Use after free in WebRTC in Google Chrome
 CVE-2026-148125|Important|7.5|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148125: Race condition in V8 in Google Chrome
+CVE-2026-148288|Important|8.2|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:H|not stated|Unknown|Unknown|Iperf3: iperf3: unauthenticated remote out-of-bounds write via int64 json to int32 settings truncation
 CVE-2026-148492|Low|3.1|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Jenkins Git Plugin 5.11.0 and earlier restricts checking out repositories from the Jenkins controller's file system, but applies this restriction to the repository URL before build parameters in it are expanded, allowing attackers with Item/Configure permission to check out repositories stored on the Jenkins controller's file system.
 CVE-2026-148493|Low|3.1|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Jenkins Git Plugin 5.11.0 and earlier does not apply the restriction on checking out repositories from the Jenkins controller's file system to operations on Git SCM sources, such as listing branches and tags or reading files from repositories, allowing attackers with Item/Configure permission to access repositories stored on the Jenkins controller's file system.
 CVE-2026-148633|Important|not stated|none published|not stated|Unknown|Unknown|In Eclipse Implementation of JAXB Fast Infoset (`com.sun.xml.fastinfoset:FastInfoset`) versions up to and including 2.1.1, the Fast Infoset decoder (`Decoder`, `SAXDocumentParser`, `StAXDocumentParser`, `DOMDocumentParser`) trusts the 32-bit length in `*_LARGE_LENGTH` string and octet headers without checking its sign or upper bound. It then allocates a buffer of the claimed size before reading the data. A remote attacker who can send a Fast Infoset document to an application that parses it can use a payload of a few bytes to force allocations of up to about 2 GiB, which causes an `OutOfMemoryError` and denial of service. Overflowing length values also cause unexpected runtime exceptions.
@@ -229,7 +236,7 @@ CVE-2026-149763|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not s
 CVE-2026-149800|Important|6.5|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|wpa_supplicant 2.9 before 2.12.1 NULL Pointer Dereference via DPP GAS Initial Request
 CVE-2026-149919|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Clone versions before 0.52 for Perl copy perl-internal and XS extension magic to the clone, causing memory corruption and binding clones of %ENV and %SIG to the process
 CVE-2026-149921|Important|9.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|Improper input validation in GridFS file operations in the MongoDB Python Driver
-CVE-2026-149992|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:H|not stated|Unknown|Unknown|XML::Parser versions before 2.61 for Perl read out of bounds when a document names a crafted encoding map in the current working directory
+CVE-2026-149992|Important|7.1|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:H|not stated|Unknown|Unknown|XML::Parser versions before 2.61 for Perl read out of bounds when a document names a crafted encoding map in the current working directory
 CVE-2026-150108|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|389-ds-base: sasl plain authentication failures are not counted toward account lockout
 CVE-2026-150132|Moderate|6.1|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:H|not stated|Unknown|Unknown|libcaca through 0.99.beta20 Heap Out-of-Bounds Read via import_caca Frame Count Integer Overflow
 CVE-2026-150133|Moderate|6.1|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:H|not stated|Unknown|Unknown|libcaca through 0.99.beta20 Out-of-Bounds Read via import_caca Frame Dimension Integer Overflow
@@ -237,6 +244,8 @@ CVE-2026-150134|Low|3.3|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L|not stated|
 CVE-2026-150135|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Sudo 1.9.8 through 1.9.17p2 NULL Pointer Dereference in sudo_logsrvd via AlertMessage
 CVE-2026-150139|Important|8.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Gstreamer1-plugins-good: gstreamer1-plugins-good: integer overflow leading to an out-of-bounds write in the iir equalizer plugins
 CVE-2026-150185|Important|not stated|none published|not stated|Unknown|Unknown|Stale multibyte state in shell escaping can hang requests on ZTS builds
+CVE-2026-150191|Important|not stated|none published|not stated|Unknown|Unknown|wolfSSL_X509_verify_cert() stale temporary CA
+CVE-2026-150192|Important|not stated|none published|not stated|Unknown|Unknown|wolfSSL_clear() issue with ephemeral-key flag reset
 CVE-2026-150246|Important|8.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Shadow-utils: shadow-utils: lpe via accountsservice and shadow-utils - prefix symlink race to root
 CVE-2026-150326|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Incus before 7.7.0 Denial of Service via Unbounded Remote Server Replies
 CVE-2026-150327|Important|6.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:N/I:N/A:H|not stated|Unknown|Unknown|Incus before 7.7.0 Denial of Service via Unbounded Instance Data Handling
@@ -288,6 +297,7 @@ CVE-2026-151645|Important|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not s
 CVE-2026-151647|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Game Music Emu (libgme) before 0.6.6 Heap Buffer Overflow via VGM PSG Clock
 CVE-2026-151648|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Game Music Emu (libgme) before 0.6.6 Out-of-Bounds Write via Uninitialized Ay_Emu::apu_addr
 CVE-2026-151658|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Rsyslog: rsyslog: denial of service via wildcard symlink handling in imfile module
+CVE-2026-151701|Moderate|not stated|none published|not stated|Unknown|Unknown|PKCS#7/CMS SignedData verification ignores caller-supplied content when embedded eContent is present
 CVE-2026-151718|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Evince: evince: out-of-bounds writes in dvi backend tfm/gf/vf/pk font parsers
 CVE-2026-151720|not stated|not stated|none published|not stated|Unknown|Unknown|
 CVE-2026-151767|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|ImageMagick before 6.9.13-63 and 7.1.2-38 Resource Exhaustion via MVG Pattern Rendering
@@ -340,13 +350,3 @@ CVE-2026-153130|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not s
 CVE-2026-153131|Important|8.1|CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153131: Concurrent execution using shared resource with improper synchronization in Core in Google Chrome on on Windows
 CVE-2026-153132|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153132: Use after free in MediaStream in Google Chrome
 CVE-2026-153133|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153133: Integer overflow in Workers in Google Chrome
-CVE-2026-153135|Important|8.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-153135: Improper privilege management in Workers in Google Chrome
-CVE-2026-153136|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-153136: Uninitialized resource in Skia in Google Chrome
-CVE-2026-153137|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153137: Use after free in Preload in Google Chrome
-CVE-2026-153138|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153138: Use after free in Loader in Google Chrome
-CVE-2026-153139|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153139: Use after free in SVG in Google Chrome
-CVE-2026-153140|Low|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153140: Use after free in Safebrowsing in Google Chrome
-CVE-2026-153141|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153141: Use after free in PDF in Google Chrome
-CVE-2026-153142|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153142: Buffer overflow in PDFium in Google Chrome
-CVE-2026-153143|Important|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153143: Use after free in WebGL in Google Chrome
-CVE-2026-153144|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153144: Use after free in Fullscreen in Google Chrome

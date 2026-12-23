@@ -1,5 +1,8 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-23T02:57:50Z | part 5 of 11 | 350 of 3847 CVEs | CVE-2026-141683 to CVE-2026-142947
+# Microsoft MSRC 2026-Dec | fetched 2026-12-23T11:52:23Z | part 5 of 12 | 350 of 3900 CVEs | CVE-2026-141680 to CVE-2026-142940
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-141680|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141680: Incorrect authorization in SiteIsolation.
+CVE-2026-141681|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141681: Concurrent execution using shared resource with improper synchronization in Loader.
+CVE-2026-141682|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-141682: Type confusion in Sources in Google Chrome
 CVE-2026-141683|Critical|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-141683: Use after free
 CVE-2026-141684|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141684: Use after free in DOM.
 CVE-2026-141685|Important|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-141685: Use after free
@@ -347,6 +350,3 @@ CVE-2026-142936|not stated|not stated|none published|not stated|Unknown|Unknown|
 CVE-2026-142937|not stated|not stated|none published|not stated|Unknown|Unknown|zloop: check that the zone backing file support ->{read,write}_iter
 CVE-2026-142938|Important|8.4|CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|virtio-net: fix frag overflow in big packets receive
 CVE-2026-142940|not stated|not stated|none published|not stated|Unknown|Unknown|wifi: mt76: mt7915: unregister thermal cooling device on hwmon failure
-CVE-2026-142943|not stated|not stated|none published|not stated|Unknown|Unknown|ASoC: amd: acp3x-es83xx: Keep an owned codec device reference
-CVE-2026-142945|not stated|not stated|none published|not stated|Unknown|Unknown|ASoC: amd: acp3x-es83xx: Switch to use acpi_bus_get_primary_device()
-CVE-2026-142947|not stated|not stated|none published|not stated|Unknown|Unknown|cxl/core: Skip einj_inject creation when devm_add_action_or_reset() fails

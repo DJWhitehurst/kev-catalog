@@ -1,5 +1,8 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-23T02:57:50Z | part 6 of 11 | 350 of 3847 CVEs | CVE-2026-142949 to CVE-2026-143339
+# Microsoft MSRC 2026-Dec | fetched 2026-12-23T11:52:23Z | part 6 of 12 | 350 of 3900 CVEs | CVE-2026-142943 to CVE-2026-143334
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-142943|not stated|not stated|none published|not stated|Unknown|Unknown|ASoC: amd: acp3x-es83xx: Keep an owned codec device reference
+CVE-2026-142945|not stated|not stated|none published|not stated|Unknown|Unknown|ASoC: amd: acp3x-es83xx: Switch to use acpi_bus_get_primary_device()
+CVE-2026-142947|not stated|not stated|none published|not stated|Unknown|Unknown|cxl/core: Skip einj_inject creation when devm_add_action_or_reset() fails
 CVE-2026-142949|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|tcp: fix NULL pointer dereference when restarting a Fast Open listener
 CVE-2026-142950|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|nvme: fix deadlock on nvme_subsystems_lock in nvme_init_subsystem()
 CVE-2026-142951|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H/E:U|not stated|Unknown|Unknown|sctp: fix skb_over_panic when adding addresses with a pending delete of another family
@@ -347,6 +350,3 @@ CVE-2026-143331|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|no
 CVE-2026-143332|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|vdpa: fix double free of the reply skb in vdpa_nl_cmd_dev_config_get_doit()
 CVE-2026-143333|not stated|not stated|none published|not stated|Unknown|Unknown|vhost: fix dirty logging for in-order used ring entries
 CVE-2026-143334|not stated|not stated|none published|not stated|Unknown|Unknown|vhost-scsi: do not relock event vq mutex on send_evt fallback
-CVE-2026-143335|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|vdpa: invalidate DMA mappings before releasing memory
-CVE-2026-143336|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|vdpa_sim: serialize IOTLB updates with dataplane access
-CVE-2026-143339|not stated|not stated|none published|not stated|Unknown|Unknown|erofs: apply the stacked fs check to extra file-backed devices
