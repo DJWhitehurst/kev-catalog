@@ -1,4 +1,4 @@
-# Microsoft MSRC flagged CVEs | fetched 2026-12-22T12:09:26Z | months 2026-Dec | 3827 CVEs read, 379 flagged
+# Microsoft MSRC flagged CVEs | fetched 2026-12-23T02:57:50Z | months 2026-Dec | 3847 CVEs read, 382 flagged
 # flagged = Critical severity, OR Exploited:Yes, OR Publicly Disclosed:Yes | 4 exploited | 3 publicly disclosed
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
 CVE-2026-105519|Critical|8.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C|Remote Code Execution|Yes|Yes|Microsoft Internet Information Services Remote Code Execution Vulnerability
@@ -102,7 +102,7 @@ CVE-2026-133300|Critical|10.0|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H/E:U/R
 CVE-2026-133375|Critical|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Microsoft Office Excel Remote Code Execution Vulnerability
 CVE-2026-133557|Critical|not stated|none published|not stated|Unknown|Unknown|Possible arbitrary code execution via the DNS-over-QUIC acknowledgment callback
 CVE-2026-133569|Critical|not stated|none published|not stated|Unknown|Unknown|Possible arbitrary code execution when jostling a DNS-over-QUIC stream
-CVE-2026-134401|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-134401: Improper input validation
+CVE-2026-134401|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-134401: Improper input validation in Variations in Google Chrome
 CVE-2026-135281|Critical|9.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H|not stated|Unknown|Unknown|Apache Tomcat: AJP response mix-up
 CVE-2026-135312|Important|6.8|CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|Yes|Windows Narrator Elevation of Privilege Vulnerability
 CVE-2026-135327|Critical|7.8|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Hyper-V Elevation of Privilege Vulnerability
@@ -129,12 +129,13 @@ CVE-2026-141666|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL
 CVE-2026-141670|Critical|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Windows Imaging Component Remote Code Execution Vulnerability
 CVE-2026-141671|Critical|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Windows Text Shaping Remote Code Execution Vulnerability
 CVE-2026-141683|Critical|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-141683: Use after free
-CVE-2026-141687|Critical|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141687: Use after free in SVG.
+CVE-2026-141687|Critical|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-141687: Use after free in SVG in Google Chrome
 CVE-2026-141690|Critical|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141690: Use after free in Editing.
 CVE-2026-141692|Critical|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141692: Out of bounds write in ANGLE.
 CVE-2026-141711|Critical|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141711: Use after free in Navigation.
 CVE-2026-141722|Critical|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141722: Use after free in Preload.
 CVE-2026-141728|Critical|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141728: Use after free in Animation.
+CVE-2026-141751|Critical|4.7|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-141751: Use after free in Writing Assistance in Google Chrome
 CVE-2026-141764|Critical|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141764: Out of bounds read in Blink.
 CVE-2026-141809|Critical|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141809: Improper input validation in GPU.
 CVE-2026-141839|Critical|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141839: Use after free in IndexedDB.
@@ -367,6 +368,7 @@ CVE-2026-153117|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not st
 CVE-2026-153119|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153119: Use after free in Navigation in Google Chrome
 CVE-2026-153124|Critical|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153124: Use after free in Layout in Google Chrome
 CVE-2026-153172|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153172: Use after free in Navigation in Google Chrome
+CVE-2026-153241|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153241: Buffer overflow in Tint in Google Chrome on on Android
 CVE-2026-153260|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153260: Use after free in Core in Google Chrome
 CVE-2026-153268|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153268: Use after free in Network in Google Chrome
 CVE-2026-153270|Critical|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153270: Use after free in SVG in Google Chrome
@@ -375,6 +377,7 @@ CVE-2026-153281|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not st
 CVE-2026-153284|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153284: Use after free in SiteIsolation in Google Chrome
 CVE-2026-153285|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153285: Use after free in Navigation in Google Chrome
 CVE-2026-153315|Critical|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153315: Use after free in Paint in Google Chrome
+CVE-2026-155242|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-155242: Use after free in FileAPI in Google Chrome
 CVE-2026-155441|Critical|9.9|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|In MIT krb5 (aka Kerberos 5) 1.22.4, an authenticated attacker can cause kadmind to free an invalid pointer during a password-change request.
 CVE-2026-20961|Important|7.2|CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|Yes|Microsoft Entra Connect Elevation of Privilege Vulnerability
 CVE-2026-45477|Critical|7.2|CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Microsoft Identity manager (MIM) Remote Code Execution Vulnerability

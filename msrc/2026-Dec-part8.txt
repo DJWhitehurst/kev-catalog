@@ -1,5 +1,13 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-22T12:09:26Z | part 8 of 11 | 350 of 3827 CVEs | CVE-2026-143776 to CVE-2026-146057
+# Microsoft MSRC 2026-Dec | fetched 2026-12-23T02:57:50Z | part 8 of 11 | 350 of 3847 CVEs | CVE-2026-143768 to CVE-2026-146046
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-143768|not stated|not stated|none published|not stated|Unknown|Unknown|Bluetooth: MGMT: Fix use-after-free in mgmt_powering_down()
+CVE-2026-143769|Important|7.5|CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Bluetooth: mgmt: Fix mesh transmission locking and lifetime
+CVE-2026-143770|Important|8.1|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Bluetooth: L2CAP: Don't use uninitialized EFS in l2cap_parse_conf_rsp()
+CVE-2026-143771|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Bluetooth: mgmt: Reject zero multi advertising rotation duration
+CVE-2026-143772|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|s390/cert_store: Do not search the process keyrings for the cert_store keyring
+CVE-2026-143773|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|s390/cert_store: Fix error handling of get_user_session_keyring()
+CVE-2026-143774|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|s390/cert_store: Fix potential use-after-free caused by find_cs_keyring()
+CVE-2026-143775|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|s390/cert_store: Fix potential use-after-free in invalidate_keyring_keys()
 CVE-2026-143776|Important|7.5|CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Bluetooth: SMP: Don't create the BR/EDR channel while unregistered
 CVE-2026-143777|Important|7.5|CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Bluetooth: SMP: Serialize link key updates from smp_notify_keys()
 CVE-2026-143778|Important|7.5|CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Bluetooth: hci_sync: Hold hdev->lock in hci_schedule_adv_instance_sync()
@@ -342,11 +350,3 @@ CVE-2026-146043|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|no
 CVE-2026-146044|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|xfs: force all shared extent swap to use rmap shared path
 CVE-2026-146045|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|nvme: reject a controller type change on reinitialization
 CVE-2026-146046|Moderate|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|xfrm: esp: reset outer TCP GSO metadata on espintcp input
-CVE-2026-146047|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|cgroup: Fix divide error on long fractions in cgroup_parse_float()
-CVE-2026-146048|Moderate|4.6|CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|usb: storage: shuttle_usbat: set the ATA sector size at device init
-CVE-2026-146050|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|scsi: target: core: Disable protection processing for zero-block transfers
-CVE-2026-146052|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|mm: report all-zero cachestat for DAX mappings
-CVE-2026-146053|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|tracing/histograms: Reject non-string fields for synthetic string fields
-CVE-2026-146054|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|tracing: Fix crash on lseek of recursed_functions file in WRONLY mode
-CVE-2026-146055|not stated|not stated|none published|not stated|Unknown|Unknown|tracing: Free all event filters after RCU synchronization
-CVE-2026-146057|Moderate|6.7|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|tracing: Hold file reference in splice buffer_ref

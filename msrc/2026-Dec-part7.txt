@@ -1,5 +1,13 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-22T12:09:26Z | part 7 of 11 | 350 of 3827 CVEs | CVE-2026-143348 to CVE-2026-143775
+# Microsoft MSRC 2026-Dec | fetched 2026-12-23T02:57:50Z | part 7 of 11 | 350 of 3847 CVEs | CVE-2026-143340 to CVE-2026-143767
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-143340|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|net: lan966x: don't free XDP buffers in fdma tx clear with budget 0
+CVE-2026-143341|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|net: stmmac: fix XDP RX buffer DMA sync length
+CVE-2026-143342|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|net: stmmac: fix VLAN tag stripping on short and non-linear RX frames
+CVE-2026-143343|Moderate|6.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:H/E:U|not stated|Unknown|Unknown|net: stmmac: copy XDP metadata in AF_XDP zero-copy RX
+CVE-2026-143344|Moderate|7.1|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:H/E:U|not stated|Unknown|Unknown|net: stmmac: drop multi-buffer frames in XDP mode
+CVE-2026-143345|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|net: stmmac: drop split frames on AF_XDP zero-copy RX
+CVE-2026-143346|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|net: stmmac: take ownership of saved RX state at poll entry
+CVE-2026-143347|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|tcp: do not let tcp_collapse() drive sk_forward_alloc negative
 CVE-2026-143348|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H/E:U|not stated|Unknown|Unknown|ipv6: fix fib6 walker UAF on NLM_F_REPLACE
 CVE-2026-143349|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|net/mlx5: macsec: free struct mlx5_fs_id after an RCU grace period
 CVE-2026-143350|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|bpf: lwt: Free the skb when bpf_xmit() fails to expand the headroom
@@ -342,11 +350,3 @@ CVE-2026-143764|Moderate|4.3|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not st
 CVE-2026-143765|Important|7.5|CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Bluetooth: hci_core: Hold hdev->lock when removing advertisement monitors
 CVE-2026-143766|Moderate|6.4|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Bluetooth: hci_debugfs: Fix racy toggling of debugfs controlled flags
 CVE-2026-143767|Important|7.5|CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Bluetooth: MSFT: Protect the event prefix with hdev->lock
-CVE-2026-143768|not stated|not stated|none published|not stated|Unknown|Unknown|Bluetooth: MGMT: Fix use-after-free in mgmt_powering_down()
-CVE-2026-143769|Important|7.5|CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Bluetooth: mgmt: Fix mesh transmission locking and lifetime
-CVE-2026-143770|Important|8.1|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Bluetooth: L2CAP: Don't use uninitialized EFS in l2cap_parse_conf_rsp()
-CVE-2026-143771|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Bluetooth: mgmt: Reject zero multi advertising rotation duration
-CVE-2026-143772|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|s390/cert_store: Do not search the process keyrings for the cert_store keyring
-CVE-2026-143773|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|s390/cert_store: Fix error handling of get_user_session_keyring()
-CVE-2026-143774|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|s390/cert_store: Fix potential use-after-free caused by find_cs_keyring()
-CVE-2026-143775|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|s390/cert_store: Fix potential use-after-free in invalidate_keyring_keys()

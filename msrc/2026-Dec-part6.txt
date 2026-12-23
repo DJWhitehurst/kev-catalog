@@ -1,5 +1,13 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-22T12:09:26Z | part 6 of 11 | 350 of 3827 CVEs | CVE-2026-142958 to CVE-2026-143347
+# Microsoft MSRC 2026-Dec | fetched 2026-12-23T02:57:50Z | part 6 of 11 | 350 of 3847 CVEs | CVE-2026-142949 to CVE-2026-143339
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-142949|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|tcp: fix NULL pointer dereference when restarting a Fast Open listener
+CVE-2026-142950|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|nvme: fix deadlock on nvme_subsystems_lock in nvme_init_subsystem()
+CVE-2026-142951|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H/E:U|not stated|Unknown|Unknown|sctp: fix skb_over_panic when adding addresses with a pending delete of another family
+CVE-2026-142952|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|accel/ivpu: Defer recovery until probe completes
+CVE-2026-142953|not stated|not stated|none published|not stated|Unknown|Unknown|gpio: mpsse: reject bulk-in endpoints smaller than 3 bytes
+CVE-2026-142955|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|fou: reserve headroom before pushing the encap header
+CVE-2026-142956|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|iio: trigger: Return an error when the trigger has no free irq
+CVE-2026-142957|Moderate|8.8|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|iio: temperature: hid-sensor-temperature: Use per-instance callbacks
 CVE-2026-142958|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N/E:U|not stated|Unknown|Unknown|iio: proximity: sx9500: ignore event config writes that don't change state
 CVE-2026-142959|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|iio: light: tsl2591: don't divide by zero
 CVE-2026-142960|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|iio: imu: kmx61: reject duplicate event disable
@@ -342,11 +350,3 @@ CVE-2026-143334|not stated|not stated|none published|not stated|Unknown|Unknown|
 CVE-2026-143335|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|vdpa: invalidate DMA mappings before releasing memory
 CVE-2026-143336|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|vdpa_sim: serialize IOTLB updates with dataplane access
 CVE-2026-143339|not stated|not stated|none published|not stated|Unknown|Unknown|erofs: apply the stacked fs check to extra file-backed devices
-CVE-2026-143340|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|net: lan966x: don't free XDP buffers in fdma tx clear with budget 0
-CVE-2026-143341|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|net: stmmac: fix XDP RX buffer DMA sync length
-CVE-2026-143342|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|net: stmmac: fix VLAN tag stripping on short and non-linear RX frames
-CVE-2026-143343|Moderate|6.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:H/E:U|not stated|Unknown|Unknown|net: stmmac: copy XDP metadata in AF_XDP zero-copy RX
-CVE-2026-143344|Moderate|7.1|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:H/E:U|not stated|Unknown|Unknown|net: stmmac: drop multi-buffer frames in XDP mode
-CVE-2026-143345|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|net: stmmac: drop split frames on AF_XDP zero-copy RX
-CVE-2026-143346|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|net: stmmac: take ownership of saved RX state at poll entry
-CVE-2026-143347|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|tcp: do not let tcp_collapse() drive sk_forward_alloc negative
