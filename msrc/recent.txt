@@ -1,6 +1,7 @@
-# Microsoft MSRC flagged CVEs | fetched 2026-12-23T11:52:23Z | months 2026-Dec | 3900 CVEs read, 391 flagged
-# flagged = Critical severity, OR Exploited:Yes, OR Publicly Disclosed:Yes | 4 exploited | 3 publicly disclosed
+# Microsoft MSRC flagged CVEs | fetched 2026-12-24T02:56:23Z | months 2026-Dec | 3901 CVEs read, 392 flagged
+# flagged = Critical severity, OR Exploited:Yes, OR Publicly Disclosed:Yes | 4 exploited | 4 publicly disclosed
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+ADV260003|Important|7.4|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N|Spoofing|No|Yes|SMB AES-GMAC Signing Nonce Reuse (CVE-2026-126983)
 CVE-2026-105519|Critical|8.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C|Remote Code Execution|Yes|Yes|Microsoft Internet Information Services Remote Code Execution Vulnerability
 CVE-2026-10728|Critical|not stated|none published|not stated|Unknown|Unknown|Incorrect Validation of X.509 Certificates in Mbed TLS
 CVE-2026-109489|Critical|8.1|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Microsoft Entra ID Elevation of Privilege Vulnerability

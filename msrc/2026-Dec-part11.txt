@@ -1,5 +1,6 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-23T11:52:23Z | part 11 of 12 | 350 of 3900 CVEs | CVE-2026-153135 to CVE-2026-66823
+# Microsoft MSRC 2026-Dec | fetched 2026-12-24T02:56:23Z | part 11 of 12 | 350 of 3901 CVEs | CVE-2026-153133 to CVE-2026-66022
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-153133|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153133: Integer overflow in Workers in Google Chrome
 CVE-2026-153135|Important|8.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-153135: Improper privilege management in Workers in Google Chrome
 CVE-2026-153136|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-153136: Uninitialized resource in Skia in Google Chrome
 CVE-2026-153137|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153137: Use after free in Preload in Google Chrome
@@ -349,4 +350,3 @@ CVE-2026-66019|Low|2.3|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:L/A:N|not stated|U
 CVE-2026-66020|Low|2.8|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:L/I:N/A:N|not stated|Unknown|Unknown|Qemu-kvm: virtio-gpu use-after-free via stale blob pointer after resource_detach_backing
 CVE-2026-66021|Moderate|5.3|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:H|not stated|Unknown|Unknown|Qemu-kvm: virtio-gpu: oob access in blob resource creation
 CVE-2026-66022|Moderate|5.6|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:N/I:N/A:H|not stated|Unknown|Unknown|Qemu-kvm: virtio-net dma reentrancy guard uses wrong devicestate, bypassing mmio reentrancy protection
-CVE-2026-66823|Important|6.6|CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Microsoft SQL Server Elevation of Privilege Vulnerability

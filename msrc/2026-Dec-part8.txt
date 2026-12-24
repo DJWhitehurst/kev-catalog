@@ -1,5 +1,6 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-23T11:52:23Z | part 8 of 12 | 350 of 3900 CVEs | CVE-2026-143765 to CVE-2026-146041
+# Microsoft MSRC 2026-Dec | fetched 2026-12-24T02:56:23Z | part 8 of 12 | 350 of 3901 CVEs | CVE-2026-143764 to CVE-2026-146038
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-143764|Moderate|4.3|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|Bluetooth: MSFT: Free the response of the monitor commands
 CVE-2026-143765|Important|7.5|CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Bluetooth: hci_core: Hold hdev->lock when removing advertisement monitors
 CVE-2026-143766|Moderate|6.4|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Bluetooth: hci_debugfs: Fix racy toggling of debugfs controlled flags
 CVE-2026-143767|Important|7.5|CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Bluetooth: MSFT: Protect the event prefix with hdev->lock
@@ -349,4 +350,3 @@ CVE-2026-146035|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:L/E:U|no
 CVE-2026-146036|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|net: fix xfrm_state refcount underflow and leak in skb_ext COW
 CVE-2026-146037|not stated|not stated|none published|not stated|Unknown|Unknown|kho: don't release incoming bootmem areas when kho_init() fails
 CVE-2026-146038|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|net: skbuff: limit folio refcount when copying skb frag references
-CVE-2026-146041|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|mm/huge_memory: use NOFS when allocating while splitting folios

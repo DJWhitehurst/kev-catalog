@@ -1,5 +1,6 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-23T11:52:23Z | part 7 of 12 | 350 of 3900 CVEs | CVE-2026-143335 to CVE-2026-143764
+# Microsoft MSRC 2026-Dec | fetched 2026-12-24T02:56:23Z | part 7 of 12 | 350 of 3901 CVEs | CVE-2026-143334 to CVE-2026-143763
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-143334|not stated|not stated|none published|not stated|Unknown|Unknown|vhost-scsi: do not relock event vq mutex on send_evt fallback
 CVE-2026-143335|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|vdpa: invalidate DMA mappings before releasing memory
 CVE-2026-143336|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|vdpa_sim: serialize IOTLB updates with dataplane access
 CVE-2026-143339|not stated|not stated|none published|not stated|Unknown|Unknown|erofs: apply the stacked fs check to extra file-backed devices
@@ -349,4 +350,3 @@ CVE-2026-143758|Moderate|6.7|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H|not st
 CVE-2026-143759|not stated|not stated|none published|not stated|Unknown|Unknown|xsk: reject TX checksum requests that overflow skb->csum_start
 CVE-2026-143760|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|HID: sensor-hub: Synchronize callback removal with raw events
 CVE-2026-143763|Important|7.5|CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Bluetooth: hci_sync: Fix remaining advertising instance UAFs
-CVE-2026-143764|Moderate|4.3|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|Bluetooth: MSFT: Free the response of the monitor commands

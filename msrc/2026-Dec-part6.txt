@@ -1,5 +1,6 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-23T11:52:23Z | part 6 of 12 | 350 of 3900 CVEs | CVE-2026-142943 to CVE-2026-143334
+# Microsoft MSRC 2026-Dec | fetched 2026-12-24T02:56:23Z | part 6 of 12 | 350 of 3901 CVEs | CVE-2026-142940 to CVE-2026-143333
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-142940|not stated|not stated|none published|not stated|Unknown|Unknown|wifi: mt76: mt7915: unregister thermal cooling device on hwmon failure
 CVE-2026-142943|not stated|not stated|none published|not stated|Unknown|Unknown|ASoC: amd: acp3x-es83xx: Keep an owned codec device reference
 CVE-2026-142945|not stated|not stated|none published|not stated|Unknown|Unknown|ASoC: amd: acp3x-es83xx: Switch to use acpi_bus_get_primary_device()
 CVE-2026-142947|not stated|not stated|none published|not stated|Unknown|Unknown|cxl/core: Skip einj_inject creation when devm_add_action_or_reset() fails
@@ -349,4 +350,3 @@ CVE-2026-143330|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|n
 CVE-2026-143331|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|vhost: reject invalid IOTLB update permissions
 CVE-2026-143332|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|vdpa: fix double free of the reply skb in vdpa_nl_cmd_dev_config_get_doit()
 CVE-2026-143333|not stated|not stated|none published|not stated|Unknown|Unknown|vhost: fix dirty logging for in-order used ring entries
-CVE-2026-143334|not stated|not stated|none published|not stated|Unknown|Unknown|vhost-scsi: do not relock event vq mutex on send_evt fallback

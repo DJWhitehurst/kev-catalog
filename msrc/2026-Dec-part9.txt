@@ -1,5 +1,6 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-23T11:52:23Z | part 9 of 12 | 350 of 3900 CVEs | CVE-2026-146042 to CVE-2026-147884
+# Microsoft MSRC 2026-Dec | fetched 2026-12-24T02:56:23Z | part 9 of 12 | 350 of 3901 CVEs | CVE-2026-146041 to CVE-2026-147883
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-146041|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|mm/huge_memory: use NOFS when allocating while splitting folios
 CVE-2026-146042|Moderate|5.1|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:L/A:H/E:U|not stated|Unknown|Unknown|nvmet: fix one-byte overflow in configfs string show callbacks
 CVE-2026-146043|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|tcp: drain the queues of a listen() that fails
 CVE-2026-146044|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|xfs: force all shared extent swap to use rmap shared path
@@ -349,4 +350,3 @@ CVE-2026-147880|Moderate|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not st
 CVE-2026-147881|Important|8.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-147881: Buffer overflow in GPU in Google Chrome on on Windows
 CVE-2026-147882|Important|3.4|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-147882: Uninitialized resource in ANGLE in Google Chrome on on Windows
 CVE-2026-147883|Moderate|8.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-147883: Incorrect reference resolution in DevTools in Google Chrome on on Mac
-CVE-2026-147884|Important|4.7|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-147884: Out of bounds read in ANGLE in Google Chrome on on Windows
