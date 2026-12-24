@@ -1,5 +1,9 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-24T02:56:23Z | part 6 of 12 | 350 of 3901 CVEs | CVE-2026-142940 to CVE-2026-143333
+# Microsoft MSRC 2026-Dec | fetched 2026-12-24T11:57:57Z | part 6 of 12 | 350 of 3965 CVEs | CVE-2026-142933 to CVE-2026-143329
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-142933|Moderate|5.3|CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|wifi: mac80211: don't seed an S1G sta's last_rate
+CVE-2026-142936|not stated|not stated|none published|not stated|Unknown|Unknown|quota: initialize dquot cache before mounting rootfs
+CVE-2026-142937|not stated|not stated|none published|not stated|Unknown|Unknown|zloop: check that the zone backing file support ->{read,write}_iter
+CVE-2026-142938|Important|8.4|CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|virtio-net: fix frag overflow in big packets receive
 CVE-2026-142940|not stated|not stated|none published|not stated|Unknown|Unknown|wifi: mt76: mt7915: unregister thermal cooling device on hwmon failure
 CVE-2026-142943|not stated|not stated|none published|not stated|Unknown|Unknown|ASoC: amd: acp3x-es83xx: Keep an owned codec device reference
 CVE-2026-142945|not stated|not stated|none published|not stated|Unknown|Unknown|ASoC: amd: acp3x-es83xx: Switch to use acpi_bus_get_primary_device()
@@ -346,7 +350,3 @@ CVE-2026-143326|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|no
 CVE-2026-143327|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|regulator: qcom_spmi: don't take a sleeping lock in the SAW IPI
 CVE-2026-143328|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H/E:U|not stated|Unknown|Unknown|virtio_blk: Reset device on probe error paths after DRIVER_OK
 CVE-2026-143329|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|vduse: avoid infinite loop when no affinity CPU is online
-CVE-2026-143330|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|vhost-vdpa: drop the parent's vq callback before the call fd is released
-CVE-2026-143331|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|vhost: reject invalid IOTLB update permissions
-CVE-2026-143332|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|vdpa: fix double free of the reply skb in vdpa_nl_cmd_dev_config_get_doit()
-CVE-2026-143333|not stated|not stated|none published|not stated|Unknown|Unknown|vhost: fix dirty logging for in-order used ring entries

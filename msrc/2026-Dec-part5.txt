@@ -1,5 +1,9 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-24T02:56:23Z | part 5 of 12 | 350 of 3901 CVEs | CVE-2026-141674 to CVE-2026-142938
+# Microsoft MSRC 2026-Dec | fetched 2026-12-24T11:57:57Z | part 5 of 12 | 350 of 3965 CVEs | CVE-2026-141670 to CVE-2026-142930
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-141670|Critical|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Windows Imaging Component Remote Code Execution Vulnerability
+CVE-2026-141671|Critical|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Windows Text Shaping Remote Code Execution Vulnerability
+CVE-2026-141672|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Microsoft Office Remote Code Execution Vulnerability
+CVE-2026-141673|Important|6.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:N/I:N/A:H/E:U/RL:O/RC:C|Denial of Service|No|No|Window Virtual Filtering Platform (VFP) Denial of Service Vulnerability
 CVE-2026-141674|Important|8.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C|Security Feature Bypass|No|No|Microsoft PowerShell Security Feature Bypass Vulnerability
 CVE-2026-141680|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141680: Incorrect authorization in SiteIsolation.
 CVE-2026-141681|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-141681: Concurrent execution using shared resource with improper synchronization in Loader.
@@ -346,7 +350,3 @@ CVE-2026-142926|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H|not st
 CVE-2026-142927|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|ACPI: glue: Carry out companion lookup under bus_type_sem
 CVE-2026-142928|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|crypto: rsassa-pkcs1 - reject undersized keys when verifying
 CVE-2026-142930|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|wifi: ath12k: fix stale skb pointers after aligned TX payload shift
-CVE-2026-142933|Moderate|5.3|CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|wifi: mac80211: don't seed an S1G sta's last_rate
-CVE-2026-142936|not stated|not stated|none published|not stated|Unknown|Unknown|quota: initialize dquot cache before mounting rootfs
-CVE-2026-142937|not stated|not stated|none published|not stated|Unknown|Unknown|zloop: check that the zone backing file support ->{read,write}_iter
-CVE-2026-142938|Important|8.4|CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|virtio-net: fix frag overflow in big packets receive

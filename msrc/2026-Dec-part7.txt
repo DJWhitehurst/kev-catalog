@@ -1,5 +1,9 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-24T02:56:23Z | part 7 of 12 | 350 of 3901 CVEs | CVE-2026-143334 to CVE-2026-143763
+# Microsoft MSRC 2026-Dec | fetched 2026-12-24T11:57:57Z | part 7 of 12 | 350 of 3965 CVEs | CVE-2026-143330 to CVE-2026-143757
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-143330|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|vhost-vdpa: drop the parent's vq callback before the call fd is released
+CVE-2026-143331|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|vhost: reject invalid IOTLB update permissions
+CVE-2026-143332|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|vdpa: fix double free of the reply skb in vdpa_nl_cmd_dev_config_get_doit()
+CVE-2026-143333|not stated|not stated|none published|not stated|Unknown|Unknown|vhost: fix dirty logging for in-order used ring entries
 CVE-2026-143334|not stated|not stated|none published|not stated|Unknown|Unknown|vhost-scsi: do not relock event vq mutex on send_evt fallback
 CVE-2026-143335|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|vdpa: invalidate DMA mappings before releasing memory
 CVE-2026-143336|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|vdpa_sim: serialize IOTLB updates with dataplane access
@@ -346,7 +350,3 @@ CVE-2026-143754|Important|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not s
 CVE-2026-143755|Important|8.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|net: bcm4908_enet: publish the buffer address before OWN
 CVE-2026-143756|Moderate|6.7|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|net: bcm4908_enet: release the TX ring on stop
 CVE-2026-143757|Important|8.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|net: bcm4908_enet: fix the TX ring wrap
-CVE-2026-143758|Moderate|6.7|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|cxgb4: allocate the full ethtool filter location array
-CVE-2026-143759|not stated|not stated|none published|not stated|Unknown|Unknown|xsk: reject TX checksum requests that overflow skb->csum_start
-CVE-2026-143760|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|HID: sensor-hub: Synchronize callback removal with raw events
-CVE-2026-143763|Important|7.5|CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Bluetooth: hci_sync: Fix remaining advertising instance UAFs

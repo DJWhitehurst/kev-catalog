@@ -1,5 +1,9 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-24T02:56:23Z | part 9 of 12 | 350 of 3901 CVEs | CVE-2026-146041 to CVE-2026-147883
+# Microsoft MSRC 2026-Dec | fetched 2026-12-24T11:57:57Z | part 9 of 12 | 350 of 3965 CVEs | CVE-2026-146035 to CVE-2026-147323
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-146035|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:L/E:U|not stated|Unknown|Unknown|netfilter: xt_IDLETIMER: restrict to init_net
+CVE-2026-146036|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|net: fix xfrm_state refcount underflow and leak in skb_ext COW
+CVE-2026-146037|not stated|not stated|none published|not stated|Unknown|Unknown|kho: don't release incoming bootmem areas when kho_init() fails
+CVE-2026-146038|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|net: skbuff: limit folio refcount when copying skb frag references
 CVE-2026-146041|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|mm/huge_memory: use NOFS when allocating while splitting folios
 CVE-2026-146042|Moderate|5.1|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:L/A:H/E:U|not stated|Unknown|Unknown|nvmet: fix one-byte overflow in configfs string show callbacks
 CVE-2026-146043|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|tcp: drain the queues of a listen() that fails
@@ -171,6 +175,49 @@ CVE-2026-146237|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H|not st
 CVE-2026-146238|Important|8.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|KVM: x86/mmu: Flush TLBs if child SPTE is zapped when splitting a huge SPTE
 CVE-2026-146239|not stated|not stated|none published|not stated|Unknown|Unknown|nvmet: synchronize DH-CHAP secret removal
 CVE-2026-146240|Moderate|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|drm/amdgpu: clear the entire mapping when partially unmapping
+CVE-2026-146243|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|lsm: don't call d_path() when current->fs is NULL
+CVE-2026-146244|Low|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|kprobes: Cool optprobe when dequeuing from optimizing_list
+CVE-2026-146247|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|thermal: sysfs: take the zone lock in the tzp attribute handlers
+CVE-2026-146249|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|drm/amdgpu: switch vm->tlb_seq to dma_fence_chain handling v4
+CVE-2026-146250|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|gpio: arizona: Fix firmware node reference count underflow
+CVE-2026-146251|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|gpio: tps65910: Fix firmware node reference count underflow
+CVE-2026-146252|Low|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|Bluetooth: hci_serdev: stop write_work before closing the port
+CVE-2026-146253|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|udp: only quit inuse scan early on identical SO_REUSEPORT sockets
+CVE-2026-146263|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|smb: smbdirect: don't expose DMA addresses as iova of our MRs
+CVE-2026-146266|Moderate|5.3|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|smb: smbdirect: use separate cqes for MR registration and invalidation
+CVE-2026-146267|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|smb: smbdirect: introduce smbdirect_connection_invalidate_rkey() and its logic
+CVE-2026-146270|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|smb: client: use clear_and_wake_up_bit() for the inode flag bits
+CVE-2026-146271|Moderate|6.8|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|smb: client: use a counter for the nonce of encrypted messages
+CVE-2026-146272|Moderate|4.8|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:L|not stated|Unknown|Unknown|smb: client: fix shift of SID authority[0] in sid_to_key_str()
+CVE-2026-146273|Important|7.1|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:H|not stated|Unknown|Unknown|ksmbd: ignore the allocation size create context on a read-only share
+CVE-2026-146277|Low|3.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N/E:U|not stated|Unknown|Unknown|selinux: fix uninit-value in selinux_socket_connect_helper()
+CVE-2026-146278|Low|3.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|selinux: zero-initialize permission name array in masked av dump
+CVE-2026-146279|Low|2.5|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|selinux: restore the context string on -ESTALE retry
+CVE-2026-146282|Moderate|6.3|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:N/E:U|not stated|Unknown|Unknown|selinux: prevent stale AVC insertions after policy changes
+CVE-2026-146283|Moderate|6.3|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:N/E:U|not stated|Unknown|Unknown|selinux: do not cache permissive grants after enabling enforcing mode
+CVE-2026-146284|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L/E:U|not stated|Unknown|Unknown|mptcp: wake up blocked senders when no sf left
+CVE-2026-146288|Moderate|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|mptcp: count orphans as TCP does
+CVE-2026-146289|Moderate|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|mptcp: limit an orphan probing a zero window
+CVE-2026-146291|Low|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|pmdomain: imx8m-blk-ctrl: Remove the power notifier on probe failure
+CVE-2026-146292|Low|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|pmdomain: core: clear states after freeing them
+CVE-2026-146294|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|perf/core: Fix UAF from remove_on_exec with perf_event_open()
+CVE-2026-146295|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|perf/core: Fix perf_sample_data reuse across software events
+CVE-2026-146296|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|perf/core: Fix perf_pmu_register() sysfs race
+CVE-2026-146297|Low|3.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L/E:U|not stated|Unknown|Unknown|perf/core: Drop css refcount on perf_cgroup_ensure_storage() failure
+CVE-2026-146298|Low|2.3|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:L/I:N/A:N/E:U|not stated|Unknown|Unknown|perf/core: Don't let BPF programs read an uninitialized sample address
+CVE-2026-146299|Low|3.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N/E:U|not stated|Unknown|Unknown|perf/core: Check perf_allow_kernel() in PERF_EVENT_IOC_SET_FILTER
+CVE-2026-146300|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|perf/core: Cancel hrtimer on perf_pmu_unregister()
+CVE-2026-146301|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|misc: fastrpc: fix NULL rpdev dereference when session alloc fails
+CVE-2026-146302|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|misc: fastrpc: drop the DSP-response reference on channel removal
+CVE-2026-146311|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|wifi: nl80211: reject ADD_LINK for an already valid link ID
+CVE-2026-146312|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:L|not stated|Unknown|Unknown|wifi: mac80211: handle failure to re-add interface on address change
+CVE-2026-146313|Important|8.1|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|wifi: cfg80211: don't parse the SNAP header of a too-short A-MSDU subframe
+CVE-2026-146315|Low|3.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|wifi: brcmfmac: zero-pad SDIO write to 4-byte boundary
+CVE-2026-146316|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|watchdog: dw_wdt: Stop ping worker on system suspend
+CVE-2026-146317|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|watchdog: aspeed: bound the pretimeout before scaling it
+CVE-2026-146318|Moderate|6.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:H/E:U|not stated|Unknown|Unknown|virtiofs: fix potential unmount or device removal hang due to stuck FORGETs
+CVE-2026-146320|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|parisc: unwind: Stop at interruptions from user space
+CVE-2026-146322|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|nvmem: layouts: onie-tlv: check both field header and value bounds
 CVE-2026-146431|Important|8.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:N|not stated|Unknown|Unknown|Dropbear SSH before 2026.95 allows rapid extraction of private keys over a network, in part because ECDSA signing in libtomcrypt leaks information through timing. This can allow extracting host private keys or user authentication keys, by making a number of connections and observing timing differences. On 32-bit systems about 1500 connections are required, and on 64-bit systems about 1.5 million, for nistp256. The timing difference is feasible to observe over a network. (If Dropbear SSH is linked against libtomcrypt from an OS, then a patched libtomcrypt is required to address this issue.)
 CVE-2026-146566|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Sssd: zero-length v1 password authtok causes out-of-bounds read in the pam responder
 CVE-2026-146567|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Sssd: idp provider maps entra id groups by displayname, allowing tenant members to match privileged local groups
@@ -303,50 +350,3 @@ CVE-2026-147192|Moderate|6.2|CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not st
 CVE-2026-147285|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|qpdf before 12.4.3 Denial of Service via Linearization Hint Table Parsing
 CVE-2026-147322|Moderate|6.4|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:L/A:H|not stated|Unknown|Unknown|Pango 1.49.1 before 1.58.3 Out-of-Bounds Write via Break Attributes Outside the Text Range
 CVE-2026-147323|Moderate|6.4|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:L/A:H|not stated|Unknown|Unknown|Pango 1.49.3 before 1.58.3 Stack Buffer Overflow via Letter-Spacing Attributes During Shaping
-CVE-2026-147362|Moderate|not stated|none published|not stated|Unknown|Unknown|Malformed source policy from a frontend can crash buildkitd
-CVE-2026-147363|Moderate|not stated|none published|not stated|Unknown|Unknown|Malformed frontend request can crash buildkitd
-CVE-2026-147364|Moderate|not stated|none published|not stated|Unknown|Unknown|Malformed trace data from a build container can crash buildkitd
-CVE-2026-147367|Important|not stated|none published|not stated|Unknown|Unknown|Crafted local source transfer can escape BuildKit state directory
-CVE-2026-147368|Important|not stated|none published|not stated|Unknown|Unknown|Crafted local source transfer can escape BuildKit state directory
-CVE-2026-147369|Moderate|not stated|none published|not stated|Unknown|Unknown|Malformed LLB mount operation can crash buildkitd
-CVE-2026-147383|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Wasmtime: cranelift spillslot offsets wrap for very large function frames
-CVE-2026-147386|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Wasmtime: cranelift: various jump offsets could overflow at extreme ends of ranges.
-CVE-2026-147483|Moderate|not stated|none published|not stated|Unknown|Unknown|http.client accepts responses with conflicting Content-Lengths, enabling response splitting
-CVE-2026-147502|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|NFS-Ganesha V4.0 through V15.14 Heap Buffer Overflow via NFSACL SETACL xdr_setaclargs
-CVE-2026-147644|Moderate|6.2|CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|gitoxide through 0.90.0 Configuration Trust Bypass and .gitmodules Parser Differential
-CVE-2026-147657|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|Hickory-dns before 0.26.4 DNSSEC Bypass via Unrelated Unsigned Zone Records
-CVE-2026-147660|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Hickory DNS 0.26.0-beta.1 before 0.26.4 DNSSEC Validation Bypass via Cache Hash Collision
-CVE-2026-147661|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Hickory-DNS before 0.26.4 Resource Exhaustion via QDCOUNT Vec Pre-allocation
-CVE-2026-147664|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Hickory DNS before 0.26.4 Memory Exhaustion via Cached OPT Pseudo-RRs
-CVE-2026-147665|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Hickory DNS 0.26.0-beta.1 before 0.26.4 DNSSEC Validation Bypass via DS/DNSKEY Name Mismatch
-CVE-2026-147812|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|OpenJPEG OpenJPIP through 2.5.4 Infinite Loop via receive_stream() on Peer EOF
-CVE-2026-147852|Important|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-147852: Improper input validation in FileSystem in Google Chrome
-CVE-2026-147853|Moderate|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-147853: Incorrect authorization in Paint in Google Chrome
-CVE-2026-147854|Moderate|5.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-147854: Improper input validation in Navigation in Google Chrome
-CVE-2026-147855|Moderate|8.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-147855: Use after free in Ozone in Google Chrome
-CVE-2026-147856|Important|3.4|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-147856: Uninitialized resource in GPU in Google Chrome
-CVE-2026-147857|Important|7.5|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-147857: Use after free in WebMCP in Google Chrome
-CVE-2026-147858|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-147858: Incorrect provision of specified functionality in WebRTC in Google Chrome
-CVE-2026-147859|Low|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-147859: Missing authorization in Core in Google Chrome
-CVE-2026-147861|Low|3.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-147861: Incorrect authorization in Network in Google Chrome
-CVE-2026-147862|Important|8.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-147862: Use after free in Compositing in Google Chrome
-CVE-2026-147863|Important|3.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-147863: Incorrect type conversion or cast in Skia in Google Chrome
-CVE-2026-147864|Important|4.7|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-147864: Uninitialized resource in ANGLE in Google Chrome
-CVE-2026-147865|Moderate|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-147865: Improper control of a resource through its lifetime in Skia in Google Chrome
-CVE-2026-147866|Important|5.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-147866: Incorrect authorization in Passwords in Google Chrome
-CVE-2026-147867|Low|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-147867: Incorrect authorization in DevTools in Google Chrome on on Mac
-CVE-2026-147868|Low|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-147868: Use after free in PDFium in Google Chrome
-CVE-2026-147869|Low|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-147869: Incorrect authorization in Network in Google Chrome
-CVE-2026-147870|Moderate|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-147870: Use after free in Images in Google Chrome
-CVE-2026-147871|Important|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-147871: Incorrect authorization in Paint in Google Chrome
-CVE-2026-147872|Low|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-147872: Incorrect authorization in DevTools in Google Chrome
-CVE-2026-147873|Important|4.7|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-147873: Uninitialized resource in WebXR in Google Chrome
-CVE-2026-147874|Important|3.4|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-147874: Uninitialized resource in GPU in Google Chrome
-CVE-2026-147876|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-147876: Information leak in Autofill in Google Chrome
-CVE-2026-147877|Moderate|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-147877: Use after free in Media in Google Chrome
-CVE-2026-147878|Important|3.4|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-147878: Uninitialized resource in ANGLE in Google Chrome on on Windows
-CVE-2026-147879|Moderate|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-147879: Buffer overflow in DevTools in Google Chrome
-CVE-2026-147880|Moderate|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-147880: Use after free in Cast in Google Chrome
-CVE-2026-147881|Important|8.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-147881: Buffer overflow in GPU in Google Chrome on on Windows
-CVE-2026-147882|Important|3.4|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-147882: Uninitialized resource in ANGLE in Google Chrome on on Windows
-CVE-2026-147883|Moderate|8.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-147883: Incorrect reference resolution in DevTools in Google Chrome on on Mac
