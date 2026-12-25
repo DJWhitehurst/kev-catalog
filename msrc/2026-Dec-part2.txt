@@ -1,5 +1,6 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-25T02:47:19Z | part 2 of 12 | 350 of 3965 CVEs | CVE-2026-122856 to CVE-2026-128188
+# Microsoft MSRC 2026-Dec | fetched 2026-12-25T11:49:37Z | part 2 of 13 | 350 of 4332 CVEs | CVE-2026-122855 to CVE-2026-128174
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-122855|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Microsoft Bluetooth Driver Elevation of Privilege Vulnerability
 CVE-2026-122856|Important|6.4|CVSS:3.1/AV:P/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows NFC Class Extension Elevation of Privilege Vulnerability
 CVE-2026-122857|Important|7.5|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Windows DHCP Server Remote Code Execution Vulnerability
 CVE-2026-122858|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Biometric Service Elevation of Privilege Vulnerability
@@ -147,7 +148,7 @@ CVE-2026-124247|Important|7.2|CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H/E:U/R
 CVE-2026-124275|Important|8.0|CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|kube-apiserver remote code execution via data race
 CVE-2026-124332|Moderate|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Schannel user-specified TLS 1.3 is ignored in old Windows
 CVE-2026-124334|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|SCP upload failure ignored
-CVE-2026-124335|Low|3.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|schannel refcount UAF
+CVE-2026-124335|Low|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|schannel refcount UAF
 CVE-2026-124547|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Date::Parse versions before 2.37 for Perl take quadratic time to strip nested parenthesised comments in str2time and strptime
 CVE-2026-124548|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Date::Parse versions before 2.37 for Perl take quadratic time to parse a number followed by a long run of whitespace in str2time and strptime
 CVE-2026-124650|Moderate|not stated|none published|not stated|Unknown|Unknown|Stack overflow vulnerability in font loading impacts Qt Framework
@@ -253,11 +254,13 @@ CVE-2026-125611|Critical|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL
 CVE-2026-125632|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Samba: unauthenticated heap disclosure in the svcctl rpc service
 CVE-2026-125673|Moderate|3.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|Potential cache poisoning via dot segments in request paths
 CVE-2026-125700|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|borrowed header list duphandle UAF
-CVE-2026-125701|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|HTTP/2 proxy CONNECT leaks auth to HTTP/3 origin
+CVE-2026-125701|Moderate|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|HTTP/2 proxy CONNECT leaks auth to HTTP/3 origin
 CVE-2026-125939|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Valkey: Use-after-free of a freed client connection in the script debugger
 CVE-2026-125944|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Valkey: Sentinel hello message discloses the primary's password and redirects monitoring to an attacker address
 CVE-2026-125945|Important|7.5|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Valkey: Sentinel configuration injection through a newline in the hello hostname
 CVE-2026-12603|Important|not stated|none published|not stated|Unknown|Unknown|DoS vulnerability in JAXB-RI - unbounded recursion
+CVE-2026-12637|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|ReDoS in TextTilingTokenizer paragraph-break regex in nltk/nltk
+CVE-2026-12641|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Remote Code Execution via Current-Working-Directory Search Path in nltk/nltk
 CVE-2026-126500|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:H/A:L|not stated|Unknown|Unknown|OFFIS DCMTK (DICOM Toolkit) Partial String Comparison
 CVE-2026-126507|Critical|7.5|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Windows Hyper-V Remote Code Execution Vulnerability
 CVE-2026-126509|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Update Stack Elevation of Privilege Vulnerability
@@ -280,6 +283,11 @@ CVE-2026-126530|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/R
 CVE-2026-126531|Important|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N/E:U/RL:O/RC:C|Security Feature Bypass|No|No|Windows Projected File System Security Feature Bypass Vulnerability
 CVE-2026-126532|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Overlay Filter Elevation of Privilege Vulnerability
 CVE-2026-126533|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|crafted owner references can disclose the garbage collector's service account token
+CVE-2026-12674|Important|7.5|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Arbitrary File Write to Remote Code Execution via Symlink in nltk/nltk
+CVE-2026-12675|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Untrusted Search Path RCE in NLTK ReppTokenizer in nltk/nltk
+CVE-2026-12676|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Untrusted Search Path RCE in NLTK Weka Classifier in nltk/nltk
+CVE-2026-12677|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Untrusted Search Path RCE in NLTK Senna Pipeline in nltk/nltk
+CVE-2026-12678|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Untrusted Search Path RCE in nltk/nltk
 CVE-2026-126882|Important|3.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-126882: Information leak in Skia in Google Chrome
 CVE-2026-126983|Important|7.4|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Samba: smb3_11 aes-128-gmac signing reuses nonces on session binds (multichannel), revealing the ghash key and allowing forged signatures on all channels of the session
 CVE-2026-127014|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Gstreamer: gstreamer: memory corruption via crafted mov/mp4 encryption metadata
@@ -342,11 +350,3 @@ CVE-2026-128170|Important|8.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/R
 CVE-2026-128171|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Cloud Files Mini Filter Driver Elevation of Privilege Vulnerability
 CVE-2026-128173|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Microsoft Exchange Online Remote Code Execution Vulnerability
 CVE-2026-128174|Important|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U/RL:O/RC:C|Denial of Service|No|No|Windows Internet Information Services Denial of Service Vulnerability
-CVE-2026-128175|Important|5.3|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Windows SMB Server Information Disclosure Vulnerability
-CVE-2026-128177|Important|6.6|CVSS:3.1/AV:P/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows NFC Class Extension Elevation of Privilege Vulnerability
-CVE-2026-128179|Important|6.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Windows Cryptographic Services Information Disclosure Vulnerability
-CVE-2026-128180|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Maps Elevation of Privilege Vulnerability
-CVE-2026-128183|Important|7.5|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Tampering|No|No|Windows IIS Tampering Vulnerability
-CVE-2026-128184|Important|5.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:N/A:H/E:U/RL:O/RC:C|Denial of Service|No|No|Telnet Client Denial of Service Vulnerability
-CVE-2026-128185|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Universal Disk Format File System Driver (UDFS) Elevation of Privilege Vulnerability
-CVE-2026-128188|Important|6.7|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Kernel Elevation of Privilege Vulnerability

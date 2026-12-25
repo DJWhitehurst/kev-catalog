@@ -1,5 +1,30 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-25T02:47:19Z | part 7 of 12 | 350 of 3965 CVEs | CVE-2026-143330 to CVE-2026-143757
+# Microsoft MSRC 2026-Dec | fetched 2026-12-25T11:49:37Z | part 7 of 13 | 350 of 4332 CVEs | CVE-2026-143301 to CVE-2026-143731
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-143301|not stated|not stated|none published|not stated|Unknown|Unknown|xfrm: iptfs: fix skb leak on error in __input_process_payload()
+CVE-2026-143302|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|vhost-scsi: do not count PI bytes in the data length
+CVE-2026-143303|not stated|not stated|none published|not stated|Unknown|Unknown|mctp i3c: Fix locking in an error path
+CVE-2026-143306|not stated|not stated|none published|not stated|Unknown|Unknown|bpf: Emit timed may_goto for JITed progs only
+CVE-2026-143307|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|Bluetooth: validate retained LE Set CIG Parameters command length
+CVE-2026-143308|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|Bluetooth: validate retained LE Create CIS command length
+CVE-2026-143309|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H/E:U|not stated|Unknown|Unknown|Bluetooth: hci_core: Initialize advertising RPA work only once
+CVE-2026-143310|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|Bluetooth: hci_sync: Copy the resolving-list IRK under RCU
+CVE-2026-143311|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|Bluetooth: SMP: Protect LTK encryption with RCU
+CVE-2026-143312|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|Bluetooth: SMP: Protect link keys during LTK derivation
+CVE-2026-143313|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U|not stated|Unknown|Unknown|Bluetooth: hci_core: Keep link-key filtering inside RCU
+CVE-2026-143314|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|Bluetooth: hci_sync: Protect resolving-list lookups
+CVE-2026-143315|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|Bluetooth: hci_sync: Copy the LE accept list under hdev->lock
+CVE-2026-143316|Moderate|5.7|CVSS:3.1/AV:A/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U|not stated|Unknown|Unknown|Bluetooth: L2CAP: Hold incoming data until encryption key size is known
+CVE-2026-143317|Moderate|5.7|CVSS:3.1/AV:A/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N/E:U|not stated|Unknown|Unknown|Bluetooth: hci_event: Clear explicit connect state on LE connection
+CVE-2026-143318|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H/E:U|not stated|Unknown|Unknown|Bluetooth: hci_core: Fix queuing rx_work while workqueue is drained
+CVE-2026-143319|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|Bluetooth: hci_core: Initialize IRK before publication
+CVE-2026-143322|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|ASoC: meson: axg-fifo: request the irq with the clock enabled
+CVE-2026-143323|not stated|not stated|none published|not stated|Unknown|Unknown|sched_ext: Reject scx_bpf_destroy_dsq() in tracing programs
+CVE-2026-143324|not stated|not stated|none published|not stated|Unknown|Unknown|bpf: Don't move a MAP_FIXED address in arena_get_unmapped_area()
+CVE-2026-143325|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|gpio: mpc8xxx: Fix potential use-after-free of IRQ domain
+CVE-2026-143326|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|net: sparx5/lan969x: release the in-flight slot of a stale TX skb
+CVE-2026-143327|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|regulator: qcom_spmi: don't take a sleeping lock in the SAW IPI
+CVE-2026-143328|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H/E:U|not stated|Unknown|Unknown|virtio_blk: Reset device on probe error paths after DRIVER_OK
+CVE-2026-143329|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|vduse: avoid infinite loop when no affinity CPU is online
 CVE-2026-143330|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|vhost-vdpa: drop the parent's vq callback before the call fd is released
 CVE-2026-143331|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|vhost: reject invalid IOTLB update permissions
 CVE-2026-143332|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|vdpa: fix double free of the reply skb in vdpa_nl_cmd_dev_config_get_doit()
@@ -325,28 +350,3 @@ CVE-2026-143728|not stated|not stated|none published|not stated|Unknown|Unknown|
 CVE-2026-143729|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|btrfs: wait for a grace period before freeing a new device
 CVE-2026-143730|Important|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H|not stated|Unknown|Unknown|btrfs: send: fix invalid access to inline extents in clone_range()
 CVE-2026-143731|Moderate|6.0|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|tun: flush uc and mc addresses in TUNSETLINK
-CVE-2026-143732|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|s390/cert_store: Only allow the kernel to create cert_store_key keys
-CVE-2026-143733|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|s390/cert_store: Allocate keyring with link restriction
-CVE-2026-143734|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|tun: complete the zerocopy buffer of packets consumed by XDP
-CVE-2026-143736|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|net: do not run out of frags in alloc_skb_with_frags()
-CVE-2026-143737|Low|3.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|net: qrtr: ns: keep notifying local servers after a failed send
-CVE-2026-143738|Moderate|6.4|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|scsi: ufs-mediatek: Use devm_regulator_get() for the va09 regulator
-CVE-2026-143739|not stated|not stated|none published|not stated|Unknown|Unknown|eth: fbnic: skip freed Tx rings in fbnic_get_ts_stats()
-CVE-2026-143740|not stated|not stated|none published|not stated|Unknown|Unknown|eth: fbnic: wait on the correct queues in fbnic_queue_stop()
-CVE-2026-143741|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|net/mlx5: DR, Fix out-of-bounds write when sync to HW fails
-CVE-2026-143742|not stated|not stated|none published|not stated|Unknown|Unknown|net/mlx5: HWS, Handle NULL in vport destination action creation
-CVE-2026-143743|Important|7.4|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|net: clear skb->mac_len in skb_unset_mac_header()
-CVE-2026-143744|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|net/mlx5e: Release FIB event work flows before dropping RTNL
-CVE-2026-143745|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|af_packet: avoid waiting for TPACKET_V3 copies at retirement
-CVE-2026-143746|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|ALSA: pcm: Fix potential ABBA deadlock at snd_pcm_action_nonatomic()
-CVE-2026-143747|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|HID: sensor: custom: Serialize misc device reads
-CVE-2026-143748|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|HID: sensor: custom: Fix state lifetime during removal
-CVE-2026-143749|not stated|not stated|none published|not stated|Unknown|Unknown|usb: gadget: f_hid: fix get_req leak when usb_gstrings_attach() fails
-CVE-2026-143750|not stated|not stated|none published|not stated|Unknown|Unknown|usb: gadget: f_hid: fix report_list entries leak
-CVE-2026-143751|Moderate|6.4|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|dmaengine: rcar-dmac: Add missing dma_descriptor_unmap()
-CVE-2026-143752|not stated|not stated|none published|not stated|Unknown|Unknown|tcp: initialize ir_rmt_addr and ir_loc_addr in cookie_v6_check()
-CVE-2026-143753|Important|8.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|net/mlx5e: SHAMPO: Do not merge packets with different kTLS RX state
-CVE-2026-143754|Important|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|net: bcm4908_enet: order the TX ring index accesses
-CVE-2026-143755|Important|8.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|net: bcm4908_enet: publish the buffer address before OWN
-CVE-2026-143756|Moderate|6.7|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|net: bcm4908_enet: release the TX ring on stop
-CVE-2026-143757|Important|8.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|net: bcm4908_enet: fix the TX ring wrap

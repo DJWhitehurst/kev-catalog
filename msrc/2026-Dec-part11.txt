@@ -1,5 +1,107 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-25T02:47:19Z | part 11 of 12 | 350 of 3965 CVEs | CVE-2026-151779 to CVE-2026-17588
+# Microsoft MSRC 2026-Dec | fetched 2026-12-25T11:49:37Z | part 11 of 13 | 350 of 4332 CVEs | CVE-2026-148118 to CVE-2026-154324
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-148118|Low|5.4|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:L|not stated|Unknown|Unknown|Chromium CVE-2026-148118: UI misrepresentation in Browser in Google Chrome
+CVE-2026-148119|Low|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-148119: Missing authorization in Chromecast in Google Chrome
+CVE-2026-148121|Important|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148121: Use after free in Permissions in Google Chrome
+CVE-2026-148123|Low|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-148123: Improper certificate validation in HTTP2 in Google Chrome
+CVE-2026-148124|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148124: Use after free in WebRTC in Google Chrome
+CVE-2026-148125|Important|7.5|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148125: Race condition in V8 in Google Chrome
+CVE-2026-148288|Important|8.2|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:H|not stated|Unknown|Unknown|Iperf3: iperf3: unauthenticated remote out-of-bounds write via int64 json to int32 settings truncation
+CVE-2026-148492|Low|3.1|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Jenkins Git Plugin 5.11.0 and earlier restricts checking out repositories from the Jenkins controller's file system, but applies this restriction to the repository URL before build parameters in it are expanded, allowing attackers with Item/Configure permission to check out repositories stored on the Jenkins controller's file system.
+CVE-2026-148493|Low|3.1|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Jenkins Git Plugin 5.11.0 and earlier does not apply the restriction on checking out repositories from the Jenkins controller's file system to operations on Git SCM sources, such as listing branches and tags or reading files from repositories, allowing attackers with Item/Configure permission to access repositories stored on the Jenkins controller's file system.
+CVE-2026-148633|Important|not stated|none published|not stated|Unknown|Unknown|In Eclipse Implementation of JAXB Fast Infoset (`com.sun.xml.fastinfoset:FastInfoset`) versions up to and including 2.1.1, the Fast Infoset decoder (`Decoder`, `SAXDocumentParser`, `StAXDocumentParser`, `DOMDocumentParser`) trusts the 32-bit length in `*_LARGE_LENGTH` string and octet headers without checking its sign or upper bound. It then allocates a buffer of the claimed size before reading the data. A remote attacker who can send a Fast Infoset document to an application that parses it can use a payload of a few bytes to force allocations of up to about 2 GiB, which causes an `OutOfMemoryError` and denial of service. Overflowing length values also cause unexpected runtime exceptions.
+CVE-2026-148636|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|CPAN::Meta::YAML versions before 0.021 for Perl take quadratic time to load a value containing a long run of whitespace
+CVE-2026-148665|Important|7.8|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Qemu-kvm: virtio-pci: use-after-free via completion dma write to the parent root port slot control
+CVE-2026-148825|Moderate|4.9|CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|389-ds-base: precomputed vlv indexes expose hidden-entry counts and hidden sort-key values
+CVE-2026-148832|Low|not stated|none published|not stated|Unknown|Unknown|Signed Git tag verification accepts unsigned text in the tag message
+CVE-2026-148942|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|pdfminer.six through 20260107 Denial of Service via Self-Referencing Indirect Object
+CVE-2026-148995|Moderate|6.5|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:H|not stated|Unknown|Unknown|lwIP MQTT client use-after-free when an application request callback frees the client
+CVE-2026-149018|Important|8.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|SQL injection through values the driver puts into SQL text
+CVE-2026-149020|Important|7.1|CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Positioned writes and catalog results go to another user's objects
+CVE-2026-149141|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:L|not stated|Unknown|Unknown|OSGeo libgeotiff through 1.7.4 Heap Out-of-Bounds Read via GeoKeyDirectory Tag
+CVE-2026-149142|Moderate|6.1|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:H|not stated|Unknown|Unknown|OSGeo libgeotiff through 1.7.4 Stack-based Buffer Overflow via GTIFWriteKeys()
+CVE-2026-149205|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|numcodecs 0.1.0 before 0.15.2, 0.16.0 before 0.16.6, and 0.17.0 before 0.17.1 RCE via Pickle Codec
+CVE-2026-149215|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|ReportLab before 5.1.3 Denial of Service via Unbounded Shift in rl_safe_eval
+CVE-2026-149218|Important|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|ReportLab before 5.1.3 Inadequate Encryption Strength via 40-bit RC4 Default
+CVE-2026-149223|Important|not stated|none published|not stated|Unknown|Unknown|Host File Exfiltration in Cloud Hypervisor via Guest-Triggered QCOW2 Metadata Corruption
+CVE-2026-149493|Moderate|6.5|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:L/A:N|not stated|Unknown|Unknown|Axios from 0.17.0 before 0.35.0 proxy: false Bypass via Node Native Proxy Agent
+CVE-2026-149495|Important|6.5|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:L/A:N|not stated|Unknown|Unknown|Axios 0.19.0 before 0.35.0 NO_PROXY Bypass via IDN and IPv6 Entries
+CVE-2026-149508|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Astral uv 0.1.29 through 0.13.9 ZIP Payload Obfuscation via Conflicting Compressed Sizes
+CVE-2026-149590|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Emacs: emacs: arbitrary code execution via vhdl-mode project file loading
+CVE-2026-149676|Critical|8.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|dnsmasq 2.93 Signal Handler Race Condition in DNSSEC TCP Child Pipe
+CVE-2026-149757|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Sssd: sssd: out-of-bounds read in sssd_pam via zero-length string item in extract_string()
+CVE-2026-149763|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Sudo 1.9.8 through 1.9.17p2 NULL Pointer Dereference in sudo_logsrvd via RestartMessage
+CVE-2026-149800|Important|6.5|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|wpa_supplicant 2.9 before 2.12.1 NULL Pointer Dereference via DPP GAS Initial Request
+CVE-2026-149919|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Clone versions before 0.52 for Perl copy perl-internal and XS extension magic to the clone, causing memory corruption and binding clones of %ENV and %SIG to the process
+CVE-2026-149921|Important|9.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|Improper input validation in GridFS file operations in the MongoDB Python Driver
+CVE-2026-149992|Important|7.1|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:H|not stated|Unknown|Unknown|XML::Parser versions before 2.61 for Perl read out of bounds when a document names a crafted encoding map in the current working directory
+CVE-2026-150108|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|389-ds-base: sasl plain authentication failures are not counted toward account lockout
+CVE-2026-150132|Moderate|6.1|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:H|not stated|Unknown|Unknown|libcaca through 0.99.beta20 Heap Out-of-Bounds Read via import_caca Frame Count Integer Overflow
+CVE-2026-150133|Moderate|6.1|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:H|not stated|Unknown|Unknown|libcaca through 0.99.beta20 Out-of-Bounds Read via import_caca Frame Dimension Integer Overflow
+CVE-2026-150134|Low|3.3|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|libcaca through 0.99.beta20 Heap Out-of-Bounds Read via caca_import_canvas_from_memory
+CVE-2026-150135|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Sudo 1.9.8 through 1.9.17p2 NULL Pointer Dereference in sudo_logsrvd via AlertMessage
+CVE-2026-150139|Important|8.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Gstreamer1-plugins-good: gstreamer1-plugins-good: integer overflow leading to an out-of-bounds write in the iir equalizer plugins
+CVE-2026-150185|Important|not stated|none published|not stated|Unknown|Unknown|Stale multibyte state in shell escaping can hang requests on ZTS builds
+CVE-2026-150191|Important|not stated|none published|not stated|Unknown|Unknown|wolfSSL_X509_verify_cert() stale temporary CA
+CVE-2026-150192|Important|not stated|none published|not stated|Unknown|Unknown|wolfSSL_clear() issue with ephemeral-key flag reset
+CVE-2026-150246|Important|8.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Shadow-utils: shadow-utils: lpe via accountsservice and shadow-utils - prefix symlink race to root
+CVE-2026-150326|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Incus before 7.7.0 Denial of Service via Unbounded Remote Server Replies
+CVE-2026-150327|Important|6.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:N/I:N/A:H|not stated|Unknown|Unknown|Incus before 7.7.0 Denial of Service via Unbounded Instance Data Handling
+CVE-2026-150328|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Incus before 7.7.0 Denial of Service by Restricted Project Clients
+CVE-2026-150329|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Incus before 7.7.0 Project Limits Bypass via Accounting and Storage Flaws
+CVE-2026-150332|Important|8.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:L/A:N|not stated|Unknown|Unknown|Incus before 7.7.0 Cross-Project Image Access and Poisoning via Shared Fingerprints
+CVE-2026-150340|Critical|9.9|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Incus before 7.7.0 Host File Read and Write via Storage Volumes
+CVE-2026-150387|Moderate|not stated|none published|not stated|Unknown|Unknown|PHP-FPM sample status page XSS via status values inserted as HTML
+CVE-2026-150395|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|389-ds-base: out-of-bounds read in slapi_sdn_issuffix() via nul in normalised dn
+CVE-2026-150630|Critical|not stated|none published|not stated|Unknown|Unknown|PHP Apache module memory corruption after an included script is aborted
+CVE-2026-150631|Moderate|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|libsdl-org SDL_image XCF Loader IMG_xcf.c do_layer_surface null pointer dereference
+CVE-2026-150632|Low|2.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|libsdl-org SDL_image XCF Loader IMG_xcf.c IMG_LoadXCF_IO memory allocation
+CVE-2026-150678|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Gitoxide gix before 0.91.0 Trust Bypass via ThreadSafeRepository::open_from_paths
+CVE-2026-150690|Moderate|not stated|none published|not stated|Unknown|Unknown|OPcache shared cache type confusion can crash PHP workers
+CVE-2026-150691|Critical|not stated|none published|not stated|Unknown|Unknown|JIT memory corruption after a process is terminated during a compilation
+CVE-2026-150694|Moderate|6.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:L|not stated|Unknown|Unknown|LibRaw Canon CR3 Decoder crx.cpp crxParseImageHeader out-of-bounds write
+CVE-2026-150718|Moderate|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|LibRaw CR3 Parser cr3_parser.cpp selectCRXFrame null pointer dereference
+CVE-2026-150728|Moderate|not stated|none published|not stated|Unknown|Unknown|Session files handler leaks path existence in strict mode
+CVE-2026-150739|Important|not stated|none published|not stated|Unknown|Unknown|Unbounded loop in DateTimeZone::getTransitions() can lead to denial of service
+CVE-2026-150743|Moderate|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|Artifex MuJS jsproperty.c itflatten recursion
+CVE-2026-150761|Important|7.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:H|not stated|Unknown|Unknown|SpeexDSP through 1.2.1 Integer Overflow via filt_len Rounding in update_filter()
+CVE-2026-151055|Moderate|not stated|none published|not stated|Unknown|Unknown|SOAP WSDL schema attribute that refers to itself can crash PHP
+CVE-2026-151056|Moderate|not stated|none published|not stated|Unknown|Unknown|SOAP WSDL schema group references resolved without a depth limit can crash PHP
+CVE-2026-151070|Critical|not stated|none published|not stated|Unknown|Unknown|MySQL string escaping bypass with the gb18030 charset can lead to SQL injection
+CVE-2026-151077|Critical|9.4|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:H|not stated|Unknown|Unknown|Clone versions before 0.53 for Perl leave data held in threads::shared arrays shared with the clone, so writes to the clone change the original
+CVE-2026-151078|Critical|9.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H|not stated|Unknown|Unknown|Clone versions before 0.53 for Perl give new data a stale clone when a tied FETCH frees data already cloned and the new data reuses its address
+CVE-2026-151083|Moderate|not stated|none published|not stated|Unknown|Unknown|Mysqlnd over-reads in greeting and column definition packets
+CVE-2026-151112|Moderate|not stated|none published|not stated|Unknown|Unknown|PDO Firebird BLOB fetch can return uninitialized memory
+CVE-2026-151113|Critical|not stated|none published|not stated|Unknown|Unknown|PHP Apache module use-after-free during internal redirects
+CVE-2026-151128|Important|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Module::Load versions before 0.40 for Perl allow code injection through the package, module and import names passed to load_remote and autoload_remote
+CVE-2026-151129|Moderate|9.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Module::Load versions from 0.22 before 0.40 for Perl allow files outside of @INC to be loaded via module names with repeated leading separators
+CVE-2026-151153|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|ImageMagick before 6.9.13-63 and 7.1.2-38 Infinite Loop via FITS Decoder
+CVE-2026-151185|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Vim 9.2.0839 before 9.2.1346 OS Command Injection via PowerShell ftplugin GetHelp
+CVE-2026-151236|Important|8.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Libtalloc: talloc array functions truncate large element counts to 32 bits
+CVE-2026-151510|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|Axios before 0.35.0 and 1.21.0 maxBodyLength Bypass via String Streams
+CVE-2026-151511|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|Axios 1.16.0 before 1.21.0 Memory Exhaustion via Fetch Adapter FormData
+CVE-2026-151513|Important|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Axios from 0.25.0 before 0.35.0 Credential Leak via Subdomain Redirects
+CVE-2026-151514|Moderate|5.6|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:L|not stated|Unknown|Unknown|Axios from 1.8.2 before 1.21.0 Prototype Pollution Gadget via allowAbsoluteUrls
+CVE-2026-151515|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Axios before 0.35.0 and 1.21.0 DoS via FormData-to-JSON Array Indices
+CVE-2026-151516|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Axios before 0.35.0 and 1.21.0 Memory Exhaustion DoS via toFormData Serializer
+CVE-2026-151517|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Axios from 1.0.0 before 1.21.0 Denial of Service via AxiosTransformStream Rate Limiting
+CVE-2026-151519|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:L|not stated|Unknown|Unknown|Axios 1.16.1 before 1.21.0 NO_PROXY Bypass via HTTPS Redirect Agent Reuse
+CVE-2026-151520|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|Axios 1.16.0 through 1.22.0 Denial of Service via Case-Variant Data URLs in Fetch Adapter
+CVE-2026-151521|Moderate|3.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|Axios 1.12.2 before 1.21.0 Prototype Pollution Gadget via Fetch Adapter
+CVE-2026-151522|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Axios from 0.20.0 before 0.35.0 Denial of Service via Unbounded params Merge
+CVE-2026-151535|Important|6.5|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|hostapd 2.12 through 2.12.2 Heap Out-of-Bounds Write via wpa_verify_key_mic()
+CVE-2026-151564|Important|7.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L/E:X/RL:X/RC:C|not stated|Unknown|Unknown|Tencent RapidJSON Schema Validation schema.h AppendToken integer overflow
+CVE-2026-151645|Important|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Memcached 1.6.40 before 1.6.47 Out-of-Bounds Read via ms Command Logging
+CVE-2026-151647|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Game Music Emu (libgme) before 0.6.6 Heap Buffer Overflow via VGM PSG Clock
+CVE-2026-151648|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Game Music Emu (libgme) before 0.6.6 Out-of-Bounds Write via Uninitialized Ay_Emu::apu_addr
+CVE-2026-151656|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Rsyslog: rsyslog: privilege escalation via arbitrary file overwrite in user message module
+CVE-2026-151658|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Rsyslog: rsyslog: denial of service via wildcard symlink handling in imfile module
+CVE-2026-151701|Moderate|not stated|none published|not stated|Unknown|Unknown|PKCS#7/CMS SignedData verification ignores caller-supplied content when embedded eContent is present
+CVE-2026-151718|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Evince: evince: out-of-bounds writes in dvi backend tfm/gf/vf/pk font parsers
+CVE-2026-151720|not stated|not stated|none published|not stated|Unknown|Unknown|
+CVE-2026-151767|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|ImageMagick before 6.9.13-63 and 7.1.2-38 Resource Exhaustion via MVG Pattern Rendering
+CVE-2026-151776|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|CryptX versions before 0.091_002 for Perl allow CPU exhaustion via an oversized modulus or public exponent in Crypt::PK::RSA import_key
+CVE-2026-151777|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|CryptX versions before 0.092_001 for Perl allow CPU exhaustion via an RSA public key modulus with all-ones low digits in Crypt::PK::RSA verify_message
 CVE-2026-151779|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Cache::FileCache versions before 2.00 for Perl allow local users to run shell commands as the cache's user via file names planted in the cache directory
 CVE-2026-152363|Important|7.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L|not stated|Unknown|Unknown|WordPress Graphene theme < 2.9.7 - Cross Site Scripting (XSS) vulnerability
 CVE-2026-15251|Moderate|6.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:N/I:L/A:H|not stated|Unknown|Unknown|Qemu-kvm: qxl: oob heap write in qxl_blit due to stride mismatch
@@ -237,6 +339,8 @@ CVE-2026-153329|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:N|not s
 CVE-2026-153330|Low|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-153330: UI misrepresentation in Autofill in Google Chrome
 CVE-2026-153331|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153331: Out of bounds write in V8 in Google Chrome
 CVE-2026-153398|Moderate|6.5|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:L/A:N|not stated|Unknown|Unknown|16-Bit Length Truncation in wolfCrypt STM32 CubeMX HAL Hardware Cipher Calls
+CVE-2026-15363|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Quadratic-time DoS in NLTK Markdown corpus reader blockquotes/lists in nltk/nltk
+CVE-2026-15364|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Quadratic-time DoS in NLTK GDFA in nltk/nltk
 CVE-2026-154106|Important|7.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L|not stated|Unknown|Unknown|Out-of-bounds Read in GNU SASL
 CVE-2026-154165|Important|8.2|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:H|not stated|Unknown|Unknown|libexpat through 2.11.0 Out-of-Bounds Write in doProlog via Shared DTD Scaffold
 CVE-2026-154192|Moderate|5.6|CVSS:3.1/AV:P/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Cryptsetup: cryptsetup: luks2 backup segments outside reencryption allow silent decryption
@@ -246,107 +350,3 @@ CVE-2026-154197|Important|7.0|CVSS:3.1/AV:P/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N|not s
 CVE-2026-154198|Moderate|4.0|CVSS:3.1/AV:P/AC:H/PR:N/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Cryptsetup: cryptsetup: luks1 null cipher detection bypass stores volume key unencrypted
 CVE-2026-154223|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Type confusion in the MQTT5 client acknowledgement handling in aws-c-mqtt
 CVE-2026-154324|Moderate|not stated|none published|not stated|Unknown|Unknown|Detached PKCS#7/CMS signature verification can return success without verifying any signature
-CVE-2026-154341|Moderate|not stated|none published|not stated|Unknown|Unknown|Alt cert chain processing clears prior verification errors, yielding incorrect X509_V_OK
-CVE-2026-154343|Moderate|not stated|none published|not stated|Unknown|Unknown|Incomplete reset of session-ticket resumption state on reused server connections enables forged resumption
-CVE-2026-154388|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|ntopng through 7.0 Missing Authorization via REST v2 Alert Delete and Acknowledge Endpoints
-CVE-2026-154428|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|libgit2 before 1.8.8 and 1.9.8 Symlink Path Traversal via Checkout Directory Cache
-CVE-2026-154429|Moderate|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|libgit2 before 1.8.8 and 1.9.8 Symlink Write Outside Working Tree via Merge
-CVE-2026-154462|Important|6.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:H|not stated|Unknown|Unknown|libgit2 before 1.9.8 Heap Out-of-Bounds Write via Commit-Graph Checksum Parsing
-CVE-2026-154483|not stated|3.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Clone versions before 0.53 for Perl read freed memory when a tied FETCH run during the clone unties the variable being cloned
-CVE-2026-154489|not stated|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|containerd: host disk exhaustion when pulling an image with an unbounded layer stream
-CVE-2026-154490|not stated|not stated|none published|not stated|Unknown|Unknown|containerd: daemon crash when pulling an image with a crafted Content-Length header
-CVE-2026-154491|not stated|4.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:L/I:L/A:L|not stated|Unknown|Unknown|Vim is an open source, command line text editor. Prior to 9.2.1540, the C omni-completion script runtime/autoload/ccomplete.vim constructs and executes a vimgrep command using an insufficiently escaped argument, which allows a local attacker to execute arbitrary Ex and shell commands via a tags file in a directory whose name contains a newline, when the user invokes omni-completion. This issue is fixed in version 9.2.1540.
-CVE-2026-154626|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:L/A:H|not stated|Unknown|Unknown|Shim: shim 16.1: ignored startimage uninstall error causes signed-chain boot uaf
-CVE-2026-154739|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|SQLite through 3.55.0 Heap Buffer Overflow via FTS5 NEAR Query
-CVE-2026-154740|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|SQLite through 3.55.0 Heap Buffer Overflow via FTS5 fts5MergePrefixLists()
-CVE-2026-155025|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Sudo 1.9.9 through 1.9.17p2 Double Free via DSO-Based Intercept Cleanup
-CVE-2026-155034|Critical|9.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H|not stated|Unknown|Unknown|Template::Stash::XS versions before 3.107 for Perl read freed memory when code run during a variable lookup frees the value being read
-CVE-2026-155035|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Template::Provider versions before 3.107 for Perl write and load compiled templates outside COMPILE_DIR via parent-directory elements in a template name
-CVE-2026-155036|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Template::Plugin::String versions before 3.107 for Perl allow request data passed to String() to select output filters that run code
-CVE-2026-155037|Critical|9.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H|not stated|Unknown|Unknown|Template::App::ttree versions before 3.107 for Perl keep the setuid bit after a failed chown with --preserve and write through destination symlinks with --link
-CVE-2026-155040|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Template::Directive versions before 3.107 for Perl allow request data to run Perl through a list value in an interpolated variable name
-CVE-2026-155041|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Template::Stash versions before 3.107 for Perl allow templates to call any loaded Perl function through package-qualified method names
-CVE-2026-155042|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Template::Parser versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled via a single-quoted string ending in a backslash
-CVE-2026-155043|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Template::Document versions before 3.107 for Perl allow templates to run Perl and write files with EVAL_PERL disabled via the template variable
-CVE-2026-155046|Critical|9.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|Template::Stash::XS versions before 3.107 for Perl write below the Perl argument stack when method calls fail during a dotted variable lookup
-CVE-2026-155158|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|pdf-reader through 2.16.0 Denial of Service via Xref Subsection Entry Count
-CVE-2026-155159|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|pdf-reader through 2.16.0 Denial of Service via FlateDecode Decompression Bomb
-CVE-2026-155242|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-155242: Use after free in FileAPI in Google Chrome
-CVE-2026-155244|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-155244: Incorrect authorization in Downloads in Google Chrome
-CVE-2026-155247|Important|8.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-155247: Use after free in Prerender in Google Chrome
-CVE-2026-155248|Important|8.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-155248: Use after free in FileSystem in Google Chrome
-CVE-2026-155250|Important|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-155250: Improper state validation in Storage in Google Chrome
-CVE-2026-155251|Important|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-155251: Concurrent execution using shared resource with improper synchronization in Interstitials in Google Chrome
-CVE-2026-155252|Important|8.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-155252: Integer overflow in Scroll in Google Chrome
-CVE-2026-155255|Important|7.4|CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-155255: Non-equivalent data transformation in TrustedWebActivities in Google Chrome on on Android
-CVE-2026-155256|Moderate|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-155256: UI misrepresentation in Animation in Google Chrome
-CVE-2026-155257|Low|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-155257: Incorrect authorization in Scroll in Google Chrome
-CVE-2026-155327|not stated|not stated|none published|not stated|Unknown|Unknown|
-CVE-2026-155333|Moderate|not stated|none published|not stated|Unknown|Unknown|Vim is an open source, command line text editor. Prior to 9.2.1545, on Unix-like systems the filetype detection for README files passes the name of the file's directory to glob(), so that a crafted directory name containing backticks executes arbitrary shell commands when a README file in it is opened.
-CVE-2026-155334|not stated|not stated|none published|not stated|Unknown|Unknown|Vim is an open source, command line text editor. Prior to 9.2.1541, when the output of a job running in a terminal window ends with an ESC followed by a C0 control character inside an OSC or DCS string, the length of the final string fragment underflows in the bundled libvterm. Vim then copies that fragment using the bogus length, which reads far beyond the end of the buffer and crashes Vim. This issue is fixed in version 9.2.1541.
-CVE-2026-155335|Moderate|not stated|none published|not stated|Unknown|Unknown|Vim is an open source, command line text editor. Prior to 9.2.1542, a crafted spell file with a shared tree node reference pointing into the middle of a node makes Vim use a character byte as a sibling count, which reads beyond the end of the tree and crashes Vim. The spell file can be loaded through a modeline setting 'spelllang'. This issue is fixed in version 9.2.1542.
-CVE-2026-155336|Moderate|not stated|none published|not stated|Unknown|Unknown|Vim is an open source, command line text editor. Prior to 9.2.1543, a crafted spell file with a shared node reference whose byte value is zero makes Vim use the node index as a prefix condition number, reading a pointer beyond the end of an array and dereferencing it during ordinary spell checking.
-CVE-2026-155337|Moderate|not stated|none published|not stated|Unknown|Unknown|Vim is an open source, command line text editor. Prior to 9.2.1544, the netrw plugin interpolates directory paths into the commands of its Bookmarks, History and Targets menus in GUI Vim without neutralizing key notation, tabs or newlines, allowing a crafted directory path to execute arbitrary Ex and operating-system commands when the menus are rebuilt or an entry is selected.
-CVE-2026-155377|Important|not stated|none published|not stated|Unknown|Unknown|linuxkm pkcs1 sign stack buffer overflow via oversized digest length
-CVE-2026-155438|Important|not stated|none published|not stated|Unknown|Unknown|DOMPurify through 3.5.1, when SAFE_FOR_TEMPLATES is used and the browser supports declarative partial updates, mishandles reordered table content, leading to "mode-specific and fairly niche" XSS.
-CVE-2026-155441|Critical|9.9|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|In MIT krb5 (aka Kerberos 5) 1.22.4, an authenticated attacker can cause kadmind to free an invalid pointer during a password-change request.
-CVE-2026-155448|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|The serde_yaml crate through 0.9.34 for Rust has excessive memory consumption when deserializing YAML because an alias jump is mishandled.
-CVE-2026-155649|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|pdf-reader through 2.16.0 Denial of Service via Xref Stream Size and Index
-CVE-2026-155650|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|pdf-reader through 2.16.0 Denial of Service via Object Stream /N Count
-CVE-2026-155651|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|pdf-reader through 2.16.0 Denial of Service via Zero TIFF Predictor Columns
-CVE-2026-155652|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|pdf-reader through 2.16.0 Denial of Service via CID Font /W Range Expansion
-CVE-2026-155683|Important|7.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Accountsservice: accountsservice: setpassword allows local privilege escalation via newline injection into chpasswd
-CVE-2026-155725|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|starlette: Denial of Service via client-chosen multipart charset decoding
-CVE-2026-15578|Moderate|5.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:L|not stated|Unknown|Unknown|Qemu-kvm: vnc: tight png channel-max truncation causes remote denial of service
-CVE-2026-155915|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|yq 4.35.1 through 4.55.1 Lua Code Injection via Tagged Scalars in Lua Encoder
-CVE-2026-155918|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Sudo 1.8.6 through 1.9.17p2 Privilege Escalation via SSSD Defaults Query Failure
-CVE-2026-156093|Important|6.8|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|JupyterLab 3.0.0 before 4.6.7 Path Traversal in HTML Viewer Base URL
-CVE-2026-156094|Important|8.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|JupyterLab 3.0.0 before 4.6.7 XSS via Settings Prefix or Translations
-CVE-2026-156098|Important|8.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|JupyterLab from 4.0.0a25 before 4.6.7 XSS via Table of Contents base_numbering
-CVE-2026-156099|Important|6.8|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|JupyterLab from 4.0.0a29 before 4.6.7 Dependency Confusion via Extension Manager
-CVE-2026-156100|Important|8.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|JupyterLab 4.4.0 before 4.6.7 Settings Import Hides Code-Running Key Bindings
-CVE-2026-156101|Important|8.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|JupyterLab 4.5.7 before 4.6.7 Command Link Prompt Bypass in Notebooks
-CVE-2026-156102|Important|8.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|JupyterLab 0.25.0 before 4.6.7 XSS via Vega Chart Renderer
-CVE-2026-156103|Important|8.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|JupyterLab from 0.24.0 before 4.6.7 XSS via Saved update_display_data Output
-CVE-2026-156104|Important|6.8|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|JupyterLab before 4.6.7 Path Traversal XSS via Contents Requests
-CVE-2026-156182|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|GNOME libxml2 through 2.15.4 NULL Pointer Dereference in xmlRegExecPushStringInternal()
-CVE-2026-156327|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|SQLite before 3.55.0 NULL Pointer Dereference via SHA1 Extension sha1_query()
-CVE-2026-156328|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|SQLite before 3.55.0 Stack Exhaustion via R-Tree removeNode() Recursion
-CVE-2026-156329|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|SQLite 3.35.0 before 3.55.0 Stack Exhaustion via VACUUM execSql() Recursion
-CVE-2026-156330|Low|3.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|SQLite before 3.55.0 Memory Leak via FTS5 sqlite3Fts5ExprAnd()
-CVE-2026-156333|Low|3.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|SQLite before 3.55.0 Memory Leak in FTS3 fts3EvalDeferredPhrase()
-CVE-2026-156334|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|SQLite before 3.55.0 Divide by Zero in FTS3 fts3EvalAverageDocsize()
-CVE-2026-156335|Moderate|6.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:H|not stated|Unknown|Unknown|SQLite before 3.55.0 Heap Buffer Over-Read in sqlite3Insert()
-CVE-2026-156494|Important|8.1|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|Bluez: bluez: heap-based out-of-bounds write in avrcp browsing response generation
-CVE-2026-156550|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N|not stated|Unknown|Unknown|Addressable 2.0.0 before 2.10.0 Interpretation Conflict via normalized_host Decoding
-CVE-2026-156562|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Redis 8.0.0 through 8.12.2 Use-After-Free via Vector Set RESTORE
-CVE-2026-156763|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|libhsplasma before 2026.12.06 Stack Buffer Overflow via plVertCoder UV Channel Count
-CVE-2026-156769|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|pdfTeX through 1.40.29 Out-of-Bounds Write via read_sfd in subfont.c
-CVE-2026-156770|Important|7.1|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:H|not stated|Unknown|Unknown|hostapd 2.12 through 2.12.2 Missing Authorization via AP MLD Link Reconfiguration Request
-CVE-2026-156771|Moderate|5.4|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:L|not stated|Unknown|Unknown|hostapd 2.12 through 2.12.2 EAPOL-Key MIC Verification Bypass via FT-SAE-EXT-KEY
-CVE-2026-156772|Moderate|4.3|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|hostapd 2.10 through 2.12.2 Denial of Service via Replayed FT Authentication Frame
-CVE-2026-156773|Important|6.3|CVSS:3.1/AV:A/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:H|not stated|Unknown|Unknown|hostapd 2.12 through 2.12.2 Use-After-Free via hostapd_link_reconf_resp_tx_status()
-CVE-2026-156774|Moderate|4.3|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|hostapd 2.12 through 2.12.2 Group Key Replacement via ap_sta_bind_vlan()
-CVE-2026-156775|Moderate|4.3|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|hostapd 2.12 through 2.12.2 SA Query Bypass via Unprotected FT Reassociation Request
-CVE-2026-156776|Important|6.3|CVSS:3.1/AV:A/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:H|not stated|Unknown|Unknown|hostapd through 2.12.2 Use-After-Free via sm_AUTH_PAE_AUTHENTICATED_Enter() in EAPOL Authenticator
-CVE-2026-156847|Important|7.1|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:H|not stated|Unknown|Unknown|iwd 0.13 through 3.12 Heap Out-of-Bounds Write via EAP-TLS Fragment Length Underflow
-CVE-2026-156899|Moderate|not stated|none published|not stated|Unknown|Unknown|In NTFS-3G before 2026.11.23, several error messages include pointer values, for example in ntfs_rl_pread(). A local user who starts a setuid root ntfs-3g with the no_detach or debug option can read heap addresses of the process.
-CVE-2026-156904|Moderate|not stated|none published|not stated|Unknown|Unknown|In NTFS-3G before 2026.11.23, there is an Out-of-bounds Read vulnerability associated with ntfs_need_ea(). Setting an extended attribute on a mounted volume can leave up to 7 bytes of stack memory on the volume.
-CVE-2026-156906|Important|not stated|none published|not stated|Unknown|Unknown|In NTFS-3G before 2026.11.23, there is a Numeric Truncation Error associated with ntfs_bitmap_set_bits_in_run(). An attacker can mount a crafted image with a setuid root ntfs-3g as part of exploitation. (Also, an attacker can chain this with other flaws to gain root privileges.)
-CVE-2026-156908|Important|not stated|none published|not stated|Unknown|Unknown|In NTFS-3G before 2026.11.23, there is an Integer Overflow associated with ntfs_mapping_pairs_decompress_i(). An attacker can mount a crafted image with a setuid root ntfs-3g to gain root privileges.
-CVE-2026-157026|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|ReportLab before 5.1.0 Sandbox Bypass via str.format_map in rl_safe_eval
-CVE-2026-15705|Low|3.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:L/I:N/A:N|not stated|Unknown|Unknown|Qemu-kvm: usb-redir: use-after-free read on buffered bulk packet overflow
-CVE-2026-157324|Important|6.5|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:L/A:N|not stated|Unknown|Unknown|BusyBox httpd 1.31.0 through 1.38.0 HTTP_PROXY Injection via Proxy Header
-CVE-2026-157866|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|LibVNCServer through 0.9.15 Heap Buffer Overflow in Tight Encoder
-CVE-2026-157917|Important|8.2|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:H|not stated|Unknown|Unknown|OpenJPEG OpenJPIP through 2.5.4 Heap Out-of-Bounds Read via aux_streaming()
-CVE-2026-157918|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|OpenJPEG OpenJPIP through 2.5.4 NULL Pointer Dereference via recv_ack()
-CVE-2026-158264|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|cdrkit through 1.1.11 isoinfo Global Buffer Overflow via Rock Ridge NM Record
-CVE-2026-158267|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Cdrkit through 1.1.11 isoinfo Global Buffer Overflow via Rock Ridge SL Records
-CVE-2026-158269|Important|7.5|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|cdrkit through 1.1.11 icedax Heap Buffer Overflow via CDDB Disc Title
-CVE-2026-16043|Moderate|5.3|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:N/I:N/A:H|not stated|Unknown|Unknown|Qemu-kvm: hcd-xhci-sysbus: interrupter register oob access in non-default configuration
-CVE-2026-16271|Moderate|5.3|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:H|not stated|Unknown|Unknown|Qemu-kvm: qxl: create_primary accepts too-small primary-surface stride
-CVE-2026-16288|Moderate|5.3|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:N/I:H/A:N|not stated|Unknown|Unknown|Qemu-kvm: uefi-vars: setupmode guest-writable allows secure boot bypass
-CVE-2026-16457|Moderate|6.0|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:N/I:N/A:H|not stated|Unknown|Unknown|Qemu-kvm: virtio: malformed packed descriptor livelocks device at 100% host cpu
-CVE-2026-16789|Important|not stated|none published|not stated|Unknown|Unknown|Calico CNI pod annotations allow releasing and taking over other workloads' IP addresses
-CVE-2026-17516|Moderate|6.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:N/I:N/A:H|not stated|Unknown|Unknown|Qemu-kvm: vga panning_buf heap out-of-bounds write after text/graphics geometry switch
-CVE-2026-17588|Moderate|5.6|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:N/I:N/A:H|not stated|Unknown|Unknown|Qemu-kvm: hcd-xhci: dma reentrancy heap use-after-free via event ring targeting doorbell mmio

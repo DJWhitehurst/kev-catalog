@@ -1,5 +1,104 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-25T02:47:19Z | part 10 of 12 | 350 of 3965 CVEs | CVE-2026-147362 to CVE-2026-151776
+# Microsoft MSRC 2026-Dec | fetched 2026-12-25T11:49:37Z | part 10 of 13 | 350 of 4332 CVEs | CVE-2026-147041 to CVE-2026-148117
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-147041|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Sandbox escape due to incorrect boundary conditions in the Console component
+CVE-2026-147042|Important|8.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Frame poisoning in the Layout component
+CVE-2026-147043|Important|8.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|Invalid pointer in the XPConnect component
+CVE-2026-147044|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Invalid pointer in the Layout component
+CVE-2026-147045|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Privilege escalation in the Graphics: WebRender component
+CVE-2026-147046|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Use-after-free in the Layout component
+CVE-2026-147047|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Sandbox escape due to incorrect boundary conditions in the Graphics: WebRender component
+CVE-2026-147048|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Use-after-free in the Layout: Grid component
+CVE-2026-147049|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Incorrect boundary conditions in the DOM: Editor component
+CVE-2026-147050|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Privilege escalation due to incorrect boundary conditions in the Networking: HTTP component
+CVE-2026-147051|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Use-after-free in the DOM: Navigation component
+CVE-2026-147052|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Incorrect boundary conditions in the Layout component
+CVE-2026-147053|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Use-after-free in the XSLT component
+CVE-2026-147054|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Privilege escalation in the Networking component
+CVE-2026-147055|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Sandbox escape due to invalid pointer in the Storage: IndexedDB component
+CVE-2026-147056|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Use-after-free in the Layout: Images, Video, and HTML Frames component
+CVE-2026-147057|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Incorrect boundary conditions in the JavaScript Engine: JIT component
+CVE-2026-147058|Critical|9.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N|not stated|Unknown|Unknown|Undefined behavior in the JavaScript Engine: JIT component
+CVE-2026-147059|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Incorrect boundary conditions in the CSS Parsing and Computation component
+CVE-2026-147060|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Use-after-free in the Graphics: WebRender component
+CVE-2026-147061|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Privilege escalation due to use-after-free in the Graphics: CanvasWebGL component
+CVE-2026-147062|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Site isolation issue in the Graphics: CanvasWebGL component
+CVE-2026-147063|Important|8.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Same-origin policy bypass in the DOM: Navigation component
+CVE-2026-147064|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Sandbox escape due to incorrect boundary conditions in the XPCOM component
+CVE-2026-147065|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Sandbox escape due to use-after-free in the Places component
+CVE-2026-147066|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Use-after-free in the DOM: Core & HTML component
+CVE-2026-147067|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Use-after-free in the JavaScript: GC component
+CVE-2026-147068|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Sandbox escape due to use-after-free in the IPC component
+CVE-2026-147069|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Use-after-free in the Layout component
+CVE-2026-147070|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Privilege escalation in the Safe Browsing component
+CVE-2026-147071|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Privilege escalation in the DOM: Navigation component
+CVE-2026-147072|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Use-after-free in the JavaScript: GC component
+CVE-2026-147073|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Sandbox escape in the Safe Browsing component
+CVE-2026-147074|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Use-after-free in the DOM: Core & HTML component
+CVE-2026-147075|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Use-after-free in the Networking component
+CVE-2026-147076|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Use-after-free in the Layout component
+CVE-2026-147077|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Invalid pointer in the JavaScript Engine component
+CVE-2026-147078|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Use-after-free in the Layout component
+CVE-2026-147079|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Use-after-free in the Layout: Text and Fonts component
+CVE-2026-147080|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Use-after-free in the Graphics: ImageLib component
+CVE-2026-147081|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Invalid pointer in the SVG component
+CVE-2026-147082|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Incorrect boundary conditions in the JavaScript Engine component
+CVE-2026-147083|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Use-after-free in the CSS Parsing and Computation component
+CVE-2026-147084|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Incorrect boundary conditions in the Memory Allocator component
+CVE-2026-147085|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Use-after-free in the JavaScript: GC component
+CVE-2026-147086|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Sandbox escape due to race condition, use-after-free in the Networking: HTTP component
+CVE-2026-147087|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Privilege escalation in the Graphics: CanvasWebGL component
+CVE-2026-147088|Important|8.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Mitigation bypass in the Networking: HTTP component
+CVE-2026-147089|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Sandbox escape in the DOM: Workers component
+CVE-2026-147090|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Privilege escalation in the New Tab Page component
+CVE-2026-147091|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Sandbox escape due to incorrect boundary conditions in the DLL Services component
+CVE-2026-147092|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Privilege escalation in the WebExtensions component
+CVE-2026-147093|Important|8.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Site isolation issue in the Networking: HTTP component
+CVE-2026-147094|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Privilege escalation due to incorrect boundary conditions in the Audio/Video component
+CVE-2026-147095|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Privilege escalation due to use-after-free in the Machine Learning: On Device component
+CVE-2026-147096|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Information disclosure, site isolation issue in the Networking: Cookies component
+CVE-2026-147097|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Incorrect boundary conditions in the Audio/Video: Playback component
+CVE-2026-147098|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Sandbox escape due to incorrect boundary conditions in the Graphics: WebGPU component
+CVE-2026-147099|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Sandbox escape due to incorrect boundary conditions in the Graphics: CanvasWebGL component
+CVE-2026-147100|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Incorrect boundary conditions in the DOM: Editor component
+CVE-2026-147101|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Information disclosure in the Machine Learning: Frontend component
+CVE-2026-147103|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Information disclosure in the Session Restore component
+CVE-2026-147105|Critical|9.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Same-origin policy bypass in the Reader Mode component in Firefox for Android
+CVE-2026-147107|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Incorrect boundary conditions in the Networking: Cache component
+CVE-2026-147108|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Incorrect boundary conditions in the JavaScript Engine: JIT component
+CVE-2026-147109|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Use-after-free in the Audio/Video component
+CVE-2026-147110|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Incorrect boundary conditions in the JavaScript Engine: JIT component
+CVE-2026-147111|Important|8.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Site isolation issue in the DOM: Navigation component
+CVE-2026-147112|Important|8.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Same-origin policy bypass in the Networking: HTTP component
+CVE-2026-147113|Important|8.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Site isolation issue in the WebExtensions component
+CVE-2026-147114|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Information disclosure in the Networking: HTTP component
+CVE-2026-147115|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Incorrect boundary conditions, invalid pointer in the WebRTC: Networking component
+CVE-2026-147116|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Use-after-free in the JavaScript Engine component
+CVE-2026-147117|Important|8.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Site isolation issue in the Graphics: WebRender component
+CVE-2026-147118|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Use-after-free in the CSS Parsing and Computation component
+CVE-2026-147119|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Invalid pointer in the JavaScript Engine component
+CVE-2026-147120|Important|8.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Frame poisoning in the Layout: Ruby component
+CVE-2026-147121|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Mitigation bypass in the DOM: Web Authentication component
+CVE-2026-147122|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Information disclosure in the Networking: Cookies component
+CVE-2026-147123|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Mitigation bypass in the DOM: Networking component
+CVE-2026-147124|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Mitigation bypass in the DOM: Web Authentication component
+CVE-2026-147125|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Incorrect boundary conditions in the Web Audio component
+CVE-2026-147128|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Information disclosure in the DOM: Push Subscriptions component
+CVE-2026-147129|Important|8.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Other issue in the DOM: Credential Management component
+CVE-2026-147130|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Mitigation bypass in the CSS Parsing and Computation component
+CVE-2026-147131|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Mitigation bypass in the DOM: Core & HTML component
+CVE-2026-147132|Important|8.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Mitigation bypass in the DOM: Networking component
+CVE-2026-147133|Important|8.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Mitigation bypass in the DOM: Security component
+CVE-2026-147134|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Other issue in the CSS Parsing and Computation component
+CVE-2026-147135|Important|8.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Frame poisoning in the Layout: Flexbox component
+CVE-2026-147136|Important|8.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|Frame poisoning due to invalid pointer in the Layout component
+CVE-2026-147137|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Privilege escalation in the Request Handling component
+CVE-2026-147141|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Information disclosure in the Toolkit component
+CVE-2026-147165|Moderate|5.3|CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|lwIP DHCP renew with a new address leaves Address Conflict Detection guarding the old address, enabling a lease drop
+CVE-2026-147166|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|lwIP TCP out-of-order segment not trimmed to the receive window causes a remote denial of service
+CVE-2026-147192|Moderate|6.2|CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|YAML::Tiny versions before 1.77 for Perl take quadratic time to load a value containing a long run of whitespace
+CVE-2026-147285|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|qpdf before 12.4.3 Denial of Service via Linearization Hint Table Parsing
+CVE-2026-147322|Moderate|6.4|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:L/A:H|not stated|Unknown|Unknown|Pango 1.49.1 before 1.58.3 Out-of-Bounds Write via Break Attributes Outside the Text Range
+CVE-2026-147323|Moderate|6.4|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:L/A:H|not stated|Unknown|Unknown|Pango 1.49.3 before 1.58.3 Stack Buffer Overflow via Letter-Spacing Attributes During Shaping
 CVE-2026-147362|Moderate|not stated|none published|not stated|Unknown|Unknown|Malformed source policy from a frontend can crash buildkitd
 CVE-2026-147363|Moderate|not stated|none published|not stated|Unknown|Unknown|Malformed frontend request can crash buildkitd
 CVE-2026-147364|Moderate|not stated|none published|not stated|Unknown|Unknown|Malformed trace data from a build container can crash buildkitd
@@ -251,102 +350,3 @@ CVE-2026-148114|Important|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not s
 CVE-2026-148115|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148115: Buffer overflow in Turbolev in Google Chrome
 CVE-2026-148116|Important|4.7|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-148116: Uninitialized resource in ANGLE in Google Chrome
 CVE-2026-148117|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148117: Use after free in Ruby in Google Chrome
-CVE-2026-148118|Low|5.4|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:L|not stated|Unknown|Unknown|Chromium CVE-2026-148118: UI misrepresentation in Browser in Google Chrome
-CVE-2026-148119|Low|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-148119: Missing authorization in Chromecast in Google Chrome
-CVE-2026-148121|Important|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148121: Use after free in Permissions in Google Chrome
-CVE-2026-148123|Low|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-148123: Improper certificate validation in HTTP2 in Google Chrome
-CVE-2026-148124|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148124: Use after free in WebRTC in Google Chrome
-CVE-2026-148125|Important|7.5|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148125: Race condition in V8 in Google Chrome
-CVE-2026-148288|Important|8.2|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:H|not stated|Unknown|Unknown|Iperf3: iperf3: unauthenticated remote out-of-bounds write via int64 json to int32 settings truncation
-CVE-2026-148492|Low|3.1|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Jenkins Git Plugin 5.11.0 and earlier restricts checking out repositories from the Jenkins controller's file system, but applies this restriction to the repository URL before build parameters in it are expanded, allowing attackers with Item/Configure permission to check out repositories stored on the Jenkins controller's file system.
-CVE-2026-148493|Low|3.1|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Jenkins Git Plugin 5.11.0 and earlier does not apply the restriction on checking out repositories from the Jenkins controller's file system to operations on Git SCM sources, such as listing branches and tags or reading files from repositories, allowing attackers with Item/Configure permission to access repositories stored on the Jenkins controller's file system.
-CVE-2026-148633|Important|not stated|none published|not stated|Unknown|Unknown|In Eclipse Implementation of JAXB Fast Infoset (`com.sun.xml.fastinfoset:FastInfoset`) versions up to and including 2.1.1, the Fast Infoset decoder (`Decoder`, `SAXDocumentParser`, `StAXDocumentParser`, `DOMDocumentParser`) trusts the 32-bit length in `*_LARGE_LENGTH` string and octet headers without checking its sign or upper bound. It then allocates a buffer of the claimed size before reading the data. A remote attacker who can send a Fast Infoset document to an application that parses it can use a payload of a few bytes to force allocations of up to about 2 GiB, which causes an `OutOfMemoryError` and denial of service. Overflowing length values also cause unexpected runtime exceptions.
-CVE-2026-148636|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|CPAN::Meta::YAML versions before 0.021 for Perl take quadratic time to load a value containing a long run of whitespace
-CVE-2026-148825|Moderate|4.9|CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|389-ds-base: precomputed vlv indexes expose hidden-entry counts and hidden sort-key values
-CVE-2026-148832|Low|not stated|none published|not stated|Unknown|Unknown|Signed Git tag verification accepts unsigned text in the tag message
-CVE-2026-148942|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|pdfminer.six through 20260107 Denial of Service via Self-Referencing Indirect Object
-CVE-2026-148995|Moderate|6.5|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:H|not stated|Unknown|Unknown|lwIP MQTT client use-after-free when an application request callback frees the client
-CVE-2026-149018|Important|8.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|SQL injection through values the driver puts into SQL text
-CVE-2026-149020|Important|7.1|CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Positioned writes and catalog results go to another user's objects
-CVE-2026-149141|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:L|not stated|Unknown|Unknown|OSGeo libgeotiff through 1.7.4 Heap Out-of-Bounds Read via GeoKeyDirectory Tag
-CVE-2026-149142|Moderate|6.1|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:H|not stated|Unknown|Unknown|OSGeo libgeotiff through 1.7.4 Stack-based Buffer Overflow via GTIFWriteKeys()
-CVE-2026-149205|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|numcodecs 0.1.0 before 0.15.2, 0.16.0 before 0.16.6, and 0.17.0 before 0.17.1 RCE via Pickle Codec
-CVE-2026-149215|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|ReportLab before 5.1.3 Denial of Service via Unbounded Shift in rl_safe_eval
-CVE-2026-149218|Important|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|ReportLab before 5.1.3 Inadequate Encryption Strength via 40-bit RC4 Default
-CVE-2026-149223|Important|not stated|none published|not stated|Unknown|Unknown|Host File Exfiltration in Cloud Hypervisor via Guest-Triggered QCOW2 Metadata Corruption
-CVE-2026-149493|Moderate|6.5|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:L/A:N|not stated|Unknown|Unknown|Axios from 0.17.0 before 0.35.0 proxy: false Bypass via Node Native Proxy Agent
-CVE-2026-149495|Important|6.5|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:L/A:N|not stated|Unknown|Unknown|Axios 0.19.0 before 0.35.0 NO_PROXY Bypass via IDN and IPv6 Entries
-CVE-2026-149508|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Astral uv 0.1.29 through 0.13.9 ZIP Payload Obfuscation via Conflicting Compressed Sizes
-CVE-2026-149590|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Emacs: emacs: arbitrary code execution via vhdl-mode project file loading
-CVE-2026-149676|Critical|8.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|dnsmasq 2.93 Signal Handler Race Condition in DNSSEC TCP Child Pipe
-CVE-2026-149757|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Sssd: sssd: out-of-bounds read in sssd_pam via zero-length string item in extract_string()
-CVE-2026-149763|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Sudo 1.9.8 through 1.9.17p2 NULL Pointer Dereference in sudo_logsrvd via RestartMessage
-CVE-2026-149800|Important|6.5|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|wpa_supplicant 2.9 before 2.12.1 NULL Pointer Dereference via DPP GAS Initial Request
-CVE-2026-149919|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Clone versions before 0.52 for Perl copy perl-internal and XS extension magic to the clone, causing memory corruption and binding clones of %ENV and %SIG to the process
-CVE-2026-149921|Important|9.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|Improper input validation in GridFS file operations in the MongoDB Python Driver
-CVE-2026-149992|Important|7.1|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:H|not stated|Unknown|Unknown|XML::Parser versions before 2.61 for Perl read out of bounds when a document names a crafted encoding map in the current working directory
-CVE-2026-150108|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|389-ds-base: sasl plain authentication failures are not counted toward account lockout
-CVE-2026-150132|Moderate|6.1|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:H|not stated|Unknown|Unknown|libcaca through 0.99.beta20 Heap Out-of-Bounds Read via import_caca Frame Count Integer Overflow
-CVE-2026-150133|Moderate|6.1|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:H|not stated|Unknown|Unknown|libcaca through 0.99.beta20 Out-of-Bounds Read via import_caca Frame Dimension Integer Overflow
-CVE-2026-150134|Low|3.3|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|libcaca through 0.99.beta20 Heap Out-of-Bounds Read via caca_import_canvas_from_memory
-CVE-2026-150135|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Sudo 1.9.8 through 1.9.17p2 NULL Pointer Dereference in sudo_logsrvd via AlertMessage
-CVE-2026-150139|Important|8.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Gstreamer1-plugins-good: gstreamer1-plugins-good: integer overflow leading to an out-of-bounds write in the iir equalizer plugins
-CVE-2026-150185|Important|not stated|none published|not stated|Unknown|Unknown|Stale multibyte state in shell escaping can hang requests on ZTS builds
-CVE-2026-150191|Important|not stated|none published|not stated|Unknown|Unknown|wolfSSL_X509_verify_cert() stale temporary CA
-CVE-2026-150192|Important|not stated|none published|not stated|Unknown|Unknown|wolfSSL_clear() issue with ephemeral-key flag reset
-CVE-2026-150246|Important|8.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Shadow-utils: shadow-utils: lpe via accountsservice and shadow-utils - prefix symlink race to root
-CVE-2026-150326|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Incus before 7.7.0 Denial of Service via Unbounded Remote Server Replies
-CVE-2026-150327|Important|6.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:N/I:N/A:H|not stated|Unknown|Unknown|Incus before 7.7.0 Denial of Service via Unbounded Instance Data Handling
-CVE-2026-150328|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Incus before 7.7.0 Denial of Service by Restricted Project Clients
-CVE-2026-150329|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Incus before 7.7.0 Project Limits Bypass via Accounting and Storage Flaws
-CVE-2026-150332|Important|8.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:L/A:N|not stated|Unknown|Unknown|Incus before 7.7.0 Cross-Project Image Access and Poisoning via Shared Fingerprints
-CVE-2026-150340|Critical|9.9|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Incus before 7.7.0 Host File Read and Write via Storage Volumes
-CVE-2026-150387|Moderate|not stated|none published|not stated|Unknown|Unknown|PHP-FPM sample status page XSS via status values inserted as HTML
-CVE-2026-150395|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|389-ds-base: out-of-bounds read in slapi_sdn_issuffix() via nul in normalised dn
-CVE-2026-150630|Critical|not stated|none published|not stated|Unknown|Unknown|PHP Apache module memory corruption after an included script is aborted
-CVE-2026-150631|Moderate|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|libsdl-org SDL_image XCF Loader IMG_xcf.c do_layer_surface null pointer dereference
-CVE-2026-150632|Low|2.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|libsdl-org SDL_image XCF Loader IMG_xcf.c IMG_LoadXCF_IO memory allocation
-CVE-2026-150678|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Gitoxide gix before 0.91.0 Trust Bypass via ThreadSafeRepository::open_from_paths
-CVE-2026-150690|Moderate|not stated|none published|not stated|Unknown|Unknown|OPcache shared cache type confusion can crash PHP workers
-CVE-2026-150691|Critical|not stated|none published|not stated|Unknown|Unknown|JIT memory corruption after a process is terminated during a compilation
-CVE-2026-150694|Moderate|6.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:L|not stated|Unknown|Unknown|LibRaw Canon CR3 Decoder crx.cpp crxParseImageHeader out-of-bounds write
-CVE-2026-150718|Moderate|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|LibRaw CR3 Parser cr3_parser.cpp selectCRXFrame null pointer dereference
-CVE-2026-150728|Moderate|not stated|none published|not stated|Unknown|Unknown|Session files handler leaks path existence in strict mode
-CVE-2026-150739|Important|not stated|none published|not stated|Unknown|Unknown|Unbounded loop in DateTimeZone::getTransitions() can lead to denial of service
-CVE-2026-150743|Moderate|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|Artifex MuJS jsproperty.c itflatten recursion
-CVE-2026-150761|Important|7.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:H|not stated|Unknown|Unknown|SpeexDSP through 1.2.1 Integer Overflow via filt_len Rounding in update_filter()
-CVE-2026-151055|Moderate|not stated|none published|not stated|Unknown|Unknown|SOAP WSDL schema attribute that refers to itself can crash PHP
-CVE-2026-151056|Moderate|not stated|none published|not stated|Unknown|Unknown|SOAP WSDL schema group references resolved without a depth limit can crash PHP
-CVE-2026-151070|Critical|not stated|none published|not stated|Unknown|Unknown|MySQL string escaping bypass with the gb18030 charset can lead to SQL injection
-CVE-2026-151077|Critical|9.4|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:H|not stated|Unknown|Unknown|Clone versions before 0.53 for Perl leave data held in threads::shared arrays shared with the clone, so writes to the clone change the original
-CVE-2026-151078|Critical|9.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H|not stated|Unknown|Unknown|Clone versions before 0.53 for Perl give new data a stale clone when a tied FETCH frees data already cloned and the new data reuses its address
-CVE-2026-151083|Moderate|not stated|none published|not stated|Unknown|Unknown|Mysqlnd over-reads in greeting and column definition packets
-CVE-2026-151112|Moderate|not stated|none published|not stated|Unknown|Unknown|PDO Firebird BLOB fetch can return uninitialized memory
-CVE-2026-151113|Critical|not stated|none published|not stated|Unknown|Unknown|PHP Apache module use-after-free during internal redirects
-CVE-2026-151128|Important|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Module::Load versions before 0.40 for Perl allow code injection through the package, module and import names passed to load_remote and autoload_remote
-CVE-2026-151129|Moderate|9.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Module::Load versions from 0.22 before 0.40 for Perl allow files outside of @INC to be loaded via module names with repeated leading separators
-CVE-2026-151153|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|ImageMagick before 6.9.13-63 and 7.1.2-38 Infinite Loop via FITS Decoder
-CVE-2026-151185|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Vim 9.2.0839 before 9.2.1346 OS Command Injection via PowerShell ftplugin GetHelp
-CVE-2026-151236|Important|8.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Libtalloc: talloc array functions truncate large element counts to 32 bits
-CVE-2026-151510|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|Axios before 0.35.0 and 1.21.0 maxBodyLength Bypass via String Streams
-CVE-2026-151511|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|Axios 1.16.0 before 1.21.0 Memory Exhaustion via Fetch Adapter FormData
-CVE-2026-151513|Important|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Axios from 0.25.0 before 0.35.0 Credential Leak via Subdomain Redirects
-CVE-2026-151514|Moderate|5.6|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:L|not stated|Unknown|Unknown|Axios from 1.8.2 before 1.21.0 Prototype Pollution Gadget via allowAbsoluteUrls
-CVE-2026-151515|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Axios before 0.35.0 and 1.21.0 DoS via FormData-to-JSON Array Indices
-CVE-2026-151516|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Axios before 0.35.0 and 1.21.0 Memory Exhaustion DoS via toFormData Serializer
-CVE-2026-151517|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Axios from 1.0.0 before 1.21.0 Denial of Service via AxiosTransformStream Rate Limiting
-CVE-2026-151519|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:L|not stated|Unknown|Unknown|Axios 1.16.1 before 1.21.0 NO_PROXY Bypass via HTTPS Redirect Agent Reuse
-CVE-2026-151520|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|Axios 1.16.0 through 1.22.0 Denial of Service via Case-Variant Data URLs in Fetch Adapter
-CVE-2026-151521|Moderate|3.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|Axios 1.12.2 before 1.21.0 Prototype Pollution Gadget via Fetch Adapter
-CVE-2026-151522|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Axios from 0.20.0 before 0.35.0 Denial of Service via Unbounded params Merge
-CVE-2026-151535|Important|6.5|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|hostapd 2.12 through 2.12.2 Heap Out-of-Bounds Write via wpa_verify_key_mic()
-CVE-2026-151564|Important|7.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L/E:X/RL:X/RC:C|not stated|Unknown|Unknown|Tencent RapidJSON Schema Validation schema.h AppendToken integer overflow
-CVE-2026-151645|Important|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Memcached 1.6.40 before 1.6.47 Out-of-Bounds Read via ms Command Logging
-CVE-2026-151647|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Game Music Emu (libgme) before 0.6.6 Heap Buffer Overflow via VGM PSG Clock
-CVE-2026-151648|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Game Music Emu (libgme) before 0.6.6 Out-of-Bounds Write via Uninitialized Ay_Emu::apu_addr
-CVE-2026-151658|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Rsyslog: rsyslog: denial of service via wildcard symlink handling in imfile module
-CVE-2026-151701|Moderate|not stated|none published|not stated|Unknown|Unknown|PKCS#7/CMS SignedData verification ignores caller-supplied content when embedded eContent is present
-CVE-2026-151718|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Evince: evince: out-of-bounds writes in dvi backend tfm/gf/vf/pk font parsers
-CVE-2026-151720|not stated|not stated|none published|not stated|Unknown|Unknown|
-CVE-2026-151767|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|ImageMagick before 6.9.13-63 and 7.1.2-38 Resource Exhaustion via MVG Pattern Rendering
-CVE-2026-151776|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|CryptX versions before 0.091_002 for Perl allow CPU exhaustion via an oversized modulus or public exponent in Crypt::PK::RSA import_key
