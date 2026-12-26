@@ -1,5 +1,8 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-26T02:39:55Z | part 13 of 13 | 132 of 4332 CVEs | CVE-2026-158876 to CVE-2026-97053
+# Microsoft MSRC 2026-Dec | fetched 2026-12-26T11:17:48Z | part 13 of 13 | 135 of 4335 CVEs | CVE-2026-158264 to CVE-2026-97053
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-158264|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|cdrkit through 1.1.11 isoinfo Global Buffer Overflow via Rock Ridge NM Record
+CVE-2026-158267|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Cdrkit through 1.1.11 isoinfo Global Buffer Overflow via Rock Ridge SL Records
+CVE-2026-158269|Important|7.5|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|cdrkit through 1.1.11 icedax Heap Buffer Overflow via CDDB Disc Title
 CVE-2026-158876|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Goccy go-json 0.10.0 before 0.12.0 Denial of Service via JSON Path Get
 CVE-2026-158908|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Emacs: emacs: lisp injection via unescaped group name in gnus x-draft-from
 CVE-2026-158950|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|smallvec 1.15.0 before 1.16.7 Denial of Service via Untrusted bincode Length Prefix

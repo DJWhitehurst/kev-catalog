@@ -1,4 +1,4 @@
-# Microsoft MSRC flagged CVEs | fetched 2026-12-26T02:39:55Z | months 2026-Dec | 4332 CVEs read, 393 flagged
+# Microsoft MSRC flagged CVEs | fetched 2026-12-26T11:17:48Z | months 2026-Dec | 4335 CVEs read, 394 flagged
 # flagged = Critical severity, OR Exploited:Yes, OR Publicly Disclosed:Yes | 4 exploited | 4 publicly disclosed
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
 ADV260003|Important|7.4|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N|Spoofing|No|Yes|SMB AES-GMAC Signing Nonce Reuse (CVE-2026-126983)
@@ -155,7 +155,6 @@ CVE-2026-142748|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL
 CVE-2026-142952|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|accel/ivpu: Defer recovery until probe completes
 CVE-2026-142956|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|iio: trigger: Return an error when the trigger has no free irq
 CVE-2026-142960|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|iio: imu: kmx61: reject duplicate event disable
-CVE-2026-142961|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|iio: humidity: hid-sensor-humidity: Use per-instance callbacks
 CVE-2026-142962|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|iio: gyro: bmg160: reject duplicate event disable
 CVE-2026-142964|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|USB: serial: io_edgeport: fix potential use-after-free on disconnect
 CVE-2026-142965|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|USB: serial: io_edgeport: fix potential fifo corruption
@@ -231,6 +230,7 @@ CVE-2026-143148|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|no
 CVE-2026-143150|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|tcp: fix request_sock use-after-free during Fast Open accept()
 CVE-2026-143153|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|tcp: free saved_syn after an RCU grace period
 CVE-2026-143154|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|tls: only install push_pending_record for a TX context
+CVE-2026-143156|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|xprtrdma: serialize unmap_sync with xprt_disconnect
 CVE-2026-143158|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|net: bridge: use one headroom snapshot for ND replies
 CVE-2026-143159|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|net/smc: fix link group ownership in handshake abort
 CVE-2026-143160|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|net/smc: fix lgr/lnk lifetime vs diag reader race
@@ -322,6 +322,7 @@ CVE-2026-145680|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not st
 CVE-2026-145683|Critical|9.9|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|PgBouncer releases server connection mid-packet, allowing SQL execution as another user
 CVE-2026-145693|Critical|9.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N/E:F/RL:O/RC:C|Spoofing|Yes|No|Microsoft Exchange Server Spoofing Vulnerability
 CVE-2026-145700|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Microsoft Intune Remote Code Execution Vulnerability
+CVE-2026-145923|Critical|9.3|CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|xen/events: take xenbus device reference for events
 CVE-2026-145989|Critical|9.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|smb: client: retry writeback after losing the connection, share or handle
 CVE-2026-146029|Critical|9.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|xfrm: fix selector matching for IPv6 atomic fragments
 CVE-2026-146045|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|nvme: reject a controller type change on reinitialization

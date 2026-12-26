@@ -1,4 +1,4 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-26T02:39:55Z | part 8 of 13 | 350 of 4332 CVEs | CVE-2026-143732 to CVE-2026-145988
+# Microsoft MSRC 2026-Dec | fetched 2026-12-26T11:17:48Z | part 8 of 13 | 350 of 4335 CVEs | CVE-2026-143732 to CVE-2026-145988
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
 CVE-2026-143732|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|s390/cert_store: Only allow the kernel to create cert_store_key keys
 CVE-2026-143733|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|s390/cert_store: Allocate keyring with link restriction
@@ -295,11 +295,11 @@ CVE-2026-145919|Important|8.1|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N|not s
 CVE-2026-145920|not stated|not stated|none published|not stated|Unknown|Unknown|gve: Block invalid ring sizes when device options are 0
 CVE-2026-145921|Moderate|6.4|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|gve: Fix race between stats query and queue reconfig
 CVE-2026-145922|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|mm/page_alloc: retry allocations that raced with a zonelist rebuild
-CVE-2026-145923|Moderate|9.3|CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|xen/events: take xenbus device reference for events
+CVE-2026-145923|Critical|9.3|CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|xen/events: take xenbus device reference for events
 CVE-2026-145924|Important|8.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|xen/pciback: fix config space access validation
-CVE-2026-145925|Moderate|8.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|xen-netback: serialise multicast filter list updates across queues
+CVE-2026-145925|Important|8.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|xen-netback: serialise multicast filter list updates across queues
 CVE-2026-145926|Moderate|6.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|xen-netback: reset the hash configuration when the control ring goes away
-CVE-2026-145927|Moderate|8.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|xen/blkback: avoid freeing xenbus-device before end of use
+CVE-2026-145927|Important|8.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|xen/blkback: avoid freeing xenbus-device before end of use
 CVE-2026-145928|Moderate|6.1|CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H/E:U|not stated|Unknown|Unknown|fbdev: smscufx: allocate the size advertised in smem_len
 CVE-2026-145929|not stated|not stated|none published|not stated|Unknown|Unknown|KVM: arm64: Validate the offset to the mem access descriptor
 CVE-2026-14593|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Denial of Service via Quadratic Complexity in NLTK Segmentation Metrics in nltk/nltk

@@ -1,4 +1,4 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-26T02:39:55Z | part 9 of 13 | 350 of 4332 CVEs | CVE-2026-145989 to CVE-2026-147040
+# Microsoft MSRC 2026-Dec | fetched 2026-12-26T11:17:48Z | part 9 of 13 | 350 of 4335 CVEs | CVE-2026-145989 to CVE-2026-147040
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
 CVE-2026-145989|Critical|9.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|smb: client: retry writeback after losing the connection, share or handle
 CVE-2026-14599|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Exponential beta-reduction DoS in nltk/nltk
@@ -186,10 +186,10 @@ CVE-2026-146204|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:L/E:U|no
 CVE-2026-146205|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|net: release netpoll dev_lock when NETDEV_PRE_UP vetoes an open
 CVE-2026-146206|Important|7.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:H/A:H|not stated|Unknown|Unknown|net: openvswitch: make transport checksums writable
 CVE-2026-146208|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|net: initialize sk_peer_lock in cloned sockets
-CVE-2026-146209|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|net: af_key: fix use-after-free in dump_sp() on policy migrate
+CVE-2026-146209|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|net: af_key: fix use-after-free in dump_sp() on policy migrate
 CVE-2026-146210|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N/E:U|not stated|Unknown|Unknown|net/x25: inherit the listening socket's security label on accept
 CVE-2026-146211|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|nvmet: zero the reservation report tail beyond NUMD
-CVE-2026-146212|Moderate|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|nvmet: bound zone append to BIO_MAX_VECS segments
+CVE-2026-146212|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|nvmet: bound zone append to BIO_MAX_VECS segments
 CVE-2026-146213|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|nvmet-tcp: reserve connect header digest and align PDUs
 CVE-2026-146214|not stated|not stated|none published|not stated|Unknown|Unknown|nvmet-fc: skip hostport handling when the LLDD provides no hosthandle
 CVE-2026-146215|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|ocfs2: don't free a NULL chunk in ocfs2_local_quota_add_chunk()
@@ -201,20 +201,20 @@ CVE-2026-146220|Low|3.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L/E:U|not sta
 CVE-2026-146221|Important|8.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|tcp: do not pass a BPF reqsk to an MPTCP listener
 CVE-2026-146222|Low|3.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L/E:U|not stated|Unknown|Unknown|tipc: restore write readiness when a socket's group goes away
 CVE-2026-146223|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|btrfs: fix barrier usage in btrfs_record_root_in_trans()
-CVE-2026-146224|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H|not stated|Unknown|Unknown|KVM: arm64: vgic: Linearise AP list pruning process
+CVE-2026-146224|Important|7.1|CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H|not stated|Unknown|Unknown|KVM: arm64: vgic: Linearise AP list pruning process
 CVE-2026-146225|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|KVM: arm64: vgic-its: Add signal checks in scan_its_table()
-CVE-2026-146226|Moderate|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|irqchip/gic-v4: Contain VMAPTI vINTID to the expected boundaries
+CVE-2026-146226|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|irqchip/gic-v4: Contain VMAPTI vINTID to the expected boundaries
 CVE-2026-146227|Important|8.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|KVM: arm64: vgic-its: Bound PINTID during ITE table restore
 CVE-2026-146228|not stated|not stated|none published|not stated|Unknown|Unknown|KVM: VMX: Ensure pCPU is valid before sending IPI to deliver posted IRQ
-CVE-2026-146231|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|KVM: Invalidate all GFN=>PFN caches when VM and/or its process is dying
-CVE-2026-146232|Important|7.8|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|KVM: x86/mmu: Flush TLBs in kvm_unmap_gfn_range() if the unmap may block/yield
+CVE-2026-146231|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|KVM: Invalidate all GFN=>PFN caches when VM and/or its process is dying
+CVE-2026-146232|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|KVM: x86/mmu: Flush TLBs in kvm_unmap_gfn_range() if the unmap may block/yield
 CVE-2026-146233|Important|7.8|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|KVM: x86/mmu: Flush all TLB entries, not a precise range, when yielding
 CVE-2026-146234|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|LoongArch: KVM: Flush TLBs *before* dropping mmu_lock
 CVE-2026-146236|Moderate|6.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|KVM: x86: Reset local APIC timer metadata on RESET, INIT, and KVM_SET_LAPIC
-CVE-2026-146237|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H|not stated|Unknown|Unknown|KVM: x86: Disable hypervisor (VMX Preemption) timer if TSC deadline wraps
+CVE-2026-146237|Important|7.1|CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H|not stated|Unknown|Unknown|KVM: x86: Disable hypervisor (VMX Preemption) timer if TSC deadline wraps
 CVE-2026-146238|Important|8.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|KVM: x86/mmu: Flush TLBs if child SPTE is zapped when splitting a huge SPTE
 CVE-2026-146239|not stated|not stated|none published|not stated|Unknown|Unknown|nvmet: synchronize DH-CHAP secret removal
-CVE-2026-146240|Moderate|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|drm/amdgpu: clear the entire mapping when partially unmapping
+CVE-2026-146240|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|drm/amdgpu: clear the entire mapping when partially unmapping
 CVE-2026-146241|Moderate|6.4|CVSS:3.1/AV:P/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|HID: logitech-hidpp: Check bounds when deleting force-feedback effects
 CVE-2026-146243|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|lsm: don't call d_path() when current->fs is NULL
 CVE-2026-146244|Low|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|kprobes: Cool optprobe when dequeuing from optimizing_list
