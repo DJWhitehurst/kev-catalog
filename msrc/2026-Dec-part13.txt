@@ -1,4 +1,4 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-28T02:25:31Z | part 13 of 13 | 135 of 4335 CVEs | CVE-2026-158264 to CVE-2026-97053
+# Microsoft MSRC 2026-Dec | fetched 2026-12-28T13:43:30Z | part 13 of 13 | 136 of 4336 CVEs | CVE-2026-158264 to CVE-2026-97053
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
 CVE-2026-158264|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|cdrkit through 1.1.11 isoinfo Global Buffer Overflow via Rock Ridge NM Record
 CVE-2026-158267|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Cdrkit through 1.1.11 isoinfo Global Buffer Overflow via Rock Ridge SL Records
@@ -13,6 +13,7 @@ CVE-2026-158995|Moderate|5.2|CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:H|not st
 CVE-2026-158996|Moderate|5.2|CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:H|not stated|Unknown|Unknown|U-Boot 2020.10 through 2027.01-rc5 Invalid Pointer Free via SquashFS Symlink Resolution
 CVE-2026-159041|Important|not stated|none published|not stated|Unknown|Unknown|Out-of-bounds read and write from unchecked HDF5 v2 B-tree node record counts
 CVE-2026-159042|Important|not stated|none published|not stated|Unknown|Unknown|Heap buffer overflow from an unchecked HDF5 v2 B-tree total record count
+CVE-2026-160081|Moderate|6.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N|not stated|Unknown|Unknown|Gin 1.9.0 through 1.12.0 Open Redirect via X-Forwarded-Prefix in redirectTrailingSlash
 CVE-2026-16043|Moderate|5.3|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:N/I:N/A:H|not stated|Unknown|Unknown|Qemu-kvm: hcd-xhci-sysbus: interrupter register oob access in non-default configuration
 CVE-2026-16271|Moderate|5.3|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:H|not stated|Unknown|Unknown|Qemu-kvm: qxl: create_primary accepts too-small primary-surface stride
 CVE-2026-16288|Moderate|5.3|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:N/I:H/A:N|not stated|Unknown|Unknown|Qemu-kvm: uefi-vars: setupmode guest-writable allows secure boot bypass
