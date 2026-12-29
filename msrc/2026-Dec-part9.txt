@@ -1,5 +1,39 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-29T04:26:09Z | part 9 of 13 | 350 of 4336 CVEs | CVE-2026-145989 to CVE-2026-147040
+# Microsoft MSRC 2026-Dec | fetched 2026-12-29T13:08:16Z | part 9 of 13 | 350 of 4403 CVEs | CVE-2026-145949 to CVE-2026-146393
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-145949|Low|3.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L/E:U|not stated|Unknown|Unknown|amt: tear down every amt device on an unregistering lower
+CVE-2026-14595|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Combinatorial-blowup DoS in NLTK skipgrams in nltk/nltk
+CVE-2026-145950|Low|2.5|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L/E:U|not stated|Unknown|Unknown|xen/grant-table: annotate on-stack work in gnttab_unmap_refs_sync()
+CVE-2026-145951|Important|8.1|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H/E:U|not stated|Unknown|Unknown|udp: check frag_list IP family before using skb_segment_list()
+CVE-2026-145952|Moderate|9.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H|not stated|Unknown|Unknown|NFSv4/flexfiles: Hold a device node reference for layoutstats encoding
+CVE-2026-145955|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|ASoC: amd: ps: guard adata->sdw dereferences with NULL check in IRQ handler
+CVE-2026-145956|not stated|not stated|none published|not stated|Unknown|Unknown|drm/xe/pat: Return error from xe_pat_init_early() on unknown platform
+CVE-2026-145960|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|vhost: reject backend enable without a kick file
+CVE-2026-145961|Moderate|5.3|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|ksmbd: require NUL-terminated EA names
+CVE-2026-145964|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|9p: do not store the create fid on special files
+CVE-2026-145965|Low|3.1|CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L/E:U|not stated|Unknown|Unknown|batman-adv: avoid WARN_ON for orig_ifinfo allocation failure
+CVE-2026-145967|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|sched_ext: Read exit_kind before flushing in scx_flush_disable_work()
+CVE-2026-145969|not stated|not stated|none published|not stated|Unknown|Unknown|gpiolib: wait for pending label frees before cleaning up desc_srcu
+CVE-2026-14597|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Denial of Service (DoS) in NLTK Hungarian Snowball Stemmer
+CVE-2026-145970|Low|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|x86/rust: use `-Zindirect-branch-cs-prefix` for RETPOLINE builds
+CVE-2026-145971|not stated|not stated|none published|not stated|Unknown|Unknown|userfaultfd: clear the inherited uffd bit in move_swap_pte()
+CVE-2026-145972|not stated|not stated|none published|not stated|Unknown|Unknown|xfrm: interface: drop non-IP packets before pskb_inet_may_pull()
+CVE-2026-145973|not stated|not stated|none published|not stated|Unknown|Unknown|KEYS: trusted: Update static calls before init
+CVE-2026-145974|Low|2.3|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:L/E:U|not stated|Unknown|Unknown|net: e1000: fix warning in iounmap on probe failure
+CVE-2026-145975|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|vgacon: Fall back to the dummy console if mapping VGA memory fails
+CVE-2026-145976|Low|3.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L/E:U|not stated|Unknown|Unknown|parisc: irq: Trace hardirq state in do_cpu_irq_mask()
+CVE-2026-145977|not stated|not stated|none published|not stated|Unknown|Unknown|hugetlbfs: move hugetlbfs_free_inode tracepoint to ->destroy_inode()
+CVE-2026-145978|not stated|not stated|none published|not stated|Unknown|Unknown|fgraph: Do not mark index 0 in every shadow stack frame
+CVE-2026-145979|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|EDAC/i5000: Fix slot number passed to determine_mtr()
+CVE-2026-14598|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Quadratic ReDoS in NLTK Text.findall token search in nltk/nltk
+CVE-2026-145980|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|ASoC: qcom: audioreach: use a 32-bit container for S24_LE PCM
+CVE-2026-145981|not stated|not stated|none published|not stated|Unknown|Unknown|drm/xe/guc: Treat CT-disabled TLB invalidation as cancelled
+CVE-2026-145982|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|bpf: Add the symbol of a prog before its id
+CVE-2026-145983|Important|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|bpf: Leave nothing behind in the frame of bpf_throw()
+CVE-2026-145984|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|riscv: efi: Map runtime MMIO with device attributes
+CVE-2026-145985|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|ipv6, calipso: fix data-race in calipso_cache_add() bucketsize check
+CVE-2026-145986|Moderate|6.5|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|Bluetooth: SMP: Check smp_data before using SMP_DEV()
+CVE-2026-145987|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|reset: scmi: Set the device for the reset controller
+CVE-2026-145988|Low|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|i40e: fix freeing of TX rings on RX allocation failure
 CVE-2026-145989|Critical|9.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|smb: client: retry writeback after losing the connection, share or handle
 CVE-2026-14599|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Exponential beta-reduction DoS in nltk/nltk
 CVE-2026-145991|not stated|not stated|none published|not stated|Unknown|Unknown|usb: typec: mux: tusb1046: fix oops on accessory modes
@@ -11,6 +45,7 @@ CVE-2026-145996|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|no
 CVE-2026-145997|Moderate|4.6|CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|usb: dwc2: wait for the TT clear in endpoint_disable
 CVE-2026-145998|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|usb: dwc2: fix fifo reinit in dwc2_hsotg_core_init_disconnected
 CVE-2026-145999|Moderate|4.6|CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|usb-storage: onetouch: Fix potential use-after-free on input failure
+CVE-2026-146001|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|usb: gadget: f_fs: let the request keep its fence
 CVE-2026-146002|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|usb: gadget: pch_udc: don't call pch_udc_remove() from the probe error path
 CVE-2026-146004|not stated|not stated|none published|not stated|Unknown|Unknown|parisc: Let RCU watch interrupts taken from idle
 CVE-2026-146005|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|watchdog: core: Don't report time left for a stopped watchdog
@@ -315,38 +350,3 @@ CVE-2026-146389|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not st
 CVE-2026-146390|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|tcp: avoid table_perturb overflow on single node hosts
 CVE-2026-146391|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|tap: clear the socket file pointer on release to fix a struct file UAF
 CVE-2026-146393|Low|3.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|mac802154: fix uninit-value in ieee802154_header_create()
-CVE-2026-146394|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|mac802154: avoid extra skb references in RX queues
-CVE-2026-146395|Low|2.5|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|ipc/msg: serialize receive permission checks with IPC_SET
-CVE-2026-146431|Important|8.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:N|not stated|Unknown|Unknown|Dropbear SSH before 2026.95 allows rapid extraction of private keys over a network, in part because ECDSA signing in libtomcrypt leaks information through timing. This can allow extracting host private keys or user authentication keys, by making a number of connections and observing timing differences. On 32-bit systems about 1500 connections are required, and on 64-bit systems about 1.5 million, for nistp256. The timing difference is feasible to observe over a network. (If Dropbear SSH is linked against libtomcrypt from an OS, then a patched libtomcrypt is required to address this issue.)
-CVE-2026-146566|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Sssd: zero-length v1 password authtok causes out-of-bounds read in the pam responder
-CVE-2026-146567|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Sssd: idp provider maps entra id groups by displayname, allowing tenant members to match privileged local groups
-CVE-2026-146709|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|Librelp: librelp: peer authentication bypass via improper tls peer validation
-CVE-2026-146710|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|Librelp: librelp: memory leak in openssl tls backend allows remote denial of service via repeated connections to a relp tls listener
-CVE-2026-146711|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L/E:U|not stated|Unknown|Unknown|Librelp: librelp: synchronous reverse-dns lookup at accept time allows remote denial of relp reception
-CVE-2026-146714|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N/E:U|not stated|Unknown|Unknown|Librelp: librelp: information disclosure via missing server certificate verification
-CVE-2026-146715|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|Librelp: librelp: log interception and spoofing via improper tls certificate validation
-CVE-2026-146716|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Rsyslog: rsyslog: heap buffer overflow in rainerscript replace() and three-argument wrap() via a 32-bit length wrap
-CVE-2026-146718|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|Rsyslog: rsyslog: peer authentication bypass via improper certificate subject validation
-CVE-2026-146719|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Rsyslog: rsyslog: denial of service via file descriptor leak in imuxsock plugin
-CVE-2026-146721|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|Rsyslog: rsyslog: denial of service via oversized journal fields
-CVE-2026-146723|Low|3.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|Rsyslog: rsyslog: kernel log record manipulation via secondary pri token re-parsing
-CVE-2026-146825|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|GNU libcdio 0.93 through 2.4.0 NULL Pointer Dereference via udf_ff_traverse()
-CVE-2026-146832|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|DjVuLibre through 3.5.30.1 Infinite Loop via GURL::beautify_path
-CVE-2026-146837|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|catopen: Directory traversal via the LANG environment variable
-CVE-2026-146838|Important|7.4|CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Potential buffer overflow in wcrtomb and wcsrtombs with the CP1255 charset
-CVE-2026-147025|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|Incorrect boundary conditions in the Networking: Cache component
-CVE-2026-147026|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Uninitialized memory in the Graphics: CanvasWebGL component
-CVE-2026-147027|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Use-after-free in the SVG component
-CVE-2026-147028|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Sandbox escape due to invalid pointer in the Storage: IndexedDB component
-CVE-2026-147029|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Use-after-free in the Layout component
-CVE-2026-147030|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Sandbox escape due to use-after-free in the Networking: Cache component
-CVE-2026-147031|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Incorrect boundary conditions in the Web Audio component
-CVE-2026-147032|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Use-after-free in the SVG component
-CVE-2026-147033|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Use-after-free in the JavaScript Engine component
-CVE-2026-147034|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Incorrect boundary conditions in the SVG component
-CVE-2026-147035|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Use-after-free in the Layout: Block and Inline component
-CVE-2026-147036|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Use-after-free in the CSS Parsing and Computation component
-CVE-2026-147037|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Incorrect boundary conditions in the Audio/Video component
-CVE-2026-147038|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Use-after-free in the Layout component
-CVE-2026-147039|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Use-after-free in the DOM: Service Workers component
-CVE-2026-147040|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Use-after-free in the CSS Parsing and Computation component

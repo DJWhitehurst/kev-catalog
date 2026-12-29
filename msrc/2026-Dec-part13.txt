@@ -1,5 +1,48 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-29T04:26:09Z | part 13 of 13 | 136 of 4336 CVEs | CVE-2026-158264 to CVE-2026-97053
+# Microsoft MSRC 2026-Dec | fetched 2026-12-29T13:08:16Z | part 13 of 13 | 203 of 4403 CVEs | CVE-2026-157640 to CVE-2026-97053
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-157640|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|gtp: don't account echo responses to the ingress device
+CVE-2026-157641|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|net/mlx5: Enter error state on surprise removal
+CVE-2026-157642|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|netfilter: nf_conntrack_reasm: do not set transport header to fragment header
+CVE-2026-157644|Moderate|5.1|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:L/I:N/A:H|not stated|Unknown|Unknown|drm/meson: constrain the DW-HDMI regmap range
+CVE-2026-157647|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|s390/sclp_tty: Bail out on invalid GDS entry
+CVE-2026-157648|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|s390/sclp: Bail out on invalid GDS entry
+CVE-2026-157650|Moderate|6.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:L/A:N|not stated|Unknown|Unknown|af_packet: prepare the virtio header before reserving an RX frame
+CVE-2026-157651|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|net/mlx5e: Fix channel stall after NAPI moves to another CPU
+CVE-2026-157652|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|bnxt_en: Acknowledge the NQ before completing NAPI
+CVE-2026-157653|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|net: stmmac: remove STMMAC_DOWN
+CVE-2026-157654|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|ip6_gre: return the full header length from ip6gre_header()
+CVE-2026-157655|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|ip6_gre: clear the optional GRE fields in ip6gre_header()
+CVE-2026-157656|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|ip_gre: clear the optional GRE fields in ipgre_header()
+CVE-2026-157659|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|net/mlx5: Fix RoCE steering use-after-free on eswitch mode change
+CVE-2026-157660|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|rds: free zerocopy cookies when the socket is destroyed
+CVE-2026-157661|Moderate|4.8|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:L|not stated|Unknown|Unknown|tcp: Pass inet_sdif() to __inet_lookup_established() in tcp_v4_err().
+CVE-2026-157662|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:L|not stated|Unknown|Unknown|tcp: Check ip_sk_accept_pmtu() in tcp_v4_err().
+CVE-2026-157663|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|tcp: Don't bypass GTSM check for reqsk in tcp_v[46]_rcv().
+CVE-2026-157664|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|tcp: Don't bypass GTSM check for reqsk in tcp_v[46]_err().
+CVE-2026-157665|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|tcp: Don't use inner IP TTL for IP_MINTTL in tcp_v4_err().
+CVE-2026-157666|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|net: wwan: iosm: return the callback result of synchronous tasks
+CVE-2026-157667|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|vsock: only undo SS_CONNECTING when connect() fails
+CVE-2026-157668|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|drm/nouveau/fifo: use global nonstall event on legacy FIFO
+CVE-2026-157669|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|s390/mm: Skip holes in identity mapping in set_memory()
+CVE-2026-157670|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:H/A:L|not stated|Unknown|Unknown|net/mlx5e: Copy back only replay_esn after an IPsec ESN update
+CVE-2026-157671|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|net/mlx5e: Drain pending hardware event work before freeing IPsec SA
+CVE-2026-157672|Moderate|6.3|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|net/mlx5e: Fix IPsec SA modify/stats update race
+CVE-2026-157673|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|net/mlx5e: Initialize IPsec XArrays with XA_FLAGS_LOCK_BH
+CVE-2026-157674|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|tcp: fix division by zero in tcp_cong_avoid_ai()
+CVE-2026-157675|Low|3.0|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:L/A:L|not stated|Unknown|Unknown|ipv4: keep scanning the leaf when a nexthop object is unusable
+CVE-2026-157676|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|slimbus: messaging: hold lock until transaction is completed
+CVE-2026-157677|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|scsi: target: tcmu: Fix inode use-after-free in global data block pool
+CVE-2026-157678|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|xhci: check for halted host before accessing virt devices in xhci_check_args()
+CVE-2026-157680|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:L|not stated|Unknown|Unknown|wifi: mac80211: clear the MBSSID options when starting an AP fails
+CVE-2026-157681|Moderate|5.3|CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|wifi: cfg80211: unlink hidden SSID members of the merged BSS on CSA
+CVE-2026-157685|Low|3.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|wifi: mac80211: use owner vif for AP VLAN station TXQs
+CVE-2026-157689|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Bluetooth: hci_serdev: Fix use-after-free in hci_uart_unregister_device()
+CVE-2026-157690|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|workqueue: Fix drain_workqueue() missing work items chained across pwqs
+CVE-2026-157693|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|io_uring/sqpoll: report an RCU Tasks quiescent state from the SQPOLL loop
+CVE-2026-157866|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|LibVNCServer through 0.9.15 Heap Buffer Overflow in Tight Encoder
+CVE-2026-157917|Important|8.2|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:H|not stated|Unknown|Unknown|OpenJPEG OpenJPIP through 2.5.4 Heap Out-of-Bounds Read via aux_streaming()
+CVE-2026-157918|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|OpenJPEG OpenJPIP through 2.5.4 NULL Pointer Dereference via recv_ack()
+CVE-2026-158231|Important|not stated|none published|not stated|Unknown|Unknown|Use After Free and Out-of-Bounds Write via Incomplete State Reset in libjxl Decoder API
 CVE-2026-158264|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|cdrkit through 1.1.11 isoinfo Global Buffer Overflow via Rock Ridge NM Record
 CVE-2026-158267|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Cdrkit through 1.1.11 isoinfo Global Buffer Overflow via Rock Ridge SL Records
 CVE-2026-158269|Important|7.5|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|cdrkit through 1.1.11 icedax Heap Buffer Overflow via CDDB Disc Title
@@ -11,10 +54,31 @@ CVE-2026-158953|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not s
 CVE-2026-158994|Moderate|5.2|CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:H|not stated|Unknown|Unknown|U-Boot 2021.01-rc1 through 2027.01-rc5 Heap Buffer Overflow via Btrfs Subvolume Paths
 CVE-2026-158995|Moderate|5.2|CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:H|not stated|Unknown|Unknown|U-Boot through 2027.01-rc5 Heap Buffer Overflow via CramFS Symlink Decompression
 CVE-2026-158996|Moderate|5.2|CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:H|not stated|Unknown|Unknown|U-Boot 2020.10 through 2027.01-rc5 Invalid Pointer Free via SquashFS Symlink Resolution
+CVE-2026-159036|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|MSDTC transactions resolved wrongly, and Windows log files other users can read
+CVE-2026-159037|Important|7.5|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Buffer overflows with SQL_C_DEFAULT bindings (incomplete fix for CVE-2026-136512)
+CVE-2026-159038|Important|7.5|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Memory corruption and lost writes when threads share a connection
+CVE-2026-159039|Important|8.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Out-of-bounds access, use after free and double free in keyset and scrollable cursors
 CVE-2026-159041|Important|not stated|none published|not stated|Unknown|Unknown|Out-of-bounds read and write from unchecked HDF5 v2 B-tree node record counts
 CVE-2026-159042|Important|not stated|none published|not stated|Unknown|Unknown|Heap buffer overflow from an unchecked HDF5 v2 B-tree total record count
+CVE-2026-159123|not stated|not stated|none published|not stated|Unknown|Unknown|Apache Commons Lang: LocaleUtils DoS
+CVE-2026-159125|not stated|not stated|none published|not stated|Unknown|Unknown|Apache Commons Lang: DurationFormatUtils.formatPeriod DoS
+CVE-2026-159126|not stated|not stated|none published|not stated|Unknown|Unknown|Apache Commons Lang: ExceptionUtils.getRootCauseStackTrace injection
+CVE-2026-159134|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|pdf-reader through 2.17.0 Denial of Service via Nested Form XObject Fan-Out
+CVE-2026-159452|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|SQLite before 3.55.0 Heap Buffer Overflow via FTS5 fts5PoslistFilterCallback()
+CVE-2026-159594|Important|7.4|CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Bluez: bluez: heap buffer overflow in `encode_pdu()` via integer overflow
 CVE-2026-160081|Moderate|6.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N|not stated|Unknown|Unknown|Gin 1.9.0 through 1.12.0 Open Redirect via X-Forwarded-Prefix in redirectTrailingSlash
+CVE-2026-160082|Important|7.4|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|jackc pgx 5.0.0 before 5.14.0 Improper Certificate Host Validation via sslmode=verify-ca
+CVE-2026-160089|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|CharLS 1.0 before 2.4.6 Heap Buffer Over-read via Non-Default RESET Value
+CVE-2026-160397|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Expr before 1.18.2 Memory Budget Bypass via toJSON, string and flatten
 CVE-2026-16043|Moderate|5.3|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:N/I:N/A:H|not stated|Unknown|Unknown|Qemu-kvm: hcd-xhci-sysbus: interrupter register oob access in non-default configuration
+CVE-2026-160589|Moderate|not stated|none published|not stated|Unknown|Unknown|Vim is an open source, command line text editor. Prior to 9.2.1607, the Cucumber filetype plugin builds a glob pattern and a jump command from the directory of the feature file without escaping, so a backtick in the name of a parent directory is executed as a shell command when the user navigates to a step definition or uses omni completion.
+CVE-2026-160590|Moderate|not stated|none published|not stated|Unknown|Unknown|Vim is an open source, command line text editor. Prior to 9.2.1606, the Ruby filetype plugin searches upward for a ".ruby-version" file with findfile() using an unescaped path, so a backtick in the name of a parent directory of an opened Ruby file is executed as a shell command when the file is opened.
+CVE-2026-160591|Important|not stated|none published|not stated|Unknown|Unknown|Vim is an open source, command line text editor. Prior to 9.2.1608, a key code (t_xx or a <key> name) can be set from a modeline or in the sandbox, even with 'modelinestrict', so a crafted file can turn the responses the terminal sends by itself into key presses and execute commands when the file is opened.
+CVE-2026-160592|Moderate|not stated|none published|not stated|Unknown|Unknown|Vim is an open source, command line text editor. Prior to 9.2.1609, vim_findfile() passes directory names to the shell on Unix-like systems, so opening or navigating to a file below a directory whose name contains backticks executes the command between the backticks with the privileges of the user.
+CVE-2026-160593|Moderate|not stated|none published|not stated|Unknown|Unknown|Vim is an open source, command line text editor. Prior to 9.2.1610, the netrw plugin builds ftp/sftp/dav client scripts and ssh, mx/mX and :Rexplore commands from remote and marked file names without escaping them, so a file or directory whose name is controlled by an attacker runs a shell command when the user opens, copies, runs a command on, or returns to that file.
+CVE-2026-160623|Moderate|4.3|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|RabbitMQ Server before 3.13.23, 4.1.19, 4.2.14, 4.3.9, and 4.4.2 MQTT Incorrect Authorization
+CVE-2026-160624|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|RabbitMQ Server before 3.13.23, 4.1.19, 4.2.14, 4.3.9, 4.4.2 Topic Permission Bypass
+CVE-2026-160641|Moderate|not stated|none published|not stated|Unknown|Unknown|Vim is an open source, command line text editor. Prior to 9.2.1611, the vimgoto plugin passes the import path from an :import or py3 import line to globpath() without escaping it, so a backtick in the path runs as a shell command when the user presses gf, CTRL-W_f or CTRL-W_gf on a crafted filetype=vim file on a Unix-like system.
 CVE-2026-16271|Moderate|5.3|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:H|not stated|Unknown|Unknown|Qemu-kvm: qxl: create_primary accepts too-small primary-surface stride
 CVE-2026-16288|Moderate|5.3|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:N/I:H/A:N|not stated|Unknown|Unknown|Qemu-kvm: uefi-vars: setupmode guest-writable allows secure boot bypass
 CVE-2026-16457|Moderate|6.0|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:N/I:N/A:H|not stated|Unknown|Unknown|Qemu-kvm: virtio: malformed packed descriptor livelocks device at 100% host cpu
@@ -66,6 +130,7 @@ CVE-2026-61406|Moderate|6.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:N/I:N/A:H|not sta
 CVE-2026-61475|Moderate|6.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:N/I:N/A:H|not stated|Unknown|Unknown|Qemu-kvm: vnc: out-of-bounds write in lossy refresh dirty bitmap at 2160p display height
 CVE-2026-61476|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Qemu-kvm: virtio-scsi: scsirequest memory leak on malformed command batch cleanup
 CVE-2026-62330|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|WildMIDI: heap-buffer-overflow read in the HMP parsing path
+CVE-2026-6288|Moderate|5.3|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:N/I:N/A:H|not stated|Unknown|Unknown|Qemu-kvm: cryptodev-backend-lkcf: heap use-after-free in virtio-crypto session lifecycle
 CVE-2026-63109|Low|3.2|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:L/I:N/A:N|not stated|Unknown|Unknown|Qemu-kvm: virtio-gpu: blob scanout heap oob read via unchecked stride
 CVE-2026-63110|Moderate|5.3|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:N/I:N/A:H|not stated|Unknown|Unknown|Qemu-kvm: libvhost-user: heap buffer overflow in vu_check_queue_inflights
 CVE-2026-63318|Low|3.2|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:N/I:L/A:N|not stated|Unknown|Unknown|Qemu-kvm: 9pfs: readonly o_trunc/o_append bypass via 9p2000.u flag mismatch
@@ -104,6 +169,7 @@ CVE-2026-76809|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not st
 CVE-2026-76810|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|WildMIDI: MUS parser unvalidated song offset causes heap out-of-bounds read up to 65KB
 CVE-2026-77435|Important|7.7|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N|not stated|Unknown|Unknown|Kiwi: Authenticated SSRF via Bug.details API method
 CVE-2026-77437|Important|8.5|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:H/A:N|not stated|Unknown|Unknown|Kiwi TCMS: ORM filter injection in User.filter RPC method allows password hash extraction
+CVE-2026-78120|Important|7.5|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:N/I:L/A:H|not stated|Unknown|Unknown|In HAProxy through 3.4.2, an out-of-bounds write occurs because sample converters advance the sample's data pointer (smp->data.u.str.area) without decrementing the recorded buffer capacity (smp->data.u.str.size), leaving stale metadata that overstates the true residual allocation. When such a shifted sample is consumed as a larger binary stick-table key, smp_to_stkey() trusts the inflated capacity and skips duplication before zero-padding, producing a remotely triggerable heap out-of-bounds write. This can lead to a Denial of Service (DoS) attack vector for servers with this possible configuration. This affects eth.data/eth.src/ip.data in 3.4.x only (and does not affect any HAProxy Enterprise versions); bytes() in 3.0 through 3.4.x (3.0 through 3.3 for HAProxy Enterprise); and ltrim() across all supported versions (2.6 through 3.3 for HAProxy Enterprise)
 CVE-2026-80256|not stated|not stated|none published|not stated|Unknown|Unknown|
 CVE-2026-81965|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Standards-Based Storage Management Service Elevation of Privilege Vulnerability
 CVE-2026-81966|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Standards-Based Storage Management Service Elevation of Privilege Vulnerability
@@ -119,6 +185,7 @@ CVE-2026-85944|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL
 CVE-2026-86072|Important|not stated|none published|not stated|Unknown|Unknown|kata-containers: Untrusted pod annotation bind-mounts any host path into the Kata guest, bypassing the operator allowlist
 CVE-2026-87703|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Maps Elevation of Privilege Vulnerability
 CVE-2026-88108|Important|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H/E:U/RL:O/RC:C|Denial of Service|No|No|Windows Message Queuing Denial of Service Vulnerability
+CVE-2026-88960|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|The unauthenticated login page will decrypt any Grafana secret you hand it in a cookie
 CVE-2026-88965|Important|7.4|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Privilege escalation through pending organization invitations in user signup
 CVE-2026-92292|Critical|9.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Net::SSLeay::Handle versions before 2.00 for Perl allow CRLF injection into the proxy CONNECT request via the host name in make_socket
 CVE-2026-92728|Important|8.1|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|Grub2: heap out-of-bounds write in grub2 dns response parsing due to reparse accumulation in recv_hook
