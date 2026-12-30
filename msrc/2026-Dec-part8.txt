@@ -1,5 +1,18 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-30T03:03:02Z | part 8 of 13 | 350 of 4403 CVEs | CVE-2026-143705 to CVE-2026-145948
+# Microsoft MSRC 2026-Dec | fetched 2026-12-30T12:20:23Z | part 8 of 14 | 350 of 4643 CVEs | CVE-2026-143691 to CVE-2026-145931
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-143691|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|bpf: Require CAP_PERFMON for dumps of xlated insns
+CVE-2026-143692|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|bpf: Limit reads of variables of the kernel
+CVE-2026-143693|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|bpf: Give syscall programs without CAP_PERFMON the base helpers only
+CVE-2026-143694|Moderate|6.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:L|not stated|Unknown|Unknown|bpf: Fix reads past an enum in prints of BTF data
+CVE-2026-143695|not stated|not stated|none published|not stated|Unknown|Unknown|bpf: Refuse mmap() of a part of an arena
+CVE-2026-143697|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|bpf: Check the attach type when a cgroup link gets another program
+CVE-2026-143698|not stated|not stated|none published|not stated|Unknown|Unknown|bpf: Fix NULL dereference in XDP redirect from async callbacks
+CVE-2026-143699|not stated|not stated|none published|not stated|Unknown|Unknown|bpf: Do not trust the neighbour of tp_btf/neigh_create
+CVE-2026-143700|not stated|not stated|none published|not stated|Unknown|Unknown|bpf: Check that a program and a struct_ops map are for the same struct
+CVE-2026-143701|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|bpf: Reserve cookie and ip in the trampoline for tail calls
+CVE-2026-143702|not stated|not stated|none published|not stated|Unknown|Unknown|bpf: Compare what a hook tells next to its prototype at tail calls
+CVE-2026-143703|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|bpf: Check that an extension fits the hook of its target
+CVE-2026-143704|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|bpf: Do not allow bpf_d_path() by an id of another BTF
 CVE-2026-143705|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|tcp: Don't clear saddr before ->put_port().
 CVE-2026-143706|not stated|not stated|none published|not stated|Unknown|Unknown|ipv6: mcast: do not pass uninitialized bytes to dev_mc_add()
 CVE-2026-143707|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|net: dsa: felix: fix NULL pointer dereference in felix_port_enable()
@@ -337,16 +350,3 @@ CVE-2026-145929|not stated|not stated|none published|not stated|Unknown|Unknown|
 CVE-2026-14593|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Denial of Service via Quadratic Complexity in NLTK Segmentation Metrics in nltk/nltk
 CVE-2026-145930|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|tls: set the copy cursor before cloning plaintext
 CVE-2026-145931|Moderate|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|ntfs3: fix OOB write in attr_wof_frame_info()
-CVE-2026-145934|Low|2.3|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:L/E:U|not stated|Unknown|Unknown|iio: magnetometer: mmc35240: leave cache-only mode before the cache sync
-CVE-2026-145935|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|USB: cdc-acm: fix NULL-deref on hangup
-CVE-2026-145937|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|dm-integrity: don't attempt to commit journal on disabled device
-CVE-2026-145938|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|dm cache: validate the discard block size before narrowing
-CVE-2026-145939|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|dm: Reject table setup after queue or disk teardown
-CVE-2026-14594|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Quadratic-time DoS in NLTK Tree.un_chomsky_normal_form in nltk/nltk
-CVE-2026-145941|Low|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|sched/core: Do not touch SMT siblings that have not joined the core yet
-CVE-2026-145942|Low|2.3|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:L/E:U|not stated|Unknown|Unknown|arm64: suspend: Only track cpuidle context for idle tasks
-CVE-2026-145944|Low|2.3|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:L/E:U|not stated|Unknown|Unknown|net: dsa: microchip: initialize the IRQ access mutex
-CVE-2026-145945|Low|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|mm/mmzone: read each zoneref slot once when filtering by nodemask
-CVE-2026-145946|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|mm, page_alloc: pass zone pointer to trace_reclaim_retry_zone
-CVE-2026-145947|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|kprobes: Fix double free and NULL deref in unregister_kretprobes()
-CVE-2026-145948|Low|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|net/mlx5e: Fix false WARN_ON_ONCE in flow steering cleanup on RX init failure

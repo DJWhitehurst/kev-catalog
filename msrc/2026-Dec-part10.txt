@@ -1,8 +1,49 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-30T03:03:02Z | part 10 of 13 | 350 of 4403 CVEs | CVE-2026-146394 to CVE-2026-148074
+# Microsoft MSRC 2026-Dec | fetched 2026-12-30T12:20:23Z | part 10 of 14 | 350 of 4643 CVEs | CVE-2026-146353 to CVE-2026-148025
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-146353|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Input: stinger - zero-initialise driver state in stinger_connect()
+CVE-2026-146354|Moderate|4.6|CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Input: raydium_i2c_ts - validate report parameters
+CVE-2026-146355|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Input: matrix_keypad - only stop and start active device across sleep
+CVE-2026-146356|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Input: cyapa - validate firmware image size in cyapa_pip_check_fw()
+CVE-2026-146357|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Input: applespi - disable touchpad registration work on removal
+CVE-2026-146358|not stated|not stated|none published|not stated|Unknown|Unknown|i2c: riic: Wait for bus free after bus recovery
+CVE-2026-146359|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|i2c: qcom-geni: Clear dma_buf pointer after releasing DMA buffer
+CVE-2026-146360|not stated|not stated|none published|not stated|Unknown|Unknown|i2c: octeon: Fix infinite loop in clock divisor calculation
+CVE-2026-146361|not stated|not stated|none published|not stated|Unknown|Unknown|i2c: imx-lpi2c: Clear rx_cmd_buf pointer after freeing in lpi2c_imx_dma_xfer()
+CVE-2026-146362|not stated|not stated|none published|not stated|Unknown|Unknown|i2c: cgbc: Propagate hardware errors when polling read status
+CVE-2026-146364|not stated|not stated|none published|not stated|Unknown|Unknown|EDAC/versalnet: Fix use-after-free in remove_one_mc()
+CVE-2026-146365|not stated|not stated|none published|not stated|Unknown|Unknown|EDAC/versalnet: Fix device_register() error handling in init_one_mc()
+CVE-2026-146366|Low|2.5|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|mm/rmap: avoid reusing batched TLB flush generations
+CVE-2026-146368|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|net: reset the mac header in __dev_direct_xmit()
+CVE-2026-146369|not stated|not stated|none published|not stated|Unknown|Unknown|net: keep txq->trans_start on repeated netif_tx_stop_queue()
+CVE-2026-146370|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|net: fec: fix TSO DMA mapping failure handling
+CVE-2026-146371|Important|7.4|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|net: ethernet: mtk_eth_soc: reset dma_addr for every RX
+CVE-2026-146372|not stated|not stated|none published|not stated|Unknown|Unknown|net: dpaa2-eth: recycle the UMEM frame on XDP_PASS in zero-copy
+CVE-2026-146373|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|net: don't fragment decrypted skbs
+CVE-2026-146374|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|net/x25: release the route on a nonblocking connect
+CVE-2026-146375|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|net/sched: act_gate: bound the cycle time and start time arithmetic
+CVE-2026-146376|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|net/rds: tcp: bound the memory held for an incoming message
+CVE-2026-146377|Low|2.5|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|net/mlx5e: ring the tx doorbell when an accel offload drops a packet
+CVE-2026-146378|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|slimbus: qcom-ngd-ctrl: Fix potential DMA buffer leaks on teardown
+CVE-2026-146379|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|serial: rp2: remove ports on IRQ request failure in probe
+CVE-2026-146380|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|phy: phy-bcm-ns2-usbdrd: cancel extcon work on unbind to avoid use-after-free
+CVE-2026-146382|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|power: supply: core: fix use-after-free of supplier names
+CVE-2026-146383|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|seg6: check segments_left in the pulled SRH to fix an out-of-bounds read
+CVE-2026-146384|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|sctp: preserve the peer transport during INIT error cleanup
+CVE-2026-146385|Low|2.5|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|uprobes: Skip remove_breakpoint() if UPROBE_COPY_INSN is not set
+CVE-2026-146386|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|tracing: Sync and disable fsnotify_work before removing trace instance
+CVE-2026-146387|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|tracing: Do not cache the event across trace_pipe splice calls
+CVE-2026-146388|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|tun: clear the socket file pointer on release to fix a struct file UAF
+CVE-2026-146389|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|tcp: Skip congestion control updates for the same instance
+CVE-2026-146390|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|tcp: avoid table_perturb overflow on single node hosts
+CVE-2026-146391|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|tap: clear the socket file pointer on release to fix a struct file UAF
+CVE-2026-146393|Low|3.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|mac802154: fix uninit-value in ieee802154_header_create()
 CVE-2026-146394|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|mac802154: avoid extra skb references in RX queues
 CVE-2026-146395|Low|2.5|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|ipc/msg: serialize receive permission checks with IPC_SET
 CVE-2026-146431|Important|8.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:N|not stated|Unknown|Unknown|Dropbear SSH before 2026.95 allows rapid extraction of private keys over a network, in part because ECDSA signing in libtomcrypt leaks information through timing. This can allow extracting host private keys or user authentication keys, by making a number of connections and observing timing differences. On 32-bit systems about 1500 connections are required, and on 64-bit systems about 1.5 million, for nistp256. The timing difference is feasible to observe over a network. (If Dropbear SSH is linked against libtomcrypt from an OS, then a patched libtomcrypt is required to address this issue.)
+CVE-2026-146560|not stated|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Mojo::DOM versions before 9.55 for Perl allow CPU exhaustion via deeply nested block elements
+CVE-2026-146562|not stated|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Mojo::Content::MultiPart versions before 9.55 for Perl allow memory exhaustion via multipart bodies with many small parts
+CVE-2026-146563|not stated|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Mojo::DOM versions before 9.55 for Perl allow CPU exhaustion via large documents matched against :nth-child, :has and sibling selectors
+CVE-2026-146564|not stated|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Mojo::DOM versions before 9.55 for Perl allow CPU exhaustion via list items and table cells in deeply nested HTML
 CVE-2026-146566|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Sssd: zero-length v1 password authtok causes out-of-bounds read in the pam responder
 CVE-2026-146567|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Sssd: idp provider maps entra id groups by displayname, allowing tenant members to match privileged local groups
 CVE-2026-146709|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|Librelp: librelp: peer authentication bypass via improper tls peer validation
@@ -309,44 +350,3 @@ CVE-2026-148021|Low|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N|not stated|
 CVE-2026-148022|Low|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-148022: Improper input validation in Cookies in Google Chrome
 CVE-2026-148024|Important|8.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148024: Security issue
 CVE-2026-148025|Low|5.7|CVSS:3.1/AV:A/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-148025: Confused deputy in Proxy in Google Chrome
-CVE-2026-148026|Important|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-148026: Incorrect authorization
-CVE-2026-148027|Low|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148027: Buffer overflow in PDFium in Google Chrome
-CVE-2026-148028|Moderate|8.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148028: Incorrect reference resolution in Metrics in Google Chrome on on Mac
-CVE-2026-148029|Moderate|8.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148029: Use after free in Printing in Google Chrome
-CVE-2026-148031|Important|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148031: Buffer overflow in GPU in Google Chrome
-CVE-2026-148033|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148033: Type confusion in V8 in Google Chrome
-CVE-2026-148034|Low|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148034: Use after free in Input in Google Chrome
-CVE-2026-148035|Moderate|5.4|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:L|not stated|Unknown|Unknown|Chromium CVE-2026-148035: UI misrepresentation in PageInfo in Google Chrome
-CVE-2026-148037|Important|8.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148037: Use after free in ANGLE in Google Chrome
-CVE-2026-148039|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148039: Buffer overflow in V8 in Google Chrome
-CVE-2026-148040|Moderate|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-148040: Improper input validation in DOM in Google Chrome
-CVE-2026-148041|Moderate|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-148041: Incorrect authorization in API in Google Chrome
-CVE-2026-148042|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-148042: Incorrect authorization in Extensions in Google Chrome
-CVE-2026-148043|Low|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-148043: Inappropriate implementation in Browser in Google Chrome
-CVE-2026-148044|Moderate|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148044: Use after free in Safebrowsing in Google Chrome
-CVE-2026-148046|Low|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-148046: Confused deputy in Media in Google Chrome
-CVE-2026-148047|Low|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148047: Use after free in Media in Google Chrome
-CVE-2026-148048|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148048: Use after free in WebRTC in Google Chrome
-CVE-2026-148049|Moderate|8.6|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148049: Use after free in Google Lens in Google Chrome
-CVE-2026-148050|Moderate|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148050: Missing authorization in Updater in Google Chrome on on Windows
-CVE-2026-148051|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148051: Use after free in DOM in Google Chrome
-CVE-2026-148052|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148052: Use after free
-CVE-2026-148053|Moderate|4.8|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:L|not stated|Unknown|Unknown|Chromium CVE-2026-148053: Incomplete cleanup in Network in Google Chrome
-CVE-2026-148054|Low|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-148054: Use after free in Video in Google Chrome
-CVE-2026-148056|Moderate|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-148056: Confused deputy in Session in Google Chrome
-CVE-2026-148057|Moderate|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-148057: Information leak in Payments in Google Chrome
-CVE-2026-148058|Low|9.0|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148058: Use after free in Network in Google Chrome
-CVE-2026-148059|Moderate|8.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148059: Type confusion in V8 in Google Chrome
-CVE-2026-148060|Low|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148060: Type confusion in V8 in Google Chrome
-CVE-2026-148061|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-148061: Improper authorization in Workers in Google Chrome
-CVE-2026-148062|Important|4.2|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:L/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-148062: Missing authorization
-CVE-2026-148063|Low|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-148063: Observable discrepancy in Animation in Google Chrome
-CVE-2026-148065|Important|8.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148065: Use after free in PictureInPicture in Google Chrome
-CVE-2026-148067|Low|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-148067: Out of bounds read in V8 in Google Chrome
-CVE-2026-148068|Moderate|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148068: Use after free in Extensions in Google Chrome
-CVE-2026-148069|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-148069: Improper input validation in Network in Google Chrome
-CVE-2026-148070|Low|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-148070: Missing authorization in Frames in Google Chrome
-CVE-2026-148071|Important|8.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148071: Incorrect authorization in Chromecast in Google Chrome
-CVE-2026-148072|Low|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-148072: Incorrect authorization in FileSystem in Google Chrome
-CVE-2026-148073|Moderate|4.2|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:L/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-148073: Missing authorization in API in Google Chrome
-CVE-2026-148074|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-148074: Observable discrepancy in MediaRecording in Google Chrome

@@ -1,5 +1,18 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-30T03:03:02Z | part 7 of 13 | 350 of 4403 CVEs | CVE-2026-143274 to CVE-2026-143704
+# Microsoft MSRC 2026-Dec | fetched 2026-12-30T12:20:23Z | part 7 of 14 | 350 of 4643 CVEs | CVE-2026-143261 to CVE-2026-143690
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-143261|not stated|not stated|none published|not stated|Unknown|Unknown|libfs: walk offset directories in offset order
+CVE-2026-143262|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|tcp: ipv6: free ireq->ipv6_opt after an RCU grace period
+CVE-2026-143263|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|netfilter: nat: zero newrange before filling it in
+CVE-2026-143264|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|netfilter: nf_tables: fix memleak when rule deletion fails with hardware offload
+CVE-2026-143265|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|netfilter: nf_conntrack_sip: fix OOB read in ct_sip_parse_transport()
+CVE-2026-143266|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|netfilter: x_tables: check target name before accessing verdict
+CVE-2026-143267|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|netfilter: bridge: use DEBUG_NET_WARN_ON_ONCE in nf_ct_bridge_refrag()
+CVE-2026-143268|not stated|not stated|none published|not stated|Unknown|Unknown|netfilter: nft_set_rbtree: check catchall_sync return before queue_done
+CVE-2026-143269|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|tcp: initialize send sequence numbers before deferring TFO
+CVE-2026-143270|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|net: bridge: disable MRP ports before the FDB flush in del_nbp()
+CVE-2026-143271|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|bonding: fix missing down path on speed/duplex failure after FAIL->UP
+CVE-2026-143272|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|ip6mr: Serialize multicast router socket ownership
+CVE-2026-143273|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|net: 8139cp: keep Rx masked while NAPI is scheduled
 CVE-2026-143274|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|Bluetooth: L2CAP: Clear request identifiers on incoming LE connections
 CVE-2026-143275|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|firmware: cs_dsp: Fix memory leak on cs_dsp_power_up() error path
 CVE-2026-143276|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|tcp: ipv6: do not read ireq->pktopts from tcp_v6_send_synack()
@@ -337,16 +350,3 @@ CVE-2026-143686|not stated|not stated|none published|not stated|Unknown|Unknown|
 CVE-2026-143687|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|bpf: Require CAP_PERFMON for the dump of all storages of sockets
 CVE-2026-143689|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|bpf: Require CAP_PERFMON to read pinned maps with special fields
 CVE-2026-143690|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|bpf: Zero bpf_list_head in copies of map values
-CVE-2026-143691|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|bpf: Require CAP_PERFMON for dumps of xlated insns
-CVE-2026-143692|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|bpf: Limit reads of variables of the kernel
-CVE-2026-143693|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|bpf: Give syscall programs without CAP_PERFMON the base helpers only
-CVE-2026-143694|Moderate|6.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:L|not stated|Unknown|Unknown|bpf: Fix reads past an enum in prints of BTF data
-CVE-2026-143695|not stated|not stated|none published|not stated|Unknown|Unknown|bpf: Refuse mmap() of a part of an arena
-CVE-2026-143697|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|bpf: Check the attach type when a cgroup link gets another program
-CVE-2026-143698|not stated|not stated|none published|not stated|Unknown|Unknown|bpf: Fix NULL dereference in XDP redirect from async callbacks
-CVE-2026-143699|not stated|not stated|none published|not stated|Unknown|Unknown|bpf: Do not trust the neighbour of tp_btf/neigh_create
-CVE-2026-143700|not stated|not stated|none published|not stated|Unknown|Unknown|bpf: Check that a program and a struct_ops map are for the same struct
-CVE-2026-143701|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|bpf: Reserve cookie and ip in the trampoline for tail calls
-CVE-2026-143702|not stated|not stated|none published|not stated|Unknown|Unknown|bpf: Compare what a hook tells next to its prototype at tail calls
-CVE-2026-143703|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|bpf: Check that an extension fits the hook of its target
-CVE-2026-143704|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|bpf: Do not allow bpf_d_path() by an id of another BTF

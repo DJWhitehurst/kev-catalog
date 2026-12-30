@@ -1,5 +1,46 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-30T03:03:02Z | part 11 of 13 | 350 of 4403 CVEs | CVE-2026-148075 to CVE-2026-153298
+# Microsoft MSRC 2026-Dec | fetched 2026-12-30T12:20:23Z | part 11 of 14 | 350 of 4643 CVEs | CVE-2026-148026 to CVE-2026-153254
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-148026|Important|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-148026: Incorrect authorization
+CVE-2026-148027|Low|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148027: Buffer overflow in PDFium in Google Chrome
+CVE-2026-148028|Moderate|8.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148028: Incorrect reference resolution in Metrics in Google Chrome on on Mac
+CVE-2026-148029|Moderate|8.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148029: Use after free in Printing in Google Chrome
+CVE-2026-148031|Important|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148031: Buffer overflow in GPU in Google Chrome
+CVE-2026-148033|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148033: Type confusion in V8 in Google Chrome
+CVE-2026-148034|Low|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148034: Use after free in Input in Google Chrome
+CVE-2026-148035|Moderate|5.4|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:L|not stated|Unknown|Unknown|Chromium CVE-2026-148035: UI misrepresentation in PageInfo in Google Chrome
+CVE-2026-148037|Important|8.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148037: Use after free in ANGLE in Google Chrome
+CVE-2026-148039|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148039: Buffer overflow in V8 in Google Chrome
+CVE-2026-148040|Moderate|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-148040: Improper input validation in DOM in Google Chrome
+CVE-2026-148041|Moderate|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-148041: Incorrect authorization in API in Google Chrome
+CVE-2026-148042|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-148042: Incorrect authorization in Extensions in Google Chrome
+CVE-2026-148043|Low|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-148043: Inappropriate implementation in Browser in Google Chrome
+CVE-2026-148044|Moderate|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148044: Use after free in Safebrowsing in Google Chrome
+CVE-2026-148046|Low|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-148046: Confused deputy in Media in Google Chrome
+CVE-2026-148047|Low|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148047: Use after free in Media in Google Chrome
+CVE-2026-148048|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148048: Use after free in WebRTC in Google Chrome
+CVE-2026-148049|Moderate|8.6|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148049: Use after free in Google Lens in Google Chrome
+CVE-2026-148050|Moderate|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148050: Missing authorization in Updater in Google Chrome on on Windows
+CVE-2026-148051|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148051: Use after free in DOM in Google Chrome
+CVE-2026-148052|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148052: Use after free
+CVE-2026-148053|Moderate|4.8|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:L|not stated|Unknown|Unknown|Chromium CVE-2026-148053: Incomplete cleanup in Network in Google Chrome
+CVE-2026-148054|Low|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-148054: Use after free in Video in Google Chrome
+CVE-2026-148056|Moderate|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-148056: Confused deputy in Session in Google Chrome
+CVE-2026-148057|Moderate|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-148057: Information leak in Payments in Google Chrome
+CVE-2026-148058|Low|9.0|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148058: Use after free in Network in Google Chrome
+CVE-2026-148059|Moderate|8.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148059: Type confusion in V8 in Google Chrome
+CVE-2026-148060|Low|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148060: Type confusion in V8 in Google Chrome
+CVE-2026-148061|Important|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-148061: Improper authorization in Workers in Google Chrome
+CVE-2026-148062|Important|4.2|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:L/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-148062: Missing authorization
+CVE-2026-148063|Low|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-148063: Observable discrepancy in Animation in Google Chrome
+CVE-2026-148065|Important|8.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148065: Use after free in PictureInPicture in Google Chrome
+CVE-2026-148067|Low|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-148067: Out of bounds read in V8 in Google Chrome
+CVE-2026-148068|Moderate|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148068: Use after free in Extensions in Google Chrome
+CVE-2026-148069|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-148069: Improper input validation in Network in Google Chrome
+CVE-2026-148070|Low|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-148070: Missing authorization in Frames in Google Chrome
+CVE-2026-148071|Important|8.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148071: Incorrect authorization in Chromecast in Google Chrome
+CVE-2026-148072|Low|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-148072: Incorrect authorization in FileSystem in Google Chrome
+CVE-2026-148073|Moderate|4.2|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:L/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-148073: Missing authorization in API in Google Chrome
+CVE-2026-148074|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-148074: Observable discrepancy in MediaRecording in Google Chrome
 CVE-2026-148075|Moderate|not stated|none published|not stated|Unknown|Unknown|Chromium CVE-2026-148075: Incorrect authorization in Extensions in Google Chrome
 CVE-2026-148076|Moderate|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-148076: Out of bounds read in Skia in Google Chrome
 CVE-2026-148077|Important|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148077: Out of bounds write in ANGLE in Google Chrome on on Windows
@@ -112,6 +153,7 @@ CVE-2026-151070|Critical|not stated|none published|not stated|Unknown|Unknown|My
 CVE-2026-151077|Critical|9.4|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:H|not stated|Unknown|Unknown|Clone versions before 0.53 for Perl leave data held in threads::shared arrays shared with the clone, so writes to the clone change the original
 CVE-2026-151078|Critical|9.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H|not stated|Unknown|Unknown|Clone versions before 0.53 for Perl give new data a stale clone when a tied FETCH frees data already cloned and the new data reuses its address
 CVE-2026-151083|Moderate|not stated|none published|not stated|Unknown|Unknown|Mysqlnd over-reads in greeting and column definition packets
+CVE-2026-151086|not stated|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Apache Perl: heap buffer overflow in Apache2::RequestRec::read() with negative LENGTH
 CVE-2026-151112|Moderate|not stated|none published|not stated|Unknown|Unknown|PDO Firebird BLOB fetch can return uninitialized memory
 CVE-2026-151113|Critical|not stated|none published|not stated|Unknown|Unknown|PHP Apache module use-after-free during internal redirects
 CVE-2026-151128|Important|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Module::Load versions before 0.40 for Perl allow code injection through the package, module and import names passed to load_remote and autoload_remote
@@ -308,45 +350,3 @@ CVE-2026-153251|Important|8.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H|not s
 CVE-2026-153252|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153252: Use after free in Editing in Google Chrome
 CVE-2026-153253|Moderate|8.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153253: Race condition in V8 in Google Chrome
 CVE-2026-153254|Moderate|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-153254: Origin validation error in Downloads in Google Chrome
-CVE-2026-153255|Important|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153255: Use after free in FileSystem in Google Chrome
-CVE-2026-153256|Important|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153256: Use after free in TabStrip in Google Chrome
-CVE-2026-153257|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-153257: Incomplete cleanup in PDF in Google Chrome
-CVE-2026-153258|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153258: Free of non-heap memory in XML in Google Chrome
-CVE-2026-153259|Important|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-153259: Missing authorization in SiteIsolation in Google Chrome
-CVE-2026-153260|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153260: Use after free in Core in Google Chrome
-CVE-2026-153261|Moderate|7.5|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153261: Race condition in V8 in Google Chrome
-CVE-2026-153262|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-153262: Incorrect authorization in Loader in Google Chrome
-CVE-2026-153263|Important|9.0|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153263: Incorrect reference resolution in Desktop in Google Chrome
-CVE-2026-153264|Important|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-153264: Race condition in Editing in Google Chrome
-CVE-2026-153265|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153265: Buffer overflow in V8 in Google Chrome
-CVE-2026-153266|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153266: Type confusion in Turbolev in Google Chrome
-CVE-2026-153267|Important|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-153267: Use of released resource in Skia in Google Chrome
-CVE-2026-153268|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153268: Use after free in Network in Google Chrome
-CVE-2026-153269|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153269: Use after free in Workers in Google Chrome
-CVE-2026-153270|Critical|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153270: Use after free in SVG in Google Chrome
-CVE-2026-153271|Moderate|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153271: Use after free in Sessions in Google Chrome
-CVE-2026-153272|Important|8.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-153272: Incorrect authorization in PDF in Google Chrome
-CVE-2026-153273|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153273: Use after free in Selection in Google Chrome
-CVE-2026-153274|Important|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153274: Use after free in Input in Google Chrome
-CVE-2026-153275|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153275: Use after free in Editing in Google Chrome
-CVE-2026-153278|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153278: Use after free in WebCodecs in Google Chrome
-CVE-2026-153279|Important|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153279: Use after free in Input in Google Chrome
-CVE-2026-153280|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153280: Use after free in BFCache in Google Chrome
-CVE-2026-153281|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153281: Use after free in Navigation in Google Chrome
-CVE-2026-153282|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153282: Use after free in Media in Google Chrome
-CVE-2026-153283|Important|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153283: Use after free in Autofill in Google Chrome
-CVE-2026-153284|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153284: Use after free in SiteIsolation in Google Chrome
-CVE-2026-153285|Critical|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153285: Use after free in Navigation in Google Chrome
-CVE-2026-153286|Important|8.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153286: Use after free in Accessibility in Google Chrome
-CVE-2026-153287|Important|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153287: Use after free in ServiceWorker in Google Chrome
-CVE-2026-153288|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-153288: Improper state validation in History in Google Chrome
-CVE-2026-153289|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153289: Out of bounds write in V8 in Google Chrome
-CVE-2026-153290|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-153290: Uninitialized resource in Dawn in Google Chrome
-CVE-2026-153291|Important|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153291: Use after free in PictureInPicture in Google Chrome
-CVE-2026-153292|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153292: Use after free in Canvas in Google Chrome
-CVE-2026-153293|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-153293: Incomplete cleanup in GuestView in Google Chrome
-CVE-2026-153294|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153294: Memory corruption in ShapeDetection in Google Chrome
-CVE-2026-153295|Moderate|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-153295: Type confusion in V8 in Google Chrome
-CVE-2026-153296|Important|8.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153296: Use after free in Navigation in Google Chrome
-CVE-2026-153297|Important|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153297: Buffer overflow in Tint in Google Chrome
-CVE-2026-153298|Important|5.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-153298: Incorrect reference resolution in OptimizationGuide in Google Chrome on on Mac
