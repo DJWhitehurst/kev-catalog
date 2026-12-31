@@ -1,5 +1,12 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-31T03:08:46Z | part 12 of 14 | 350 of 4643 CVEs | CVE-2026-153255 to CVE-2026-157444
+# Microsoft MSRC 2026-Dec | fetched 2026-12-31T12:44:43Z | part 12 of 15 | 350 of 4947 CVEs | CVE-2026-153248 to CVE-2026-157436
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-153248|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153248: Use after free in Animation in Google Chrome
+CVE-2026-153249|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153249: Type confusion in V8 in Google Chrome
+CVE-2026-153250|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153250: Use after free in DOM in Google Chrome
+CVE-2026-153251|Important|8.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153251: Use after free in Desktop in Google Chrome
+CVE-2026-153252|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153252: Use after free in Editing in Google Chrome
+CVE-2026-153253|Moderate|8.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153253: Race condition in V8 in Google Chrome
+CVE-2026-153254|Moderate|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-153254: Origin validation error in Downloads in Google Chrome
 CVE-2026-153255|Important|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153255: Use after free in FileSystem in Google Chrome
 CVE-2026-153256|Important|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153256: Use after free in TabStrip in Google Chrome
 CVE-2026-153257|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-153257: Incomplete cleanup in PDF in Google Chrome
@@ -343,10 +350,3 @@ CVE-2026-157432|Low|3.1|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N|not stated|
 CVE-2026-157433|not stated|not stated|none published|not stated|Unknown|Unknown|scsi: ufs: ufs-pci: Check hba->vops in system PM callbacks
 CVE-2026-157434|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|scsi: libfc: Fix rport kref leak in fc_rport_enter_ready()
 CVE-2026-157436|not stated|not stated|none published|not stated|Unknown|Unknown|hwmon: (da9052) Tie the tsiref regulator to the hwmon device
-CVE-2026-157437|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|hwmon: (emc2305) fix division by zero for a small tach reading
-CVE-2026-157438|Low|3.0|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:L/A:L|not stated|Unknown|Unknown|hwmon: (it87) Lock the device while reading the temperature sensor type
-CVE-2026-157440|Low|3.6|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L|not stated|Unknown|Unknown|sctp: preserve stream scheduler across outq teardown
-CVE-2026-157441|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|ionic: limit TSO segments to the minimum Tx ring size
-CVE-2026-157442|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|can: j1939: do not pass a NULL skb to the socket layer
-CVE-2026-157443|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|can: j1939: avoid address-claim timer deadlock
-CVE-2026-157444|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|can: bcm: use a private mutex instead of lock_sock()

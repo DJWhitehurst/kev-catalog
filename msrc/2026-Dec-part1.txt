@@ -1,4 +1,4 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-31T03:08:46Z | part 1 of 14 | 350 of 4643 CVEs | ADV260002 to CVE-2026-122819
+# Microsoft MSRC 2026-Dec | fetched 2026-12-31T12:44:43Z | part 1 of 15 | 350 of 4947 CVEs | ADV260002 to CVE-2026-122814
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
 ADV260002|None|not stated|none published|Defense in Depth|Unknown|Unknown|Microsoft guidance on email spoofing through Exchange Online inbound connector configurations
 ADV260003|Important|7.4|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N|Spoofing|No|Yes|SMB AES-GMAC Signing Nonce Reuse (CVE-2026-126983)
@@ -50,12 +50,14 @@ CVE-2026-105730|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/R
 CVE-2026-106165|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Apache HTTP Server: mod_ssl HTTP/2 per-location authentication bypass
 CVE-2026-10728|Critical|not stated|none published|not stated|Unknown|Unknown|Incorrect Validation of X.509 Certificates in Mbed TLS
 CVE-2026-107364|Moderate|6.8|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:N/I:N/A:H|not stated|Unknown|Unknown|In MIT krb5 (aka Kerberos 5) before 1.22.3, an unauthenticated attacker can cause a KDC crash via an out-of-bounds memory read.
+CVE-2026-107495|not stated|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|CCM Authentication Bypass When AAD Is Split Across Update Calls
 CVE-2026-107884|Moderate|4.1|CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:N/I:L/A:N|not stated|Unknown|Unknown|In MIT krb5 (aka Kerberos 5) 1.15 through 1.22.x before 1.22.3, a client with administrative privileges in kadmin can bypass the lockdown_keys attribute using the password change protocol.
 CVE-2026-109458|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Parental Controls Elevation of Privilege Vulnerability
 CVE-2026-109470|Important|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Remote Desktop Client Remote Code Execution Vulnerability
 CVE-2026-109489|Critical|8.1|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Microsoft Entra ID Elevation of Privilege Vulnerability
-CVE-2026-110271|not stated|9.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|Mojo::Server::Daemon versions before 9.51 for Perl do not emit the finish event of WebSockets when data is sent together with the handshake
-CVE-2026-110274|not stated|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Mojolicious::Static versions before 9.51 for Perl send more data than the declared Content-Length for range requests that end at the first byte
+CVE-2026-110271|Critical|9.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|Mojo::Server::Daemon versions before 9.51 for Perl do not emit the finish event of WebSockets when data is sent together with the handshake
+CVE-2026-110272|not stated|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Mojo::Message::Request versions before 9.51 for Perl remove a SCRIPT_NAME prefix from PATH_INFO under CGI and PSGI even if the server has already removed it
+CVE-2026-110274|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Mojolicious::Static versions before 9.51 for Perl send more data than the declared Content-Length for range requests that end at the first byte
 CVE-2026-110276|not stated|6.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N|not stated|Unknown|Unknown|Mojo::DOM versions before 9.51 for Perl write the content of style and script elements unescaped where browsers read it as markup, allowing cross-site scripting through sanitized HTML
 CVE-2026-110277|not stated|6.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N|not stated|Unknown|Unknown|Mojo::DOM versions before 9.51 for Perl do not end CDATA sections, processing instructions and DOCTYPE declarations where browsers do, allowing cross-site scripting through sanitized HTML
 CVE-2026-110538|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Samba: samba ad low-privilege authenticated ldap access allows modification to internal ldb special dns, which permits a domain takeover
@@ -109,7 +111,7 @@ CVE-2026-118469|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not s
 CVE-2026-118472|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|389-ds-base: 389-ds-base: vlv byvalue request with incompatible sort ordering rule triggers null pointer dereference
 CVE-2026-118474|Moderate|4.3|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|389-ds-base: 389-ds-base: simple paged results control estimate discloses access-controlled and out-of-scope entry counts
 CVE-2026-118490|Moderate|4.3|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|Qemu-kvm: missing short ethernet frame padding in network backends
-CVE-2026-118506|not stated|not stated|none published|not stated|Unknown|Unknown|MIME::Lite versions before 3.039 for Perl allow text in a message part to add MIME parts via a predictable multipart boundary
+CVE-2026-118506|Critical|9.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|MIME::Lite versions before 3.039 for Perl allow text in a message part to add MIME parts via a predictable multipart boundary
 CVE-2026-118507|not stated|not stated|none published|not stated|Unknown|Unknown|MIME::Lite versions before 3.039 for Perl allow header injection via line breaks in MIME attributes such as Filename and Type
 CVE-2026-118508|not stated|not stated|none published|not stated|Unknown|Unknown|MIME::Lite versions before 3.039 for Perl allow CPU exhaustion via a Type without a slash matched as a regular expression
 CVE-2026-118509|not stated|not stated|none published|not stated|Unknown|Unknown|MIME::Lite versions before 3.039 for Perl send mail to an address hidden in a quoted display name when Mail::Address is not used
@@ -348,5 +350,3 @@ CVE-2026-122805|Important|7.8|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H/E:U/R
 CVE-2026-122810|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Autopilot Elevation of Privilege Vulnerability
 CVE-2026-122813|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Autopilot Elevation of Privilege Vulnerability
 CVE-2026-122814|Important|5.3|CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H/E:U/RL:O/RC:C|Denial of Service|No|No|Windows TCP/IP Denial of Service Vulnerability
-CVE-2026-122815|Important|6.7|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Management Instrumentation Elevation of Privilege Vulnerability
-CVE-2026-122819|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Servicing Stack Updates Elevation of Privilege Vulnerability

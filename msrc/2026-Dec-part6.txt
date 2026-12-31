@@ -1,5 +1,11 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-31T03:08:46Z | part 6 of 14 | 350 of 4643 CVEs | CVE-2026-142732 to CVE-2026-143260
+# Microsoft MSRC 2026-Dec | fetched 2026-12-31T12:44:43Z | part 6 of 15 | 350 of 4947 CVEs | CVE-2026-142726 to CVE-2026-143254
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-142726|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Active Directory Domain Services Elevation of Privilege Vulnerability
+CVE-2026-142727|Important|7.5|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Windows DHCP Server Remote Code Execution Vulnerability
+CVE-2026-142728|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Fast FAT Driver Elevation of Privilege Vulnerability
+CVE-2026-142729|Important|6.8|CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Windows Fast FAT Driver Elevation of Privilege Vulnerability
+CVE-2026-142730|Critical|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Microsoft Windows Codecs Library Remote Code Execution Vulnerability
+CVE-2026-142731|Critical|7.5|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|DirectX Elevation of Privilege Vulnerability
 CVE-2026-142732|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|SQL Server Elevation of Privilege Vulnerability
 CVE-2026-142733|Important|6.6|CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|SQL Server Elevation of Privilege Vulnerability
 CVE-2026-142739|Important|6.8|CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Windows Kernel Remote Code Execution Vulnerability
@@ -344,9 +350,3 @@ CVE-2026-143251|not stated|not stated|none published|not stated|Unknown|Unknown|
 CVE-2026-143252|Moderate|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H/E:U|not stated|Unknown|Unknown|tracing/probes: bound symstr stores to reserved length
 CVE-2026-143253|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|ipv6: Check the Home Address option again before its address is used
 CVE-2026-143254|Moderate|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|calipso: do not charge request socket options to the listener
-CVE-2026-143255|not stated|not stated|none published|not stated|Unknown|Unknown|netlink: Do not call the unbind callback with the table locked
-CVE-2026-143256|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|net/mlx5e: IPoIB, Fix QPN lookup race
-CVE-2026-143257|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|locking/osq: Fix unlink queue corruption
-CVE-2026-143258|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|net/mlx5e: TC, Fix double free of branch in failure
-CVE-2026-143259|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|sched/deadline: Fix this_bw on class change of a dying task
-CVE-2026-143260|not stated|not stated|none published|not stated|Unknown|Unknown|perf/amd/ibs: Fix kernel address leak via REGS_USER and REGS_INTR

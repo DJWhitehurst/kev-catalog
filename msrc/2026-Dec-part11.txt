@@ -1,5 +1,12 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-31T03:08:46Z | part 11 of 14 | 350 of 4643 CVEs | CVE-2026-148026 to CVE-2026-153254
+# Microsoft MSRC 2026-Dec | fetched 2026-12-31T12:44:43Z | part 11 of 15 | 350 of 4947 CVEs | CVE-2026-148018 to CVE-2026-153247
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-148018|Low|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-148018: Privilege elevation in FreezeDriedTabs in Google Chrome
+CVE-2026-148019|Low|5.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-148019: Missing authorization in Autofill in Google Chrome
+CVE-2026-148020|Moderate|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-148020: Incorrect authorization in Autofill in Google Chrome
+CVE-2026-148021|Low|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-148021: Incorrect authorization in Autofill in Google Chrome
+CVE-2026-148022|Low|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-148022: Improper input validation in Cookies in Google Chrome
+CVE-2026-148024|Important|8.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148024: Security issue
+CVE-2026-148025|Low|5.7|CVSS:3.1/AV:A/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-148025: Confused deputy in Proxy in Google Chrome
 CVE-2026-148026|Important|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-148026: Incorrect authorization
 CVE-2026-148027|Low|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148027: Buffer overflow in PDFium in Google Chrome
 CVE-2026-148028|Moderate|8.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-148028: Incorrect reference resolution in Metrics in Google Chrome on on Mac
@@ -343,10 +350,3 @@ CVE-2026-153244|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not s
 CVE-2026-153245|Important|9.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153245: Use after free in Omnibox in Google Chrome on on Windows
 CVE-2026-153246|Moderate|3.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-153246: Privilege elevation in Sandbox in Google Chrome on on Mac
 CVE-2026-153247|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153247: Use after free in Inline in Google Chrome
-CVE-2026-153248|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153248: Use after free in Animation in Google Chrome
-CVE-2026-153249|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153249: Type confusion in V8 in Google Chrome
-CVE-2026-153250|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153250: Use after free in DOM in Google Chrome
-CVE-2026-153251|Important|8.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153251: Use after free in Desktop in Google Chrome
-CVE-2026-153252|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153252: Use after free in Editing in Google Chrome
-CVE-2026-153253|Moderate|8.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|Chromium CVE-2026-153253: Race condition in V8 in Google Chrome
-CVE-2026-153254|Moderate|4.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N|not stated|Unknown|Unknown|Chromium CVE-2026-153254: Origin validation error in Downloads in Google Chrome

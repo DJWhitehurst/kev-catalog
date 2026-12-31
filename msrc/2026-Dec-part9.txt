@@ -1,5 +1,11 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-31T03:08:46Z | part 9 of 14 | 350 of 4643 CVEs | CVE-2026-145934 to CVE-2026-146352
+# Microsoft MSRC 2026-Dec | fetched 2026-12-31T12:44:43Z | part 9 of 15 | 350 of 4947 CVEs | CVE-2026-145927 to CVE-2026-146346
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-145927|Important|8.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|xen/blkback: avoid freeing xenbus-device before end of use
+CVE-2026-145928|Moderate|6.1|CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H/E:U|not stated|Unknown|Unknown|fbdev: smscufx: allocate the size advertised in smem_len
+CVE-2026-145929|not stated|not stated|none published|not stated|Unknown|Unknown|KVM: arm64: Validate the offset to the mem access descriptor
+CVE-2026-14593|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Denial of Service via Quadratic Complexity in NLTK Segmentation Metrics in nltk/nltk
+CVE-2026-145930|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|tls: set the copy cursor before cloning plaintext
+CVE-2026-145931|Moderate|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|ntfs3: fix OOB write in attr_wof_frame_info()
 CVE-2026-145934|Low|2.3|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:L/E:U|not stated|Unknown|Unknown|iio: magnetometer: mmc35240: leave cache-only mode before the cache sync
 CVE-2026-145935|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|USB: cdc-acm: fix NULL-deref on hangup
 CVE-2026-145937|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|dm-integrity: don't attempt to commit journal on disabled device
@@ -344,9 +350,3 @@ CVE-2026-146342|Important|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H|not s
 CVE-2026-146343|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|media: videobuf2: publish buffers in bufs_bitmap under mmap_lock
 CVE-2026-146345|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|KEYS: Reject keyring creation with overridden credentials
 CVE-2026-146346|Low|3.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|KEYS: Return user session keyring on lookup
-CVE-2026-146347|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|KEYS: trusted: Wait for RCU callbacks before module unload
-CVE-2026-146348|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|KEYS: encrypted: Wait for RCU callbacks before module unload
-CVE-2026-146349|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|KEYS: Protect key instantiation and rejection against type removal
-CVE-2026-146350|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Input: xen-kbdfront - check info->ptr and info->kbd before dereferencing
-CVE-2026-146351|Moderate|5.3|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:N/I:N/A:H|not stated|Unknown|Unknown|Input: xen-kbdfront - bound the backend-supplied keycode
-CVE-2026-146352|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Input: synaptics-rmi4 - check for NULL drvdata in rmi_set_attn_data()

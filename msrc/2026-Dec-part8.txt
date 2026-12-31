@@ -1,5 +1,11 @@
-# Microsoft MSRC 2026-Dec | fetched 2026-12-31T03:08:46Z | part 8 of 14 | 350 of 4643 CVEs | CVE-2026-143691 to CVE-2026-145931
+# Microsoft MSRC 2026-Dec | fetched 2026-12-31T12:44:43Z | part 8 of 15 | 350 of 4947 CVEs | CVE-2026-143684 to CVE-2026-145926
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-143684|Important|7.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H|not stated|Unknown|Unknown|bpf: Fail loads from a network header that was not set
+CVE-2026-143685|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|bpf: Clear the data that bpf_msg_push_data() adds
+CVE-2026-143686|not stated|not stated|none published|not stated|Unknown|Unknown|bpf, arm64: Restore the shadow call stack pointer after an exception
+CVE-2026-143687|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|bpf: Require CAP_PERFMON for the dump of all storages of sockets
+CVE-2026-143689|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|bpf: Require CAP_PERFMON to read pinned maps with special fields
+CVE-2026-143690|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|bpf: Zero bpf_list_head in copies of map values
 CVE-2026-143691|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|bpf: Require CAP_PERFMON for dumps of xlated insns
 CVE-2026-143692|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|bpf: Limit reads of variables of the kernel
 CVE-2026-143693|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|bpf: Give syscall programs without CAP_PERFMON the base helpers only
@@ -344,9 +350,3 @@ CVE-2026-145923|Critical|9.3|CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H|not st
 CVE-2026-145924|Important|8.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|xen/pciback: fix config space access validation
 CVE-2026-145925|Important|8.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|xen-netback: serialise multicast filter list updates across queues
 CVE-2026-145926|Moderate|6.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:N/I:N/A:H/E:U|not stated|Unknown|Unknown|xen-netback: reset the hash configuration when the control ring goes away
-CVE-2026-145927|Important|8.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H|not stated|Unknown|Unknown|xen/blkback: avoid freeing xenbus-device before end of use
-CVE-2026-145928|Moderate|6.1|CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H/E:U|not stated|Unknown|Unknown|fbdev: smscufx: allocate the size advertised in smem_len
-CVE-2026-145929|not stated|not stated|none published|not stated|Unknown|Unknown|KVM: arm64: Validate the offset to the mem access descriptor
-CVE-2026-14593|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Denial of Service via Quadratic Complexity in NLTK Segmentation Metrics in nltk/nltk
-CVE-2026-145930|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U|not stated|Unknown|Unknown|tls: set the copy cursor before cloning plaintext
-CVE-2026-145931|Moderate|7.8|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|ntfs3: fix OOB write in attr_wof_frame_info()
