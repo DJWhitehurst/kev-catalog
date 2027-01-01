@@ -1,4 +1,4 @@
-# Microsoft MSRC 2026-Dec | fetched 2027-01-01T03:18:55Z | part 13 of 15 | 350 of 4947 CVEs | CVE-2026-157437 to CVE-2026-159039
+# Microsoft MSRC 2026-Dec | fetched 2027-01-01T13:14:52Z | part 13 of 15 | 350 of 4961 CVEs | CVE-2026-157437 to CVE-2026-159036
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
 CVE-2026-157437|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|hwmon: (emc2305) fix division by zero for a small tach reading
 CVE-2026-157438|Low|3.0|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:L/A:L|not stated|Unknown|Unknown|hwmon: (it87) Lock the device while reading the temperature sensor type
@@ -236,6 +236,7 @@ CVE-2026-157703|Low|2.5|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N|not stated|
 CVE-2026-157705|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|tipc: fix memory leak in tipc_node_xmit()
 CVE-2026-157707|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|tcp: fix divide by zero in tcp_rcvbuf_grow()
 CVE-2026-157708|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|veth: wait for in-flight XDP before unregistering rxq with GRO on
+CVE-2026-157713|Moderate|4.3|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|vlan: Inherit rx_uses_md_dst in the MACsec offload ops
 CVE-2026-157714|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|net/sched: protect indev name lookup with RCU
 CVE-2026-157715|Moderate|6.5|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|net: bgmac: fix RX frame length check
 CVE-2026-157716|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|tun: clamp zero-copy copylen to remaining payload length
@@ -251,6 +252,7 @@ CVE-2026-157727|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not st
 CVE-2026-157728|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|tracing: Fix double free of event probe data on registration failure
 CVE-2026-157730|Moderate|5.3|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:H|not stated|Unknown|Unknown|tsacct: don't read the leader of a reaped thread
 CVE-2026-157733|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|kernfs: don't take a failed id allocation for a wrap
+CVE-2026-157734|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|kernfs: RCU free a new node that was already in the idr
 CVE-2026-157735|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|kernfs: deactivate a new node before publishing its id
 CVE-2026-157736|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|perf/x86/intel/uncore: Fix use-after-free in uncore_type_exit()
 CVE-2026-157737|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|tcp: Fix MTU probe with zerocopy or devmem skb.
@@ -286,6 +288,7 @@ CVE-2026-157791|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not st
 CVE-2026-157792|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|pmdomain: actions: Fix potential stale domains on probe failure
 CVE-2026-157793|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|pmdomain: ti: Unregister TI SCI power domains on removal
 CVE-2026-157794|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|pmdomain: starfive: Fix potential stale domains on probe failure
+CVE-2026-157796|Important|8.2|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:H|not stated|Unknown|Unknown|mptcp: stop resending data to a peer that fell back
 CVE-2026-157797|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|mptcp: do not fallback while old data is in flight
 CVE-2026-157798|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|mptcp: start close timeout on initial sf shutdown
 CVE-2026-157799|Important|8.2|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:H|not stated|Unknown|Unknown|mptcp: drop non-MP_JOIN cookie ACKs on PM listeners
@@ -347,6 +350,3 @@ CVE-2026-158994|Moderate|5.2|CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:H|not st
 CVE-2026-158995|Moderate|5.2|CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:H|not stated|Unknown|Unknown|U-Boot through 2027.01-rc5 Heap Buffer Overflow via CramFS Symlink Decompression
 CVE-2026-158996|Moderate|5.2|CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:H|not stated|Unknown|Unknown|U-Boot 2020.10 through 2027.01-rc5 Invalid Pointer Free via SquashFS Symlink Resolution
 CVE-2026-159036|Important|7.0|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|MSDTC transactions resolved wrongly, and Windows log files other users can read
-CVE-2026-159037|Important|7.5|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Buffer overflows with SQL_C_DEFAULT bindings (incomplete fix for CVE-2026-136512)
-CVE-2026-159038|Important|7.5|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Memory corruption and lost writes when threads share a connection
-CVE-2026-159039|Important|8.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Out-of-bounds access, use after free and double free in keyset and scrollable cursors

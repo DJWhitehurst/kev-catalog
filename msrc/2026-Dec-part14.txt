@@ -1,5 +1,8 @@
-# Microsoft MSRC 2026-Dec | fetched 2027-01-01T03:18:55Z | part 14 of 15 | 350 of 4947 CVEs | CVE-2026-159041 to CVE-2026-67649
+# Microsoft MSRC 2026-Dec | fetched 2027-01-01T13:14:52Z | part 14 of 15 | 350 of 4961 CVEs | CVE-2026-159037 to CVE-2026-64918
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
+CVE-2026-159037|Important|7.5|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Buffer overflows with SQL_C_DEFAULT bindings (incomplete fix for CVE-2026-136512)
+CVE-2026-159038|Important|7.5|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Memory corruption and lost writes when threads share a connection
+CVE-2026-159039|Important|8.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Out-of-bounds access, use after free and double free in keyset and scrollable cursors
 CVE-2026-159041|Important|not stated|none published|not stated|Unknown|Unknown|Out-of-bounds read and write from unchecked HDF5 v2 B-tree node record counts
 CVE-2026-159042|Important|not stated|none published|not stated|Unknown|Unknown|Heap buffer overflow from an unchecked HDF5 v2 B-tree total record count
 CVE-2026-159083|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Forge: Denial of service via many signature checks in certificate chain verification
@@ -49,16 +52,16 @@ CVE-2026-160265|not stated|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not 
 CVE-2026-160266|not stated|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N|not stated|Unknown|Unknown|Mojo::Headers versions before 9.56 for Perl do not count folded header lines toward max_lines
 CVE-2026-160267|not stated|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Mojo::Cookie::Request versions before 9.56 for Perl allow CPU exhaustion via Cookie headers with many names without values
 CVE-2026-160268|not stated|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Mojo::Message::Request versions before 9.56 for Perl allow CPU exhaustion via whitespace before the request line
-CVE-2026-160270|not stated|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|Mojo::Content versions before 9.56 for Perl allow HTTP request smuggling via a Content-Length sent with a chunked request body
+CVE-2026-160270|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|Mojo::Content versions before 9.56 for Perl allow HTTP request smuggling via a Content-Length sent with a chunked request body
 CVE-2026-160271|not stated|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Mojo::DOM versions before 9.56 for Perl allow CPU exhaustion via HTML with many incomplete start tags
 CVE-2026-160272|not stated|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Mojo::Message versions before 9.56 for Perl allow memory exhaustion via unknown charset names in the Content-Type of form requests
-CVE-2026-160273|not stated|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|Mojo::Headers versions before 9.56 for Perl allow HTTP request smuggling via whitespace between a header name and the colon
+CVE-2026-160273|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|Mojo::Headers versions before 9.56 for Perl allow HTTP request smuggling via whitespace between a header name and the colon
 CVE-2026-160274|not stated|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Mojo::Util versions before 9.56 for Perl allow CPU exhaustion via long entity names in html_unescape
 CVE-2026-160276|not stated|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Mojo::UserAgent versions before 9.56 for Perl send cookies for HTTPS sites to the HTTP proxy in cleartext
 CVE-2026-160279|not stated|8.6|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H|not stated|Unknown|Unknown|Mojo::DOM versions before 9.56 for Perl allow CPU exhaustion via long runs of whitespace in attribute values matched by class selectors
 CVE-2026-160280|not stated|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|Mojolicious::Controller versions from 9.39 before 9.56 for Perl accept the value of one encrypted cookie under the name of another
 CVE-2026-160282|not stated|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|Mojo::Content versions before 9.56 for Perl merge trailer fields of chunked requests into the request headers
-CVE-2026-160283|not stated|9.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Mojo::Content versions before 9.56 for Perl allow HTTP request smuggling via repeated or malformed Content-Length headers
+CVE-2026-160283|Critical|9.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Mojo::Content versions before 9.56 for Perl allow HTTP request smuggling via repeated or malformed Content-Length headers
 CVE-2026-160284|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Mojo::DOM versions before 9.53 for Perl allow CPU exhaustion via HTML with many unterminated comments or processing instructions
 CVE-2026-160285|not stated|6.1|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N|not stated|Unknown|Unknown|Mojo::DOM versions from 4.90 before 9.50 for Perl do not escape the content of title and textarea elements, allowing cross-site scripting through sanitized HTML
 CVE-2026-160286|not stated|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Mojo::Message versions before 9.56 for Perl allow memory exhaustion via form bodies with many small parameters
@@ -142,7 +145,7 @@ CVE-2026-161306|Low|2.9|CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|
 CVE-2026-161308|Low|3.7|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|Forge: Incomplete PKCS#7 padding validation in RC2 decryption
 CVE-2026-161312|Moderate|4.2|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:L/A:L|not stated|Unknown|Unknown|Forge: Prototype pollution in forge.form.serialize() via form field names
 CVE-2026-161314|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Forge: TLS crash on resuming a session whose handshake did not complete
-CVE-2026-161315|Moderate|5.9|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Forge: TLS client crash on a TLS 1.1 record shorter than the explicit IV
+CVE-2026-161315|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Forge: TLS client crash on a TLS 1.1 record shorter than the explicit IV
 CVE-2026-161316|Moderate|6.5|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:H/A:N|not stated|Unknown|Unknown|Forge: AES-GCM accepts an empty IV and reads unsupported IV types as empty
 CVE-2026-161320|Important|7.4|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Forge: basicConstraints bypass via duplicate extensions in verifyCertificateChain()
 CVE-2026-161326|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N|not stated|Unknown|Unknown|IO::Socket::SSL versions from 2.091 before 2.100 for Perl leak memory when a TLS handshake error occurs in start_SSL
@@ -163,6 +166,7 @@ CVE-2026-161605|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not st
 CVE-2026-161607|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|kernfs: check the active count only before a node's first activation
 CVE-2026-161608|Moderate|6.3|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:H/A:H|not stated|Unknown|Unknown|fsverity: Hold inode lock while building the Merkle tree
 CVE-2026-161611|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:L/I:N/A:H|not stated|Unknown|Unknown|Drivers: hv: vmbus: copy dynamic IDs before dropping the lock
+CVE-2026-161612|Important|8.4|CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Drivers: hv: util: Fix transport teardown on util_probe() failure
 CVE-2026-161613|Low|3.3|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|s390/zcrypt: Put the opened zcdn device in zcrypt_release()
 CVE-2026-161614|Moderate|4.3|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|can: j1939: fix "struct j1939_ecu" refcount leak
 CVE-2026-161615|Moderate|6.1|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:H|not stated|Unknown|Unknown|can: gw: reject frame format changes in UID updates
@@ -179,6 +183,7 @@ CVE-2026-161631|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not st
 CVE-2026-161634|Low|2.5|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|Bluetooth: mgmt: reply to cancelled mgmt commands instead of silently dropping
 CVE-2026-161635|Moderate|4.3|CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|Bluetooth: reject invalid LE supervision timeout relationships
 CVE-2026-161636|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|s390/dasd: Fix wrong free and refcount leak in build_check_tcw error path
+CVE-2026-161640|Moderate|5.3|CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|smb: client: unlock reconnect_mutex before putting session on terminate
 CVE-2026-161644|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|parisc: Don't sleep with pdc_lock held when taking down a CPU
 CVE-2026-161645|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|parisc: Don't enable interrupts in ipi_interrupt()
 CVE-2026-161646|Moderate|5.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|phy: exynos5-usbdrd: Use dynamic phy_cfg size to prevent OOB access
@@ -197,6 +202,7 @@ CVE-2026-161663|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not st
 CVE-2026-161664|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|usb: gadget: r8a66597: free the IRQ before deleting the timer
 CVE-2026-161665|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Bluetooth: hci_serdev: serialize flush with transmit work
 CVE-2026-161666|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Bluetooth: hci_qca: Don't use the serdev port after a failed reopen
+CVE-2026-161667|Moderate|4.7|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|memstick: rtsx_usb_ms: disable poll_card work on removal
 CVE-2026-161668|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|memstick: r592: shut down the detect timer on removal
 CVE-2026-161669|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|usb: musb: dsps: free the VBUS interrupt before the child teardown
 CVE-2026-161670|Moderate|4.1|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|usb: musb: cancel the delayed works after quiescing the interrupt
@@ -249,6 +255,7 @@ CVE-2026-161937|Important|7.8|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H|not s
 CVE-2026-161970|Low|2.5|CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|node-tar: Windows Drive Root Bypasses preservePaths False in PackBase.#finish() via Post-Strip winchars.decode()
 CVE-2026-161993|Moderate|not stated|none published|not stated|Unknown|Unknown|node-tar: Archive paths of repeated `c:` roots cost quadratic CPU on extraction
 CVE-2026-162021|Low|not stated|none published|not stated|Unknown|Unknown|node-tar: A header with a checksum of 8 digits fails, so the parser reads the body of the entry as headers and shows entries that other tar programs do not show
+CVE-2026-162072|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|qpdf before 12.4.4 Denial of Service via Page-Offset Hint Table
 CVE-2026-162073|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|qpdf before 12.4.4 Denial of Service via Shared-Object Hint Table Group Sizes
 CVE-2026-162094|Low|not stated|none published|not stated|Unknown|Unknown|node-tar: PAX record key with leading whitespace is honored by GNU tar but ignored by node-tar, causing an entry-name differential
 CVE-2026-162095|Low|not stated|none published|not stated|Unknown|Unknown|node-tar does not consume GNU oldgnu sparse (typeflag 'S') continuation blocks, causing an entry-framing differential
@@ -262,7 +269,7 @@ CVE-2026-162110|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not s
 CVE-2026-162117|Moderate|5.3|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|UAParser.js: Polynomial ReDoS (Regular-Expression Denial-of-Service) in Naver and Archos detection
 CVE-2026-162146|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|Needle before 2.9.2, 3.5.3, and 4.0.1 Denial of Service via Compressed Response
 CVE-2026-162147|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|needle before 2.9.2, 3.5.3, and 4.0.1 Denial of Service via Uncaught Exception
-CVE-2026-162148|Important|7.4|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Needle 3.1.0 before 3.5.3 and 4.0.0 before 4.0.1 Improper Certificate Validation via Shared Agent
+CVE-2026-162148|Critical|7.4|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N|not stated|Unknown|Unknown|Needle 3.1.0 before 3.5.3 and 4.0.0 before 4.0.1 Improper Certificate Validation via Shared Agent
 CVE-2026-162250|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|ws: DoS via unaborted decompression after payload limit exceeded
 CVE-2026-162251|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|ws: DoS via event loop blocking when parsing WebSocket frames
 CVE-2026-162252|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|ws: DoS via uncaught TypeError when parsing WebSocket frames
@@ -270,7 +277,14 @@ CVE-2026-162253|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not s
 CVE-2026-162278|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|js-yaml: Uncontrolled Resource Consumption
 CVE-2026-162279|Critical|not stated|none published|not stated|Unknown|Unknown|debug: Remote debugger cookie is not checked for some kinds of clients
 CVE-2026-162280|Critical|not stated|none published|not stated|Unknown|Unknown|debug: Remote rdbg cookie can be bypassed by sending the unauthenticated '-' sentinel
+CVE-2026-162292|Moderate|5.6|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:L|not stated|Unknown|Unknown|Serialize JavaScript : `serialize()` emits own `__proto__` keys as `"__proto__": …`, setting the object's prototype when evaluated
 CVE-2026-162294|Important|8.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Serialize JavaScript: Options are read through the prototype chain, allowing code injection via a polluted Object.prototype.space
+CVE-2026-162324|Important|8.1|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|musl libc before 1.2.7, when an untrusted regular expression is used with regcomp, has multiple integer overflows, possibly leading to incorrect allocation sizes and out-of-bounds heap writes. NOTE: this issue exists because of an incomplete fix for CVE-2026-107891 that did not consider a certain "n=2048, k=512" case.
+CVE-2026-162381|Important|8.4|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N|not stated|Unknown|Unknown|Libqb: libqb: file ownership takeover through the per-connection ipc directory in /dev/shm
+CVE-2026-162394|Important|8.2|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:L|not stated|Unknown|Unknown|Keylime: keylime: registrar allows unauthenticated overwrite of agent contact data and tls certificate
+CVE-2026-162399|Critical|9.8|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|Resource-agents: resource-agents: redis agent runs commands as root from redis info output
+CVE-2026-162430|Important|6.7|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|U-Boot 2013.07 through 2026.10 Improper Signature Verification via fit_image_verify_sig()
+CVE-2026-162669|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H|not stated|Unknown|Unknown|LibVNCServer through 0.9.15 Heap Buffer Overflow via Stale Scaled Framebuffer Cache
 CVE-2026-16271|Moderate|5.3|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:H|not stated|Unknown|Unknown|Qemu-kvm: qxl: create_primary accepts too-small primary-surface stride
 CVE-2026-16288|Moderate|5.3|CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:N/I:H/A:N|not stated|Unknown|Unknown|Qemu-kvm: uefi-vars: setupmode guest-writable allows secure boot bypass
 CVE-2026-16457|Moderate|6.0|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:N/I:N/A:H|not stated|Unknown|Unknown|Qemu-kvm: virtio: malformed packed descriptor livelocks device at 100% host cpu
@@ -336,17 +350,3 @@ CVE-2026-63324|Moderate|6.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:N/I:N/A:H|not sta
 CVE-2026-63348|Important|not stated|none published|not stated|Unknown|Unknown|menuinst: Linux .desktop entry injection via unescaped newline in package-controlled fields leads to command execution
 CVE-2026-6425|Moderate|5.6|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:N/I:N/A:H|not stated|Unknown|Unknown|Qemu-kvm: libvhost-user stack buffer overflow in virtqueue_read_indirect_desc()
 CVE-2026-64918|Important|6.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Spoofing|No|No|Microsoft Office Spoofing Vulnerability
-CVE-2026-6502|Moderate|6.5|CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:N/I:N/A:H|not stated|Unknown|Unknown|Qemu-kvm: virtio-gpu use-after-free via duplicate resource blob creation
-CVE-2026-65928|Moderate|4.4|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:L|not stated|Unknown|Unknown|Qemu-kvm: dmg: out-of-bounds heap read due to inconsistent udrw chunk sector count and length
-CVE-2026-65929|Low|3.3|CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L|not stated|Unknown|Unknown|Qemu-kvm: dmg: out-of-bounds read in search_chunk binary search
-CVE-2026-66019|Low|2.3|CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:L/A:N|not stated|Unknown|Unknown|Qemu-kvm: virtio-gpu: integer overflow in scanout blob framebuffer offset calculation
-CVE-2026-66020|Low|2.8|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:L/I:N/A:N|not stated|Unknown|Unknown|Qemu-kvm: virtio-gpu use-after-free via stale blob pointer after resource_detach_backing
-CVE-2026-66021|Moderate|5.3|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:H|not stated|Unknown|Unknown|Qemu-kvm: virtio-gpu: oob access in blob resource creation
-CVE-2026-66022|Moderate|5.6|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:N/I:N/A:H|not stated|Unknown|Unknown|Qemu-kvm: virtio-net dma reentrancy guard uses wrong devicestate, bypassing mmio reentrancy protection
-CVE-2026-66823|Important|6.6|CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Elevation of Privilege|No|No|Microsoft SQL Server Elevation of Privilege Vulnerability
-CVE-2026-66899|Moderate|5.6|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:N/I:N/A:H|not stated|Unknown|Unknown|Qemu-kvm: virtio-balloon free-page-hint bh use-after-free during pcie hot-unplug
-CVE-2026-66900|Moderate|5.6|CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:N/I:N/A:H|not stated|Unknown|Unknown|Qemu-kvm: virtio-net rsc heap out-of-bounds write via trailing padding mismatch
-CVE-2026-67634|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Microsoft SQL Server Remote Code Execution Vulnerability
-CVE-2026-67640|Important|8.8|CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Microsoft SQL Server Remote Code Execution Vulnerability
-CVE-2026-67647|Important|7.5|CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C|Remote Code Execution|No|No|Microsoft SQL Server Remote Code Execution Vulnerability
-CVE-2026-67649|Important|4.9|CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C|Information Disclosure|No|No|Microsoft SQL Server Information Disclosure Vulnerability
