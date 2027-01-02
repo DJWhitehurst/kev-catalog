@@ -1,4 +1,4 @@
-# Microsoft MSRC 2026-Dec | fetched 2027-01-01T13:14:52Z | part 4 of 15 | 350 of 4961 CVEs | CVE-2026-132811 to CVE-2026-141128
+# Microsoft MSRC 2026-Dec | fetched 2027-01-02T02:57:06Z | part 4 of 15 | 350 of 4961 CVEs | CVE-2026-132811 to CVE-2026-141128
 # cve|severity|cvss|vector|impact|exploited|publiclyDisclosed|title
 CVE-2026-132811|Moderate|6.8|CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:N/A:N|not stated|Unknown|Unknown|In strongSwan before 6.2.0, a vulnerability in libcharon related to the handling of IKE_AUTH responses without an AUTH payload in EAP scenarios can result in leaking the client's password.
 CVE-2026-132813|Important|7.5|CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H|not stated|Unknown|Unknown|In strongSwan before 6.2.0, a vulnerability in libpttls related to the handling of PT-TLS messages can result in a denial of service due to resource exhaustion or a crash.
